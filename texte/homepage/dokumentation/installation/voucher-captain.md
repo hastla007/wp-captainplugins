@@ -59,4 +59,4 @@ Wenn der Testablauf passt, können Sie weitere Gutscheinprodukte, Vorlagen und Z
 
 [Voucher Captain Features](/voucher-captain/features/) · [FAQ](/voucher-captain/faq/) · [Support](/support/)
 
-**Captain-Pro-Hinweis:** Wenn Sie Voucher Captain Pro installieren, gelten für die kombinierte Installation dieselben Mindestversionen wie für den Kern (WordPress 7.0+, WooCommerce 11.2.2+, PHP 8.5+). [Vollständige Kompatibilitätsmatrix](/kompatibilitaet/).
+**Captain-Pro-Hinweis:** Wenn Sie Voucher Captain Pro installieren, gelten für die kombinierte Installation dieselben Mindestversionen wie für den Kern (WordPress 7.0+, WooCommerce 11.2.2+, PHP 8.5+). Voucher Captain muss dafür im Plugin-Ordner `voucher-captain` liegen; heißt der Ordner anders (etwa nach einem Download von GitHub), benennen Sie ihn um und aktivieren Voucher Captain erneut. [Vollständige Kompatibilitätsmatrix](/kompatibilitaet/).

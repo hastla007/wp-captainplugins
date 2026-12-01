@@ -25,6 +25,9 @@ Ja. Empfängername, Nachricht und weitere konfigurierbare Felder können im Kauf
 ## Wie erhalten Gastkäufer ihre Gutscheine?
 Gutscheine stehen in Bestellbestätigungen und E-Mails bereit. Signierte Links ermöglichen den Zugriff ohne Kundenkonto.
 
+## Was passiert, wenn ein Gutschein abläuft?
+Sie legen fest, ob Gutscheine am Ablaufdatum verfallen, noch eine Kulanzfrist lang einlösbar bleiben oder nicht ablaufen. Bei Gutscheinen, die nicht ablaufen, werden keine Ablauf-Erinnerungen versendet.
+
 ## Kann ich bestehende Gutscheincodes importieren?
 Ja. Unterstützt werden CSV, XLS, XLSX und ODS. Bestehende Geschenkkarten mit Restwert übernehmen Sie unter **Gutscheine → Karten importieren**.
 
