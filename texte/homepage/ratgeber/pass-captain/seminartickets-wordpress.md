@@ -11,7 +11,7 @@ Bei einem Seminar greifen Terminplanung, Ticketverkauf, Teilnehmerdaten und Einl
 
 ## Seminar und Termine anlegen
 
-Erstellen Sie einen Einzeltermin oder eine Serie. Für wiederkehrende Seminare können Termine eigene Preisstufen erhalten. Veröffentlichen Sie die Angebote als Block, Shortcode, Kalender oder abonnierbaren iCal-Feed.
+Erstellen Sie einen Einzeltermin oder eine Serie. Für wiederkehrende Seminare wählen Sie im Formular „Event anlegen“ eine wöchentliche Wiederholung; daraus entsteht eine Serie, deren Termine eigene Preisstufen erhalten können. Mehrere Seminartage lassen sich als Paket zu einem Paketpreis anbieten. Veröffentlichen Sie die Angebote als Block, Shortcode, Kalender oder abonnierbaren iCal-Feed.
 
 ## Ticketverkauf einrichten
 
@@ -23,7 +23,7 @@ Erfassen Sie Teilnehmerfelder und bei Bedarf Einwilligungen. Preisregeln können
 
 ## Tickets versenden und Einlass prüfen
 
-Pass Captain stellt QR- und PDF-Tickets aus und unterstützt Apple- und Google-Wallet. Das Team prüft die Tickets mit Web- oder Offline-Scanner. Teilnehmerzuweisung und der erneute Ticketversand lassen sich im Käuferportal verwalten.
+Pass Captain stellt QR- und PDF-Tickets aus und unterstützt Apple- und Google-Wallet. Das Team prüft die Tickets mit Web- oder Offline-Scanner. Teilnehmerzuweisung und der erneute Ticketversand lassen sich im Käuferportal verwalten; wenn Sie es einschalten, stornieren Teilnehmende dort bis zu einer Frist selbst. Angemeldete Käufer finden ihre Tickets zusätzlich in ihrem Kundenkonto.
 
 [Screenshot-Platzhalter: Seminarserie mit mehreren Terminen, Kontingent und unterschiedlichen Preisstufen zeigen; Veranstalter- und Teilnehmerdaten anonymisieren.]  
 [Demo: Buchung bis Check-in]

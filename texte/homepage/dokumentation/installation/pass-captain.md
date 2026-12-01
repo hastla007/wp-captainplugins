@@ -32,7 +32,7 @@ Erstellen Sie eine WordPress-Seite für Ihre Events. Fügen Sie den Pass-Captain
 
 ## 3. Event oder Serie einrichten
 
-Legen Sie im Pass-Captain-Bereich ein Event mit Titel, Beschreibung, Ort, Zeit und Kontingent an. Für wiederkehrende Termine erstellen Sie eine Serie und hinterlegen je Termin passende Preisstufen. Bei Platzwahl können Sie einen Saalplan und Teilnehmerfelder ergänzen.
+Legen Sie im Pass-Captain-Bereich ein Event mit Titel, Beschreibung, Ort, Zeit und Kontingent an. Für wiederkehrende Termine wählen Sie im Formular „Event anlegen“ die wöchentliche Wiederholung (bis zu 12 Termine); bei aktivem Modul „Serientermine“ entsteht daraus eine Serie, die Sie am Event bearbeiten und deren Termine passende Preisstufen erhalten. Bei Platzwahl können Sie einen Saalplan und Teilnehmerfelder ergänzen; Saalpläne sind in diesem Release als experimentell gekennzeichnet, prüfen Sie die Platzwahl daher vor dem Verkauf auf Desktop und Smartphone.
 
 > **Screenshot-Platzhalter 3 – Eventkonfiguration:** Zeigen Sie Termin, Kontingent und Preisstufen eines Beispielseminars. Persönliche Daten und interne Veranstalterinformationen ausblenden.
 
@@ -44,13 +44,13 @@ Definieren Sie Reservierungszeit und Verkaufsregeln. Sie können kostenlose Best
 
 ## 5. Ticket und Einlass vorbereiten
 
-Erstellen Sie eine Seite für den Scanner und fügen Sie den Shortcode [wpcap_scanner] ein (älterer Name: [wp_pass_captain_scanner]). Scanner-Apps koppeln Sie per QR-Code unter **Pass Captain → Scanner-Geräte**. Weisen Sie berechtigte Mitarbeitende dem Event oder einzelnen Terminen zu. Prüfen Sie QR-/PDF-Ticket, Check-in, Check-out und Wiedereinlass. Für Offlinebetrieb richten Sie den installierbaren Offline-Scanner gemäß der technischen Dokumentation ein.
+Erstellen Sie eine Seite für den Scanner und fügen Sie den Shortcode [wpcap_scanner] ein (älterer Name: [wp_pass_captain_scanner]). Eine eigene native App liefert Pass Captain nicht mit; separat entwickelte Scanner-Apps koppeln Sie per QR-Code unter **Pass Captain → Scanner-Geräte**. Weisen Sie berechtigte Mitarbeitende dem Event oder einzelnen Terminen zu. Prüfen Sie QR-/PDF-Ticket, Check-in, Check-out und Wiedereinlass. Für Offlinebetrieb richten Sie den installierbaren Offline-Scanner gemäß der technischen Dokumentation ein.
 
 > **Screenshot-Platzhalter 5 – Scanneransicht:** Zeigen Sie einen Beispiel-QR-Code und den erfolgreichen Check-in-Status auf einem Testgerät. Der Code muss ungültig oder anonymisiert sein; keine Teilnehmerliste sichtbar lassen.
 
 ## Servicebuchungen einrichten
 
-Für Kurse oder Verleih definieren Sie Ressourcen, Zeitfenster, Dauer, Puffer und Buchungsregeln. Die öffentliche Buchungsseite binden Sie mit dem Block „Pass Captain Terminbuchung“ oder dem Shortcode [wpcap_service_booking event="ID"] ein. Testen Sie Umbuchung, Stornofrist und Warteliste mit einem ausgebuchten Beispieltermin.
+Für Kurse oder Verleih definieren Sie Ressourcen, Zeitfenster, Dauer, Puffer und Buchungsregeln. Die öffentliche Buchungsseite binden Sie mit dem Block „Pass Captain Terminbuchung“ oder dem Shortcode [wpcap_service_booking event="ID"] ein. Mit WooCommerce können Sie Zeitfenster auch als Produkt verkaufen: Wählen Sie im Produkt im Tab „Allgemein“ unter „Pass Captain Zeitfenster (Ressource)“ die Ressource. Testen Sie Umbuchung, Stornofrist und Warteliste mit einem ausgebuchten Beispieltermin.
 
 > **Screenshot-Platzhalter 6 – Ressourcen und Warteliste:** Zeigen Sie eine Ressource mit Verfügbarkeit, Pufferzeit und einer anonymisierten Wartelistenposition.
 

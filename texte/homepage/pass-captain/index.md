@@ -17,7 +17,7 @@ Erstellen Sie Einzeltermine oder Serien, definieren Sie Preisstufen und veröffe
 
 ## Verkauf nach Ihrem Setup
 
-Nehmen Sie Zahlungen per Überweisung (mit GiroCode), Stripe, PayPal oder Mollie an, verkaufen Sie an der Abendkasse oder binden Sie WooCommerce optional ein. Regeln für Frühbucher, Zeitfenster, Kampagnen und Käuferlimits helfen, den Verkauf passend zu steuern. Länderprofile für Deutschland, Österreich, die Schweiz und weitere Länder schlagen passende Einstellungen vor, die Sie vor dem Übernehmen prüfen.
+Nehmen Sie Zahlungen per Überweisung (mit GiroCode oder Schweizer QR-Rechnung), Stripe, PayPal oder Mollie an, verkaufen Sie an der Abendkasse oder binden Sie WooCommerce optional ein. Regeln für Frühbucher, Zeitfenster, Kampagnen und Käuferlimits helfen, den Verkauf passend zu steuern. Länderprofile für Deutschland, Österreich, die Schweiz und weitere Länder schlagen passende Einstellungen vor, die Sie vor dem Übernehmen prüfen.
 
 ## Tickets und Einlass im Griff
 
@@ -25,7 +25,7 @@ Stellen Sie QR- und PDF-Tickets aus, zeigen Sie mobile Wallet-Pässe an und prü
 
 ## Buchen Sie auch Services
 
-Verwalten Sie Ressourcen, Zeitfenster, Puffer, Umbuchungen, Stornofristen und No-Shows. Automatische Wartelisten bieten frei werdende Plätze der Reihe nach an.
+Verwalten Sie Ressourcen, Zeitfenster, Puffer, Umbuchungen, Stornofristen und No-Shows; mit WooCommerce verkaufen Sie Zeitfenster auch im Shop. Automatische Wartelisten bieten frei werdende Plätze der Reihe nach an.
 
 [Screenshot-Platzhalter: Eventkalender neben einer Beispiel-Servicebuchung mit Datum, Zeitfenster und verfügbarer Ressource zeigen; Bucherdaten ausblenden.]  
 [Demo: Checkout, Wallet-Ticket und Scanner]

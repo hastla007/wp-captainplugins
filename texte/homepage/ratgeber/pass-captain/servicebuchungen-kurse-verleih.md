@@ -15,7 +15,7 @@ Legen Sie fest, welche Ressource gebucht wird, wie lange eine Buchung dauert und
 
 ## Buchungsregeln verständlich machen
 
-Zeigen Sie Verfügbarkeiten und Konditionen so an, dass Interessierte vor der Buchung wissen, was sie reservieren. Regeln für Umbuchung, Stornofristen, No-Show und Anbieterbestätigung unterstützen den operativen Ablauf.
+Zeigen Sie Verfügbarkeiten und Konditionen so an, dass Interessierte vor der Buchung wissen, was sie reservieren. Regeln für Umbuchung, Stornofristen, No-Show und Anbieterbestätigung unterstützen den operativen Ablauf. Eine No-Show-Gebühr fordern Sie bei Bedarf per Zahlungslink an. Nutzen Sie WooCommerce, verkaufen Sie Zeitfenster einer Ressource auch als Produkt im Shop: Der Platz bleibt im Warenkorb 15 Minuten reserviert und wird nach der Zahlung bestätigt.
 
 ## Ausgebuchte Zeitfenster weiter nutzen
 

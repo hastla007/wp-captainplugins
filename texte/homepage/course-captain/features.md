@@ -11,7 +11,7 @@ Course Captain deckt den ganzen Weg ab – vom Kursaufbau über das Training bis
 
 ## Kurs-Builder im WordPress-Admin
 
-Legen Sie Kurse mit Modulen, Lektionen und Unterkapiteln an, sortieren Sie per Drag-and-drop, duplizieren Sie Inhalte und arbeiten Sie mit Entwurf, Vorschau und Veröffentlichungscheck. Module und Lektionen lassen sich mit Voraussetzungen verknüpfen. Kurse erhalten Beschreibung, Vorschaubild, Trainer, Kategorien, Sprache, Schwierigkeitsgrad, Dauer, Voraussetzungen und Lernziele.
+Legen Sie Kurse mit Modulen, Lektionen und Unterkapiteln an, sortieren Sie per Drag-and-drop oder Tastatur, duplizieren Sie Inhalte und arbeiten Sie mit Entwurf, Vorschau aus jedem Editor und Veröffentlichungscheck. Einen ganzen Kurs kopieren Sie als neuen Entwurf – ohne Lernende, Zugänge und Fortschritt. Unter **Course Captain → Kursvorlagen** starten Sie aus drei neutralen Vorlagen: strukturierter Kurs, Kurs mit Abschlussprüfung und Selbstlernkurs mit Lernkarten. Module und Lektionen lassen sich mit Voraussetzungen verknüpfen. Kurse erhalten Beschreibung, Vorschaubild, Trainer, Kategorien, Sprache, Schwierigkeitsgrad, Dauer, Voraussetzungen und Lernziele.
 
 ## Lektionen, Aufgaben und Material
 
@@ -19,7 +19,7 @@ Lektionen basieren auf zugänglichen Gutenberg-Komponenten: Text, Bilder, Video-
 
 ## Fragenbank und Fragetypen
 
-Fragen werden zentral gepflegt, versioniert und in mehreren Kursen wiederverwendet – mit Themen, Schwierigkeitsgrad, Medien und Feedback. Jede Änderung erzeugt eine neue Fragenversion. Der kostenlose Kern bietet neun Fragetypen: Single Choice, Multiple Choice, Wahr/Falsch, Zahl mit Toleranz, Zuordnung, Sortieren, Lückentext, Freitext mit Musterantwort und Selbsteinschätzung sowie Lernkarten. Pro ergänzt Lösungserklärungen je Frage, Rubrikbewertung mit Tutor-Feedback, Fragezweige und mehrteilige Fallstudien.
+Fragen werden zentral gepflegt, versioniert und in mehreren Kursen wiederverwendet – mit Themen, Schwierigkeitsgrad, Medien und Feedback. Jede Änderung erzeugt eine neue Fragenversion; Versionen lassen sich vergleichen und wiederherstellen, Fragen duplizieren. Im Lektions-Editor legen Sie Fragen direkt im Bereich „Fragen dieser Lektion“ an. Der kostenlose Kern bietet neun Fragetypen: Single Choice, Multiple Choice, Wahr/Falsch, Zahl mit Toleranz, Zuordnung, Sortieren, Lückentext, Freitext mit Musterantwort und Selbsteinschätzung sowie Lernkarten. Pro ergänzt Lösungserklärungen je Frage, Rubrikbewertung mit Tutor-Feedback, Fragezweige und mehrteilige Fallstudien.
 
 ## Smarttrainer und Wiederholung
 
@@ -33,11 +33,11 @@ Lernende trainieren alle, neue, falsche, fällige oder gemerkte Fragen. Der Smar
 
 ## „Mein Lernen“ und Kurs-Hub
 
-Kurskacheln mit Fortsetzen-Schaltfläche, Fortschritt und letzten Aktivitäten führen zurück in den Lernstoff. Der Kurs-Hub bündelt Module, Lektionen, Training, Quizzes, Prüfungen und Downloads. Der Lernraum ist mobil bedienbar, per Tastatur nutzbar und mit Screenreader-Beschriftungen versehen.
+Kurskacheln mit Fortsetzen-Schaltfläche, Fortschritt und letzten Aktivitäten führen zurück in den Lernstoff. Der Kurs-Hub bündelt Module, Lektionen, Training, Quizzes, Prüfungen und Downloads. Private Notizen je Lektion lassen sich unter „Meine Notizen“ durchsuchen; sie sieht nur die Person, die sie geschrieben hat. Ändert ein angebundener Shop, ein Gutschein oder eine gekaufte Gruppe einen Zugang, zeigt der Lernbereich einen Hinweis je Kurs. Ist ein Plugin für Zugangscodes angebunden, lösen Lernende Codes unter „Code einlösen“ ein. Der Lernraum ist mobil bedienbar, per Tastatur nutzbar und mit Screenreader-Beschriftungen versehen.
 
 ## Einschreibung, Gruppen und Zugänge
 
-Lernende erhalten Zugang per kostenloser Selbstanmeldung oder manueller Freigabe; Gäste sehen auf Wunsch einen Schnupperbereich mit den ersten Lektionen. Module lassen sich eine festgelegte Zahl von Tagen nach Zugangsbeginn freigeben. Gruppen mit Plätzen, Einladungen, Beitrittslink und Zugangsstatus gehören zum kostenlosen Kern. Pro ergänzt feste Freigabetermine und Drip-Kampagnen, delegierte Gruppenverwaltung, Umbuchungen und Massenverwaltung sowie Kurszugänge über WooCommerce-Käufe.
+Lernende erhalten Zugang per kostenloser Selbstanmeldung oder manueller Freigabe; Gäste sehen auf Wunsch einen Schnupperbereich mit den ersten Lektionen. Module lassen sich eine festgelegte Zahl von Tagen nach Zugangsbeginn freigeben. Gruppen mit Plätzen, Einladungen, Beitrittslink und Zugangsstatus gehören zum kostenlosen Kern. Pro ergänzt feste Freigabetermine und Drip-Kampagnen, delegierte Gruppenverwaltung, Umbuchungen und Massenverwaltung sowie Kurszugänge über WooCommerce-Käufe, Gutscheine von Voucher Captain und Mitgliedschaften.
 
 ## Lernnachweise und Zertifikate
 
@@ -45,7 +45,7 @@ Abschlussstatus und eigene Ergebnisse sind immer einsehbar. Nachweise werden nac
 
 ## Import, Export und Schnittstellen
 
-Kurse lassen sich als Pakete importieren und exportieren – mit Validierung, Vorschau und Rollback; große Importe laufen in Etappen mit Fehlerbericht. Gutenberg-Blöcke binden Kurskatalog, einen Link zum Lernbereich und die Nachweisprüfung in Seiten ein; Shortcodes bieten Lernbereich-Link, Zugangsstatus und geschützte Inhalte. Eine versionierte REST-API bildet die Grundlage für Integrationen.
+Kurse lassen sich als Pakete importieren und exportieren – mit Validierung, Vorschau und Rollback; große Importe laufen in Etappen mit Fehlerbericht. Der Kurs-Export unter **Inhalte importieren** enthält auch Mediendateien und Prüfungsregeln, nie Lernendendaten. Gutenberg-Blöcke binden Kurskatalog, einen Link zum Lernbereich und die Nachweisprüfung in Seiten ein; Shortcodes bieten Lernbereich-Link, Zugangsstatus und geschützte Inhalte. Eine versionierte REST-API bildet die Grundlage für Integrationen.
 
 ## Betrieb, Datenschutz und Sicherheit
 
@@ -72,7 +72,9 @@ Course Captain passt sich Ihren Abläufen und den Regeln Ihres Landes an. Alle P
 - **Lösungserklärungen:** Erklärungstexte zu jeder Frage.
 - **Erweiterte Prüfungen:** Retake- und Freigaberegeln, Teilbewertungen, Rubriken und Tutor-Feedback.
 - **Kohortenauswertung:** Fortschritt und Ergebnisse nach Gruppe, Kurs und Zeitraum, mit CSV-Export.
-- **WooCommerce:** Produkte mit Kursen und Zugriffsdauer verbinden; Freischaltung nach bestätigter Zahlung, Rücknahme bei Erstattung.
+- **WooCommerce:** Produkte und Variationen im Produktreiter „Kurse“ mit Kursen, Zugriffsdauer und Plätzen für Gruppen verbinden; Freischaltung nach bestätigter Zahlung, Rücknahme bei Erstattung oder verlorenem Zahlungskonflikt.
+- **Kursgutscheine:** Codes von Voucher Captain lösen Lernende im Lernbereich ein.
+- **Mitgliedschaften:** Pläne eines Mitgliedschafts-Plugins mit Kursen verbinden; der Zugang folgt dem Status der Mitgliedschaft.
 - **Captain Suite und Webhooks:** Ereignisse wie Einschreibung, Lektionsabschluss oder bestandene Prüfung an Workflow Captain und weitere Plugins übergeben.
 
 [Screenshot-Platzhalter: Pro-Auswertung einer Lerngruppe mit Fortschritt je Modul und Bestehensquote zeigen; nur fiktive Gruppen- und Personennamen verwenden.]
