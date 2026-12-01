@@ -25,11 +25,13 @@
 <!-- /wp:list-item --><!-- wp:list-item -->
 <li>Gutschein-Aktionen von Voucher Captain als Workflow-Schritte: ausstellen, sperren, reaktivieren und einlösen.</li>
 <!-- /wp:list-item --><!-- wp:list-item -->
+<li>Bewertungsanfragen von Review Captain als Workflow-Schritte: eine Einladung zur Bewertung planen oder abbrechen. Voraussetzung ist eine Lizenz von Review Captain Pro, die Bewertungsanfragen umfasst; Einwilligung, Sperrliste, Häufigkeitsgrenze und Versand bleiben bei Review Captain.</li>
+<!-- /wp:list-item --><!-- wp:list-item -->
 <li>Suite-Rezeptvorlagen.</li>
 <!-- /wp:list-item --><!-- wp:list-item -->
 <li>Eigene Connectoren über einen versionierten Vertrag und separate WordPress-Connector-Plugins; jeder Connector wird vom Betreiber freigegeben.</li>
 <!-- /wp:list-item --><!-- wp:list-item -->
-<li>Ein- und ausgehende HMAC-signierte Webhooks und n8n-Verbindungen mit Timestamp-/Replay-Schutz, Schlüsselrotation, Rate-Limits und Zustellstatus.</li>
+<li>Ein- und ausgehende HMAC-signierte Webhooks und n8n-Verbindungen mit Timestamp-/Replay-Schutz, Schlüsselrotation, Rate-Limits und Zustellstatus; ausgehend zusätzlich mit n8n-Header-Authentifizierung, Basic-Authentifizierung oder n8n-JWT.</li>
 <!-- /wp:list-item --><!-- wp:list-item -->
 <li>Netzwerkweite Workflows in Multisite: Ein Ereignis einer Website startet Schritte auf freigegebenen Ziel-Websites; jede teilnehmende Website zählt als eine Website der Lizenz.</li>
 <!-- /wp:list-item --><!-- wp:list-item -->
@@ -55,18 +57,18 @@
 <ul class="wp-block-list"><!-- wp:list-item -->
 <li>Sendefenster und Ruhezeiten je Workflow, ein Feiertagskalender und Höchstzahlen je Empfänger für einzelne Workflows.</li>
 <!-- /wp:list-item --><!-- wp:list-item -->
-<li>Freigabeschritte: Sie legen fest, wer genehmigen darf, bis wann und was bei Fristablauf passiert.</li>
+<li>Freigabeschritte („Auf Freigabe warten“): Je Schritt legen Sie die Frist (1 bis 720 Stunden, Vorgabe 72), den Ausgang bei Fristablauf (ablehnen oder weiterlaufen) und einen optionalen Hinweis an die Genehmigenden fest. Entscheiden können alle, die Workflow Captain verwalten dürfen, unter <strong>Workflow Captain → Freigaben</strong>.</li>
 <!-- /wp:list-item --><!-- wp:list-item -->
-<li>Ausgehende Webhook-Aufrufe: Aufbewahrung und Wiederholungen selbst einstellen.</li>
+<li>Ausgehende Webhook-Aufrufe: Aufbewahrung (gesendete bis 7, fehlgeschlagene bis 30 Tage), Zahl der Wiederholungen (0 bis 8) und längste Wartezeit dazwischen selbst einstellen.</li>
 <!-- /wp:list-item --><!-- wp:list-item -->
 <li>Captain-Integrationen je Plugin ein- und ausschalten; die Grenzen der Gutschein-Aktionen sehen Sie auf einen Blick, eingestellt werden sie in Voucher Captain.</li>
 <!-- /wp:list-item --><!-- wp:list-item -->
-<li>Multisite: Standardwerte für alle Websites des Netzwerks und Sperren einzelner Einstellungen je Website.</li>
+<li>Multisite: Vorgaben für die Webhook-Einstellungen aller Websites und unter <strong>Netzwerkverwaltung → Workflow Captain Netzwerk → Festgelegte Einstellungen</strong> einzelne Einstellungen des kostenlosen Kerns für alle Websites festlegen, die dort schreibgeschützt erscheinen. Adressen, Empfängerrollen, Testmodus und das Löschen der Daten bleiben Sache jeder Website; eine Festlegung gilt auf Websites mit eigenem Lizenzplatz.</li>
 <!-- /wp:list-item --></ul>
 <!-- /wp:list -->
 
 <!-- wp:paragraph -->
-<p>Länderprofile, Ruhezeit für die ganze Website, Absender und Fußzeile, Testmodus, Export/Import und Zurücksetzen der Einstellungen sowie Aufbewahrung bis 180 Tage bleiben im kostenlosen Kern.</p>
+<p>Einrichtungsassistent, Länderprofile, Ruhezeit, Sendetage und Tagesgrenze für die ganze Website, eigene Zeitzone, Absender und Fußzeile, Sprachfassungen von Nachrichten, Testmodus, Export/Import und Zurücksetzen der Einstellungen sowie Aufbewahrung bis 180 Tage bleiben im kostenlosen Kern.</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph -->

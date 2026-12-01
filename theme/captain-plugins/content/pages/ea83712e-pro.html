@@ -20,7 +20,7 @@
 <!-- /wp:heading -->
 
 <!-- wp:paragraph -->
-<p>Der Feldtyp „Datei-Upload“ nimmt eine Datei je Feld an. Erlaubte Dateitypen (Standard: PDF, JPG, PNG; zusätzlich z. B. Office-Dateien ohne Makros) und die Höchstgröße (bis 10 MB) legen Sie je Feld fest. Der Dateiinhalt wird unabhängig von der Endung geprüft; SVG, HTML, Skripte, Archive und ausführbare Dateien sind nie erlaubt. Dateien liegen unter zufälligen Namen in einem geschützten Verzeichnis und lassen sich nur aus der Eintragsansicht mit Leserecht herunterladen. Löschung, Aufbewahrungsende, Anonymisierung und Datenschutz-Löschanfragen entfernen auch die zugehörigen Dateien. Ein Hook für Malware-Scanner steht bereit.</p>
+<p>Der Feldtyp „Datei-Upload“ nimmt je Feld eine Datei an; auf Wunsch erlauben Sie bis zu 10 Dateien je Feld. Erlaubte Dateitypen (Standard: PDF, JPG, PNG; zusätzlich z. B. Office-Dateien ohne Makros) und die Höchstgröße (bis 10 MB) legen Sie je Feld fest. Der Dateiinhalt wird unabhängig von der Endung geprüft; SVG, HTML, Skripte, Archive und ausführbare Dateien sind nie erlaubt. Dateien liegen unter zufälligen Namen in einem geschützten Verzeichnis und lassen sich nur aus der Eintragsansicht mit Leserecht herunterladen. Löschung, Aufbewahrungsende, Anonymisierung und Datenschutz-Löschanfragen entfernen auch die zugehörigen Dateien. Uploads von Einsendungen, die nie gespeichert wurden, werden nach einer einstellbaren Frist entfernt. Ein Hook für Malware-Scanner steht bereit.</p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->
 
@@ -40,7 +40,7 @@
 <!-- /wp:heading -->
 
 <!-- wp:paragraph -->
-<p>Legen Sie Endpunkte unter <strong>Form Captain → Webhooks</strong> an und übermitteln Sie je Formular bis zu 15 zugeordnete Felder an externe Systeme, etwa n8n, Make oder eigene Anwendungen. Webhooks verwenden eine HMAC-Signatur mit Zeitstempel und Nonce gegen Wiederholungsangriffe, Secret-Wechsel ohne Ausfall, Idempotenzschlüssel, ein Zeitlimit von 10 Sekunden sowie bis zu 8 Wiederholungen mit wachsendem Abstand. Erlaubt sind nur öffentliche HTTPS-Ziele; interne Adressen und Weiterleitungen werden blockiert. Sensible Felder werden nie übertragen. Schlägt eine Zustellung endgültig fehl, bleibt der Formulareintrag in WordPress erhalten und der Auftrag lässt sich in der Jobliste erneut anstoßen.</p>
+<p>Legen Sie Endpunkte unter <strong>Form Captain → Webhooks</strong> an und übermitteln Sie je Formular bis zu 15 zugeordnete Felder an externe Systeme, etwa n8n, Make oder eigene Anwendungen. Webhooks verwenden eine HMAC-Signatur mit Zeitstempel und Nonce gegen Wiederholungsangriffe, Secret-Wechsel ohne Ausfall, Idempotenzschlüssel, ein Zeitlimit von 10 Sekunden sowie bis zu 8 Wiederholungen mit wachsendem Abstand. Erlaubt sind nur öffentliche HTTPS-Ziele; interne Adressen und Weiterleitungen werden blockiert. Je Endpunkt wählen Sie die Ereignisse: neue Einsendungen und Testzustellungen sowie Statusänderungen, Widerrufe der Einwilligung und gelöschte oder anonymisierte Einsendungen; diese drei Ereignisse übermitteln nur Kennungen und Zeitpunkte, keine Feldwerte. Sensible Felder werden nie übertragen. Schlägt eine Zustellung endgültig fehl, bleibt der Formulareintrag in WordPress erhalten und der Auftrag lässt sich in der Jobliste erneut anstoßen.</p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->
 
@@ -79,7 +79,7 @@
 
 <!-- wp:list -->
 <ul class="wp-block-list"><!-- wp:list-item -->
-<li><strong>Uploads:</strong> Vorgabe für erlaubte Dateitypen und Höchstgröße aller Upload-Felder, eine Obergrenze bis zum Serverlimit und eine eigene Aufbewahrung, mit der Dateien früher gelöscht werden als die Einsendung.</li>
+<li><strong>Uploads:</strong> Vorgabe für erlaubte Dateitypen, Höchstgröße und Anzahl der Dateien (1 bis 10, Vorgabe 1) aller Upload-Felder, eine Obergrenze bis zum Serverlimit, eine eigene Aufbewahrung, mit der Dateien früher gelöscht werden als die Einsendung, und die Frist für Uploads nie gespeicherter Einsendungen (1 bis 168 Stunden, Vorgabe 24).</li>
 <!-- /wp:list-item --><!-- wp:list-item -->
 <li><strong>Mehrstufige Formulare:</strong> Gültigkeit gespeicherter Entwürfe (1 bis 30 Tage), Fortschritt als Balken, Text oder ausgeblendet sowie eigene Texte für Fortschritt und Schaltflächen.</li>
 <!-- /wp:list-item --><!-- wp:list-item -->
@@ -89,7 +89,7 @@
 <!-- /wp:list-item --><!-- wp:list-item -->
 <li><strong>WooCommerce-Fragebögen:</strong> Vorgabe für Erinnerungen (bis zu drei je Fragebogen), Gültigkeit der Käufer-Links, die Bestellstatus, ab denen ein Fragebogen bereitsteht, sowie eigene Texte für Erinnerungs- und Korrektur-E-Mails.</li>
 <!-- /wp:list-item --><!-- wp:list-item -->
-<li><strong>Deinstallation:</strong> Pro-Daten wie hochgeladene Dateien behalten (Vorgabe) oder nach ausdrücklicher Bestätigung löschen.</li>
+<li><strong>Deinstallation:</strong> Pro-Daten wie hochgeladene Dateien behalten (Vorgabe) oder nach ausdrücklicher Bestätigung löschen – in den Einstellungen oder auf der Lizenzseite. In einem Netzwerk entscheidet jede Website selbst.</li>
 <!-- /wp:list-item --></ul>
 <!-- /wp:list --></div>
 <!-- /wp:group -->
@@ -176,7 +176,7 @@
 <!-- /wp:group -->
 
 <!-- wp:paragraph -->
-<p>Alle Pläne enthalten denselben Pro-Funktionsumfang, Updates und Support während der aktiven Laufzeit. Je Live-Website ist eine Staging-Aktivierung enthalten; Development-Aktivierungen zählen nicht zum Site-Limit. Es gibt keine Lifetime-Lizenz und keine kostenpflichtigen Einzel-Add-ons.</p>
+<p>Alle Pläne enthalten denselben Pro-Funktionsumfang, Updates und Support während der aktiven Laufzeit. Je Live-Website ist eine Staging-Aktivierung enthalten; Development-Aktivierungen zählen nicht zum Site-Limit. In einem WordPress-Netzwerk zählt jede Website mit aktivem Pro als eigene Live-Website; Sie aktivieren die Lizenz auf der Lizenzseite der jeweiligen Website. Es gibt keine Lifetime-Lizenz und keine kostenpflichtigen Einzel-Add-ons.</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph -->

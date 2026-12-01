@@ -42,7 +42,7 @@
 <!-- /wp:heading -->
 
 <!-- wp:paragraph -->
-<p>Die schreibende REST-API nutzt die API-Schlüssel von Pass Captain mit eigenen Schreibrechten: Bestellungen anlegen, Tickets stornieren oder neu ausstellen sowie Check-ins erfassen und zurücknehmen, jeweils auf ein Event begrenzt.</p>
+<p>Die schreibende REST-API nutzt die API-Schlüssel von Pass Captain mit eigenen Schreibrechten: Bestellungen anlegen und unbezahlte Bestellungen stornieren, Tickets stornieren oder neu ausstellen sowie Check-ins erfassen und zurücknehmen, jeweils auf ein Event begrenzt. Bestellungen über die API durchlaufen dieselben Prüfungen wie der Checkout von Pass Captain.</p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --></div>
 <!-- /wp:group --></div>
@@ -54,20 +54,20 @@
 <!-- /wp:heading -->
 
 <!-- wp:paragraph -->
-<p>Mit aktiver Lizenz erscheinen die Pro-Einstellungen direkt in den passenden Bereichen der Pass-Captain-Einstellungen.</p>
+<p>Mit aktiver Lizenz und Pass Captain ab Version 1.7.0 stehen die wichtigsten Pro-Einstellungen auf dem passenden Reiter der Pass-Captain-Einstellungen und ersetzen dort die graue Pro-Hinweiszeile. Weitere Angaben pflegen Sie auf der Seite der jeweiligen Funktion im Menü <strong>Pass Captain</strong>.</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:list -->
 <ul class="wp-block-list"><!-- wp:list-item -->
-<li><strong>E-Rechnung:</strong> Format, Zustellung als XML oder PDF, Käuferreferenz, elektronische Adresse, Bankdaten und Zahlungsbedingungen. Die Aufbewahrungsdauer der E-Rechnungen legen Sie selbst fest; die für Sie geltende Frist prüfen Sie.</li>
+<li><strong>White Label</strong> (Reiter „Allgemein“): Produktname, Menütitel und Absendername der Kundenmails. Logo und Menüsymbol legen Sie auf der Seite der Funktion fest; dort blenden Sie den Hinweis auf Pass Captain auch in der Scanner-App, auf der Ticketseite und im Fuß des Ticket-PDFs aus.</li>
 <!-- /wp:list-item --><!-- wp:list-item -->
-<li><strong>Kartenterminal:</strong> Anbieter, Zeitlimit und die Zuordnung der Lesegeräte zu Ihren Kassen.</li>
+<li><strong>Warteraum</strong> (Reiter „Allgemein“): Einschalten, Einlasstempo, Zugangsdauer, Nachfrist für begonnene Bestellungen und ein Limit neuer Plätze je Adresse. Events, Warteseite und Text pflegen Sie auf der Seite der Funktion; auf Wunsch schaltet sich der Warteraum zum Verkaufsstart automatisch ein.</li>
 <!-- /wp:list-item --><!-- wp:list-item -->
-<li><strong>White Label:</strong> Neben Name, Logo und Menü blenden Sie den Hinweis auf Pass Captain auch in der Scanner-App, auf der Ticketseite und im Fuß des Ticket-PDFs aus.</li>
+<li><strong>Schreibende API</strong> (Reiter „Erweitert“): wie viele Tage ein Check-in über die API zurückgenommen werden kann; so lange bleibt auch das Check-in-Protokoll erhalten. Ein Minutenlimit für Protokolleinträge stellen Sie auf der Seite der Funktion ein.</li>
 <!-- /wp:list-item --><!-- wp:list-item -->
-<li><strong>Warteraum:</strong> Events, Einlasstempo, Zugangsdauer und Text; auf Wunsch schaltet sich der Warteraum zum Verkaufsstart automatisch ein.</li>
+<li><strong>E-Rechnung</strong> (Reiter „Rechnungen“): Aufbewahrungsdauer von 1 bis 30 Jahren (Vorgabe 10) und automatisches Löschen nach Ablauf, standardmäßig aus; die für Sie geltende Frist prüfen Sie. Format, Zustellung als XML oder PDF, Käuferreferenz, elektronische Adresse, Bankdaten und Zahlungsbedingungen stehen auf der Seite der Funktion.</li>
 <!-- /wp:list-item --><!-- wp:list-item -->
-<li><strong>Schreibende API:</strong> Aufbewahrung des Check-in-Protokolls und ein Limit je API-Schlüssel.</li>
+<li><strong>Kartenterminal:</strong> Anbieter, Zugangsdaten, Zeitlimit und die Zuordnung der Lesegeräte zu Ihren Kassen stellen Sie auf der Seite der Funktion ein.</li>
 <!-- /wp:list-item --></ul>
 <!-- /wp:list --></div>
 <!-- /wp:group -->
@@ -153,6 +153,6 @@
 <!-- /wp:group -->
 
 <!-- wp:paragraph -->
-<p><strong>Voraussetzungen:</strong> Pass Captain ab Version 1.6.0 als Kern-Plugin. Pass Captain Pro benötigt wie der Kern WordPress 7.0+ und PHP 8.5+; WooCommerce bleibt optional. Den Lizenzschlüssel aus Ihrem Kundenkonto aktivieren Sie auf der Lizenzseite des Add-ons im Menü <strong>Pass Captain</strong>. <a href="/kompatibilitaet/">Kompatibilität</a>.</p>
+<p><strong>Voraussetzungen:</strong> Pass Captain ab Version 1.6.0 als Kern-Plugin, installiert im Ordner <code>pass-captain</code>; die Pro-Einstellungen auf der Einstellungsseite von Pass Captain setzen Version 1.7.0 voraus. Pass Captain Pro benötigt wie der Kern WordPress 7.0+ und PHP 8.5+; WooCommerce bleibt optional. Den Lizenzschlüssel aus Ihrem Kundenkonto aktivieren Sie auf der Lizenzseite des Add-ons im Menü <strong>Pass Captain</strong>. <a href="/kompatibilitaet/">Kompatibilität</a>.</p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->

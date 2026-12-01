@@ -11,7 +11,7 @@ Captain Pro wird als separates Add-on zum passenden kostenlosen Kern-Plugin inst
 
 ## 1. Kern-Plugin installieren
 
-Installieren und aktivieren Sie zuerst das passende kostenlose Kern-Plugin. Prüfen Sie die Kompatibilität der Versionen und erstellen Sie ein Backup Ihrer WordPress-Website.
+Installieren und aktivieren Sie zuerst das passende kostenlose Kern-Plugin. Das Add-on erwartet das Kern-Plugin in seinem Standardordner (zum Beispiel `voucher-captain`, `pass-captain` oder `review-captain`); benennen Sie den Ordner nicht um. Prüfen Sie die Kompatibilität der Versionen und erstellen Sie ein Backup Ihrer WordPress-Website.
 
 ## 2. Captain-Pro-ZIP installieren
 
@@ -21,7 +21,7 @@ Laden Sie das gekaufte Add-on aus Ihrem Kundenkonto herunter. Öffnen Sie in Wor
 
 ## 3. Lizenz aktivieren
 
-Öffnen Sie den Lizenzbereich des Produkts oder die Aktivierungsseite, die im Plugin angezeigt wird. Geben Sie den Lizenzschlüssel aus der Bestellbestätigung ein und aktivieren Sie die Website. Prüfen Sie, dass die Lizenz dem richtigen Produkt und Plan zugeordnet ist.
+Öffnen Sie den Lizenzbereich des Produkts oder die Aktivierungsseite, die im Plugin angezeigt wird. Geben Sie den Lizenzschlüssel aus Ihrem Kundenkonto oder der Bestellbestätigung ein und aktivieren Sie die Website. Prüfen Sie, dass die Lizenz dem richtigen Produkt und Plan zugeordnet ist.
 
 > **Screenshot-Platzhalter 2 – Lizenzaktivierung:** Zeigen Sie das Eingabefeld und einen erfolgreichen Aktivierungsstatus mit fiktivem, nicht funktionsfähigem Schlüssel. Echte Domains, Schlüssel und Kundennamen unkenntlich machen.
 
@@ -31,11 +31,11 @@ Laden Sie das gekaufte Add-on aus Ihrem Kundenkonto herunter. Öffnen Sie in Wor
 
 - Voucher Captain Pro: CSV-Firmenbestellung, Wallet-Pässe, SMS-Zustellung und White Label.
 - Pass Captain Pro: E-Rechnung, Kartenterminal, White Label, virtueller Warteraum und schreibende API.
-- Affiliate Captain Pro: Webhooks, erweiterte REST-API, White-Label-Portal, automatische PayPal-Auszahlungen und mehrere Partnerprogramme.
+- Affiliate Captain Pro: Webhooks, erweiterte REST-API, White-Label-Portal, automatische PayPal-Auszahlungen, mehrere Partnerprogramme, eine Bestenliste im Partnerbereich und Team-Provisionen für Sub-Partner.
 - Form Captain Pro: mehrstufige Formulare, sichere Uploads, UND-/ODER-Regeln mit Routing, Webhooks, PDF-Ausgaben und WooCommerce-Käuferfragebögen.
 - Review Captain Pro: Plattformverbindungen und Sync, faire Bewertungsanfragen, Widgets, Auswertungen und Connector-Management.
-- Workflow Captain Pro: Captain-Suite-Provider, Event-Korrelation, Freigabeschritte, signierte Webhooks und n8n, eigene Connectoren und längere Protokolle.
-- Course Captain Pro: Lernpfade, erweiterte Drip-Regeln, Lösungserklärungen, Zertifikatsdesigner, Gruppenverwaltung, Auswertungen und Kursverkauf über WooCommerce.
+- Workflow Captain Pro: Captain-Suite-Provider, Event-Korrelation, Freigabeschritte, signierte Webhooks und n8n, eigene Connectoren, Bewertungsanfragen von Review Captain und längere Protokolle.
+- Course Captain Pro: Lernpfade, erweiterte Drip-Regeln, Lösungserklärungen, Zertifikatsdesigner, Gruppenverwaltung, Auswertungen sowie Kurszugänge aus WooCommerce, Gutscheinen und Mitgliedschaften.
 
 > **Screenshot-Platzhalter 3 – Pro-Funktion verfügbar:** Zeigen Sie eine Pro-Funktion des Add-ons mit aktivem Status, beispielsweise CSV-Bestellung, Ticket-White-Label oder Webhook-Einstellungen. Nur eine Testumgebung mit anonymisierten Daten verwenden.
 

@@ -120,6 +120,51 @@ Pro-Einstellungen stehen nur dort, wo es einen bestehenden oder freigegebenen Re
 
 Hinweis aus der Prüfung: Die Voucher-Pro-Seite nennt in der Einleitung „mehrere Standorte“, dafür gibt es keinen freigegebenen Schlüssel.
 
+## Nachtrag 01.12.2026: Abgleich mit dem Stand vom 30.11./01.12.
+
+**Stand:**
+- Voucher Captain 1.3.0
+- Pass Captain 1.7.0 (Vertrag 1.13.0)
+- Affiliate Captain 0.22.0 (Tag `v0.22.0`)
+- Form Captain 1.0.0-dev (Vertrag 1.4.0)
+- Review Captain 0.1.0-dev
+- Workflow Captain 0.3.0
+- Course Captain 1.0.0-dev
+- License Captain 0.2.0 (Client 2.5.0)
+- Captain Pro `ecea120` mit Course Captain Pro 0.1.0
+
+Alle Produkttexte sind auf diesen Stand gebracht. Die wichtigsten Änderungen:
+
+- **Form:** Multisite wird jetzt unterstützt, dazu mehrsprachige Formulare mit WPML/Polylang. Pro erlaubt bis zu 10 Dateien je Feld.
+- **Pass:** Serien, Pakete und Kombi-Tickets, Schweizer QR-Rechnung, Selbststorno, „Mein Konto → Tickets“. Der Saalplan ist als experimentell gekennzeichnet.
+- **Affiliate:** Regelgrenzen, Mindestauszahlung je Zahlart, ZUGFeRD. Pro hat neu eine Bestenliste und Team-Provisionen für Sub-Partner (am 30.11. freigegeben).
+- **Review:** bis zu zwei Erinnerungen, Händlerantwort, Kennzeichen „gegen einen Vorteil erhalten“, „nur bestätigte Käufer“.
+- **Workflow:**
+  - Pro: Freigabeschritte (Frist, Menü „Freigaben“), Bewertungsanfragen.
+  - Kern: Einrichtungsassistent, Sprachfassungen.
+- **Course:**
+  - Pro gibt es jetzt (Kurszugänge aus WooCommerce, Gutscheinen und Mitgliedschaften; Kursgutscheine nur mit Pro).
+  - Kern: Kursvorlagen, Kurs duplizieren, Notizen.
+- **Voucher:** Aktivierung physischer Karten ab einem wählbaren bezahlten Status. Pro braucht den Kern im Ordner `voucher-captain`.
+- **License:** Schlüsselformat mit eigenem Präfix, ausgehende Webhooks, Beta-Kanal, Ersatzadresse im Client.
+
+**Zurückgehalten (bleiben laut Inhaberin auf der Website, bis zur Freigabe wird nichts verkauft):**
+- Voucher Captain Pro: alle vier Funktionen
+- Pass Captain Pro: E-Rechnung und Kartenterminal (F1)
+- Affiliate Captain Pro: PayPal-Auszahlungen (F4), Store Credit, Stripe Connect
+- Workflow Captain Pro: ganzes Add-on
+- Course Captain Pro: ganzes Add-on
+
+**Nur im Konzept, ohne Rechteschlüssel:**
+- Course Pro: Lernpfade, erweiterte Drip-Regeln, Zertifikatsdesigner, Gruppenverwaltung, Auswertungen
+- Workflow Pro: Event-Korrelation, Rezeptvorlagen, erweiterte Protokolle
+
+Beide stehen nach der Release-Regel weiter auf der Website.
+
+**Hinweise aus der Prüfung:**
+- Voucher Pro nennt Einstellungen für Firmenbestellungen (Höchstbetrag, Zeilenzahl, Aufbewahrung, Trennzeichen), die bisher nur als Filter oder Konstante gebaut sind.
+- Die FAQ in der readme.txt von Course Captain Pro widerspricht dem Code beim Lizenzende. Auf der Website steht die Fassung, die zum Code passt.
+
 ## Offene Fragen an den Inhaber
 
 1. **Affiliate Captain Pro:** Die Readme nennt zusätzlich Store Credit, Stripe Connect, Leaderboard und Multi-Tier. Der Umfang ist laut To-do nicht entschieden (E5 b). Gehören sie zum Release?

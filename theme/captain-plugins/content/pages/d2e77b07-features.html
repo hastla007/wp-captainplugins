@@ -85,15 +85,19 @@
 <!-- /wp:list-item --><!-- wp:list-item -->
 <li><strong>Eigene Texte je Formular:</strong> Schaltflächentext, Pflichtfeld-Hinweis und Fehlermeldungen passen Sie je Formular an. Die Bestätigungsmail geht in der Sprache der Seite hinaus, auf der das Formular stand.</li>
 <!-- /wp:list-item --><!-- wp:list-item -->
+<li><strong>Mehrsprachige Formulare:</strong> Mit WPML (ab 4.7.0, mit String Translation) oder Polylang (ab 3.7.0) erscheint dasselbe Formular in der Sprache der Seite – Beschriftungen, Hilfetexte, Auswahlbezeichnungen, Meldungen sowie Bestätigungs- und Double-Opt-in-Mail. Sie übersetzen die Texte im Mehrsprachigkeits-Plugin; eingegebene Werte und Optionswerte werden nie übersetzt, Einträge bleiben in einer Liste und merken sich ihre Sprache.</li>
+<!-- /wp:list-item --><!-- wp:list-item -->
 <li><strong>E-Mails mit Ihrem Auftritt:</strong> Logo, Fußzeile etwa für Ihre Firmenangaben, feste Antwortadresse, Format je Formular und ein Test-Versand der echten Bestätigungsmail mit Beispielwerten.</li>
 <!-- /wp:list-item --><!-- wp:list-item -->
-<li><strong>Double-Opt-in je Formular:</strong> Auf Wunsch bestätigt die absendende Person ihre E-Mail-Adresse über einen Link, bevor Aktionen laufen. Gültigkeit des Links und Löschung unbestätigter Einsendungen stellen Sie ein.</li>
+<li><strong>Double-Opt-in je Formular:</strong> Auf Wunsch bestätigt die absendende Person ihre E-Mail-Adresse über einen Link, bevor Aktionen laufen. Gültigkeit des Links und Löschung unbestätigter Einsendungen stellen Sie ein; der Link gilt nie länger, als die Einsendungen des Formulars aufbewahrt werden.</li>
 <!-- /wp:list-item --><!-- wp:list-item -->
-<li><strong>Grenzen und Vorgangsnummer:</strong> Formulare öffnen und schließen zu einem Zeitpunkt oder nach einer Höchstzahl an Einsendungen. Eine Vorgangsnummer mit eigenem Präfix und optionalem Jahresneustart steht als Platzhalter in E-Mails bereit.</li>
+<li><strong>Grenzen und Vorgangsnummer:</strong> Formulare öffnen und schließen zu einem Zeitpunkt oder nach einer Höchstzahl an Einsendungen. Eine Vorgangsnummer mit eigenem Präfix und optionalem Jahresneustart steht als Platzhalter in E-Mails bereit, erscheint in der Eintragsliste und im CSV-Export und lässt sich in der Suche finden.</li>
 <!-- /wp:list-item --><!-- wp:list-item -->
-<li><strong>Spamschutz nach Bedarf:</strong> Ein eingebauter Schutz lässt den Browser eine kleine Rechenaufgabe lösen – ohne externen Dienst. Sendegrenzen sind einstellbar, dieser Schutz lässt sich je Formular verschärfen oder abschalten, und hinter Diensten wie Cloudflare wählen Sie die richtige Quelle der Besucheradresse.</li>
+<li><strong>Spamschutz nach Bedarf:</strong> Ein eingebauter Schutz lässt den Browser eine kleine Rechenaufgabe lösen – ohne externen Dienst. Ohne JavaScript bleibt das Formular nutzbar; solche Einsendungen unterliegen dann einer strengeren Sendegrenze und sind im Eintrag als „Spamprüfung ohne Proof of Work“ markiert. Sendegrenzen sind einstellbar, dieser Schutz lässt sich je Formular verschärfen oder abschalten, und hinter Diensten wie Cloudflare wählen Sie die richtige Quelle der Besucheradresse.</li>
 <!-- /wp:list-item --><!-- wp:list-item -->
 <li><strong>Einstellungen übertragen und nachvollziehen:</strong> Export und Import als JSON-Datei mit Vorschau, ohne Zugangsdaten. Dazu Zurücksetzen je Bereich, ein Änderungsprotokoll (wer hat wann was von welchem auf welchen Wert geändert), WP-CLI-Befehle für Einstellungen und ein eigenes Recht, wer Einstellungen verwalten darf.</li>
+<!-- /wp:list-item --><!-- wp:list-item -->
+<li><strong>Multisite:</strong> Aktivierung auf einzelnen Websites oder im ganzen Netzwerk. Jede Website behält eigene Formulare, Einsendungen und Einstellungen. Die Netzwerkseite <strong>Netzwerkverwaltung → Form Captain</strong> zeigt Schema und Warteschlange je Website (nie Inhalte), migriert alle Websites im Hintergrund und legt Vorgaben für neue Websites fest. Super-Admins ohne eigene Rolle sehen Einsendungen einer Website standardmäßig nicht.</li>
 <!-- /wp:list-item --><!-- wp:list-item -->
 <li><strong>Deinstallation nach Ihrer Wahl:</strong> Daten behalten (Vorgabe) oder nach ausdrücklicher Bestätigung vollständig löschen. Hinweise auf Pro-Funktionen in den Einstellungen lassen sich ausblenden.</li>
 <!-- /wp:list-item --></ul>
@@ -110,11 +114,11 @@
 <!-- /wp:heading -->
 
 <!-- wp:paragraph -->
-<p>Form Captain Pro ergänzt mehrstufige Formulare mit Fortschritt und Fortsetzen-Link, geschützte Uploads mit Typ- und Größenlimits sowie UND-/ODER-Bedingungsgruppen. Steuern Sie Bestätigungen und Benachrichtigungsziele anhand der Antworten. Serverseitige Validierung prüft die Regeln unabhängig von der Browserdarstellung. Für WooCommerce ordnen Sie Produkten einen Käuferfragebogen zu, den Kundinnen und Kunden nach bestätigtem Kauf ausfüllen.</p>
+<p>Form Captain Pro ergänzt mehrstufige Formulare mit Fortschritt und Fortsetzen-Link, geschützte Uploads mit Typ- und Größenlimits und bis zu 10 Dateien je Feld sowie UND-/ODER-Bedingungsgruppen. Steuern Sie Bestätigungen und Benachrichtigungsziele anhand der Antworten. Serverseitige Validierung prüft die Regeln unabhängig von der Browserdarstellung. Für WooCommerce ordnen Sie Produkten einen Käuferfragebogen zu, den Kundinnen und Kunden nach bestätigtem Kauf ausfüllen.</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph -->
-<p>Webhooks übertragen zugeordnete Felder an öffentliche HTTPS-Ziele mit Signatur, Idempotenz, Zeitlimit, Wiederholungen und Jobstatus. Einträge lassen sich als PDF herunterladen. Datei- und PDF-Zugriffe folgen den WordPress-Berechtigungen und Datenschutzregeln.</p>
+<p>Webhooks übertragen zugeordnete Felder an öffentliche HTTPS-Ziele – auf Wunsch auch bei Statusänderungen, Einwilligungswiderrufen und gelöschten Einträgen – mit Signatur, Idempotenz, Zeitlimit, Wiederholungen und Jobstatus. Einträge lassen sich als PDF herunterladen. Datei- und PDF-Zugriffe folgen den WordPress-Berechtigungen und Datenschutzregeln.</p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->
 

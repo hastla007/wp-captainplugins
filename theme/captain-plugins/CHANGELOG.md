@@ -12,6 +12,10 @@ Geprüft mit allen sieben Kern-Plugins (Voucher, Pass, Affiliate, Form, Review, 
 - Generator: Absätze, die mit **In Vorbereitung:** beginnen, werden als Hinweis gestaltet (`.cp-status-note`).
 - `tools/price-check.py` meldet Kauf-Links und fehlende Hinweise bei Add-ons, die in `preise.md` als „(in Vorbereitung)“ markiert sind. Derzeit ist keines markiert: Alle sieben Add-ons sind zum Release vorgesehen (Ablauf in `docs/REDAKTION.md`).
 
+### Plugin-Stand vom 01.12.2026
+- Alle Produkttexte auf Pass 1.7.0, Affiliate 0.22.0, Workflow 0.3.0 und die neuen Funktionen von Form, Review, Course und License Captain gebracht; Course Captain Pro beschrieben.
+- Kompatibilität, Integrationen, Captain Pro, Preise, FAQ, Vergleich, Lösungen und Pro-Installation nachgeführt; Quellen-Links auf `main`.
+
 ### Einstellungen der Suite (Stand 23.11.2026)
 - Produktübersicht und FAQ: Länderprofile als Vorschlag, Geschäftsregeln als Einstellung, Export/Import, Zurücksetzen, Änderungsprotokoll, WP-CLI, Deinstallation mit Wahl.
 - Jedes Produkt mit Abschnitt „Einstellungen und Anpassung an Ihr Land“; Pro-Einstellungen nur zu bestehenden Rechteschlüsseln.

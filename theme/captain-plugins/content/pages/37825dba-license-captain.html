@@ -36,7 +36,7 @@
 <!-- /wp:heading -->
 
 <!-- wp:paragraph -->
-<p>Installieren und aktivieren Sie WooCommerce. Prüfen Sie die Prüfsumme des License-Captain-ZIPs mit der beiliegenden <code>.sha256</code>-Datei. Installieren Sie danach das ZIP über <strong>Plugins → Installieren → Plugin hochladen</strong> und aktivieren Sie License Captain. Die Aktivierung legt die Datenbanktabellen und geplanten Aufgaben an. Unter <strong>WooCommerce → Lizenzeinstellungen</strong> zeigt eine Checkliste „Erste Schritte“, was noch fehlt. In einem Multisite-Netzwerk aktivieren Sie License Captain auf der Shop-Website; jede Website arbeitet als eigener Lizenzserver.</p>
+<p>Installieren und aktivieren Sie WooCommerce. Prüfen Sie die Prüfsumme des License-Captain-ZIPs mit der beiliegenden <code>.sha256</code>-Datei. Installieren Sie danach das ZIP über <strong>Plugins → Installieren → Plugin hochladen</strong> und aktivieren Sie License Captain. Die Aktivierung legt die Datenbanktabellen und geplanten Aufgaben an. Unter <strong>WooCommerce → Lizenzeinstellungen</strong> zeigt eine Checkliste „Erste Schritte“ mit acht Schritten, was noch fehlt; der Schritt „Legen Sie die Regeln Ihres Shops fest“ fragt Länderprofil, Staging-Websites je Live-Website und Kulanzzeit direkt ab. In einem Multisite-Netzwerk aktivieren Sie License Captain auf der Shop-Website; jede Website arbeitet als eigener Lizenzserver.</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:quote -->
@@ -71,6 +71,10 @@
 
 <!-- wp:paragraph -->
 <p>Den Wert für <code>WPLC_RESPONSE_SIGNING_KEY</code> erzeugt <code>wp wplc signing-key --generate</code>. Die Schlüsselringe (Arrays) erlauben eine spätere Rotation, ohne ausgegebene Schlüssel oder aktivierte Websites ungültig zu machen; entfernen oder umbenennen Sie keinen Eintrag, solange Lizenzen oder Installationen ihn nutzen. Die Platzhalter müssen durch unterschiedliche, zufällige Geheimnisse ersetzt werden. Veröffentlichen Sie keine Schlüssel in Screenshots, Supportanfragen oder Logs.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Entscheiden Sie außerdem vor dem ersten Verkauf über das Präfix der Lizenzschlüssel (<strong>Lizenzeinstellungen → Regeln dieses Shops</strong>, Vorgabe <code>WPLC</code>, zum Beispiel <code>ACME</code>). Sobald eine Lizenz existiert, lässt es sich nicht mehr ändern.</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph -->
@@ -120,7 +124,7 @@
 <!-- /wp:heading -->
 
 <!-- wp:paragraph -->
-<p>Binden Sie den License-Captain-Client in jedes Plugin ein, das Sie lizenzieren möchten, und liefern Sie ihn mit dem Plugin aus. Kopieren Sie die Client-Bibliothek mit dem mitgelieferten Exportskript unter dem Namensraum Ihres Plugins. Hinterlegen Sie im Client die HTTPS-Adresse Ihres Lizenzservers, den Produktschlüssel aus Ihrem Katalog und den öffentlichen Signaturschlüssel des Servers (Ausgabe von <code>wp wplc signing-key --field=public_key</code>) laut Client-Dokumentation. Der mitgelieferte Vertragstest prüft Aktivierung, Statusprüfung, Updateabruf und Deaktivierung gegen Ihren Server. Ihre Kunden aktivieren ihren Lizenzschlüssel anschließend direkt in Ihrem Plugin. Konfigurieren Sie Entitlements und erlaubte Updatepakete. Erstellen Sie danach ein Testprodukt, kaufen Sie eine Lizenz im Testmodus und prüfen Sie Aktivierung, Statusanzeige und Updatezugriff.</p>
+<p>Binden Sie den License-Captain-Client in jedes Plugin ein, das Sie lizenzieren möchten, und liefern Sie ihn mit dem Plugin aus. Kopieren Sie die Client-Bibliothek mit dem mitgelieferten Exportskript unter dem Namensraum Ihres Plugins. Hinterlegen Sie im Client die HTTPS-Adresse Ihres Lizenzservers, den Produktschlüssel aus Ihrem Katalog und den öffentlichen Signaturschlüssel des Servers (Ausgabe von <code>wp wplc signing-key --field=public_key</code>) laut Client-Dokumentation. Hinterlegen Sie dabei eine Ersatzadresse auf einer anderen Domain, damit installierte Kopien auch nach einem Umzug des Shops den Server erreichen. Support-Adresse und Platzhalter des Schlüsselfelds übergeben Sie optional beim Export. Der mitgelieferte Vertragstest prüft Aktivierung, Statusprüfung, Updateabruf und Deaktivierung gegen Ihren Server. Ihre Kunden aktivieren ihren Lizenzschlüssel anschließend direkt in Ihrem Plugin. Konfigurieren Sie Entitlements und erlaubte Updatepakete. Erstellen Sie danach ein Testprodukt, kaufen Sie eine Lizenz im Testmodus und prüfen Sie Aktivierung, Statusanzeige und Updatezugriff.</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:quote -->
@@ -134,7 +138,7 @@
 <!-- /wp:heading -->
 
 <!-- wp:paragraph -->
-<p>Laden Sie ein Releasepaket hoch oder registrieren Sie eine HTTPS-Paketadresse mit Prüfsumme. Für hochgeladene Pakete empfiehlt sich ein Verzeichnis außerhalb des Web-Roots (<code>WPLC_PACKAGE_STORAGE_DIR</code>) oder ein privater S3-kompatibler Bucket. Nehmen Sie die API- und Kontoseiten von Seiten- und CDN-Caches aus. Testen Sie Download, Update, Rücknahme eines Releases und Cron-/Action-Scheduler-Verarbeitung. Richten Sie Backups und Monitoring ein.</p>
+<p>Laden Sie ein Releasepaket hoch oder registrieren Sie eine HTTPS-Paketadresse mit Prüfsumme. Für hochgeladene Pakete empfiehlt sich ein Verzeichnis außerhalb des Web-Roots (<code>WPLC_PACKAGE_STORAGE_DIR</code>) oder ein privater S3-kompatibler Bucket: Zugangsschlüssel tragen Sie in wp-config.php ein, Bucket, Region und Endpunkt unter <strong>Lizenzeinstellungen → Updates</strong>, wo „Verbindung testen“ die Verbindung prüft. Ausgehende Webhooks für andere Systeme richten Sie bei Bedarf unter <strong>WooCommerce → Lizenz-Webhooks</strong> ein. Nehmen Sie die API- und Kontoseiten von Seiten- und CDN-Caches aus. Testen Sie Download, Update, Rücknahme eines Releases und Cron-/Action-Scheduler-Verarbeitung. Richten Sie Backups und Monitoring ein.</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:buttons {"className":"cp-actions"} -->
@@ -150,6 +154,6 @@
 <!-- /wp:buttons -->
 
 <!-- wp:paragraph -->
-<p><strong>Kompatibilitätshinweis:</strong> WordPress 7.0 und WooCommerce 11.2.2 sind die Mindestversionen. Getestet werden WordPress 7.0 mit WooCommerce 11.2.2 sowie die aktuelle WordPress-Version mit WooCommerce 11.3.0, jeweils auf PHP 8.5 mit MySQL 9.7 und MariaDB 12.3, mit HPOS und klassischer Bestellspeicherung sowie in einem Multisite-Netzwerk. <a href="/kompatibilitaet/">Vollständige Kompatibilitätsmatrix</a>.</p>
+<p><strong>Kompatibilitätshinweis:</strong> WordPress 7.0 und WooCommerce 11.2.2 sind die Mindestversionen. Getestet werden WordPress 7.0 mit WooCommerce 11.2.2 sowie die aktuelle WordPress-Version mit WooCommerce 11.3.0, jeweils auf PHP 8.5 mit MySQL 9.7 und MariaDB 12.3, zusätzlich die aktuelle Version auf PHP 8.6, mit HPOS und klassischer Bestellspeicherung sowie in einem Multisite-Netzwerk. <a href="/kompatibilitaet/">Vollständige Kompatibilitätsmatrix</a>.</p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->

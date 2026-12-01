@@ -71,7 +71,7 @@ Automatisieren Sie wiederkehrende WordPress- und WooCommerce-Abläufe mit Ereign
 
 ## Course Captain
 
-Bauen Sie Online-Kurse, Schulungen und Prüfungsvorbereitungen mit Modulen, Lektionen, Fragenbank, Smarttrainer, Quiz und Prüfungsmodus auf. Lernende erhalten einen mobilen Lernraum mit Fortschritt und Nachweisen; Course Captain Pro ergänzt Lernpfade, Zertifikatsdesigner, Gruppenverwaltung und Kursverkauf über WooCommerce.
+Bauen Sie Online-Kurse, Schulungen und Prüfungsvorbereitungen mit Modulen, Lektionen, Fragenbank, Smarttrainer, Quiz und Prüfungsmodus auf. Lernende erhalten einen mobilen Lernraum mit Fortschritt und Nachweisen; Course Captain Pro ergänzt Lernpfade, Zertifikatsdesigner, Gruppenverwaltung sowie Kurszugänge aus WooCommerce, Gutscheinen und Mitgliedschaften.
 
 [Features ansehen](/course-captain/features/) · [Course Captain Pro](/course-captain/pro/) · [Kostenlos starten]([Download-URL])
 

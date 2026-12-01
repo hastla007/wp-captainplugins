@@ -41,4 +41,4 @@ Der kostenlose Kern verbindet WordPress und optional WooCommerce mit Bedingungen
 [Integrationen](/workflow-captain/integrationen/) · [Pro-Funktionen und Preise](/workflow-captain/pro/)
 
 ## Kann ich mit Captain Plugins Online-Kurse anbieten?
-Ja, mit Course Captain. Der kostenlose Kern enthält Kurs-Builder, Fragenbank, Smarttrainer, Quiz und Prüfungsmodus sowie Lernnachweise. Course Captain Pro ergänzt Lernpfade, Zertifikatsdesigner, Gruppenverwaltung und den Kursverkauf über WooCommerce. [Course Captain ansehen](/course-captain/)
+Ja, mit Course Captain. Der kostenlose Kern enthält Kurs-Builder, Fragenbank, Smarttrainer, Quiz und Prüfungsmodus sowie Lernnachweise. Course Captain Pro ergänzt Lernpfade, Zertifikatsdesigner, Gruppenverwaltung sowie Kurszugänge aus WooCommerce, Gutscheinen und Mitgliedschaften. [Course Captain ansehen](/course-captain/)

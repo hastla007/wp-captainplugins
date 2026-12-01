@@ -20,7 +20,7 @@
 
 <!-- wp:details -->
 <details class="wp-block-details"><summary>Kann ich eine Website wechseln?</summary><!-- wp:paragraph -->
-<p>Ja. Kunden deaktivieren nicht mehr benötigte Websites im Kundenkonto und geben damit einen Platz frei; nach einem Domainumzug überträgt der Client die Aktivierung auf die neue Adresse. Das Limit zählt Live-Websites; je Live-Website ist eine Staging-Website frei, dazu kommen mindestens fünf lokale Entwicklungsinstallationen.</p>
+<p>Ja. Kunden deaktivieren nicht mehr benötigte Websites im Kundenkonto und geben damit einen Platz frei; nach einem Domainumzug überträgt der Client die Aktivierung auf die neue Adresse. Das Limit zählt Live-Websites; in der Vorgabe ist je Live-Website eine Staging-Website frei, dazu kommen mindestens fünf lokale Entwicklungsinstallationen. Beide Zahlen stellen Sie global oder je Plan ein.</p>
 <!-- /wp:paragraph --></details>
 <!-- /wp:details -->
 
@@ -33,6 +33,12 @@
 <!-- wp:details -->
 <details class="wp-block-details"><summary>Wie erhalten meine Plugins Updates?</summary><!-- wp:paragraph -->
 <p>Sie laden Releases im Shop hoch oder registrieren eine HTTPS-Paketadresse mit Prüfsumme. Der Client in Ihrem Plugin fragt über die signierte API nach Updates und bindet sie in die normale WordPress-Updateanzeige ein; lizenzierte Installationen erhalten kurzlebige Einmal-Downloadlinks.</p>
+<!-- /wp:paragraph --></details>
+<!-- /wp:details -->
+
+<!-- wp:details -->
+<details class="wp-block-details"><summary>Wie sieht ein Lizenzschlüssel aus?</summary><!-- wp:paragraph -->
+<p>Neue Schlüssel haben 34 Zeichen, zum Beispiel <code>WPLC-ABCDE-FGHJK-MNPQR-STVWX-YZ012</code>. Groß- und Kleinschreibung, Leerzeichen und fehlende Bindestriche spielen bei der Eingabe keine Rolle. Statt <code>WPLC</code> können Sie vor dem ersten Verkauf eigene vier Zeichen festlegen. Ältere Schlüssel mit 106 Zeichen bleiben gültig.</p>
 <!-- /wp:paragraph --></details>
 <!-- /wp:details -->
 
@@ -51,6 +57,12 @@
 <!-- wp:details -->
 <details class="wp-block-details"><summary>Funktioniert License Captain mit WooCommerce Subscriptions?</summary><!-- wp:paragraph -->
 <p>License Captain verlängert Lizenzen selbst. Produkte von WooCommerce Subscriptions lassen sich nicht als Lizenzprodukte zuordnen.</p>
+<!-- /wp:paragraph --></details>
+<!-- /wp:details -->
+
+<!-- wp:details -->
+<details class="wp-block-details"><summary>Kann ich Lizenzereignisse an andere Systeme senden?</summary><!-- wp:paragraph -->
+<p>Ja. Unter <strong>WooCommerce → Lizenz-Webhooks</strong> richten Sie Endpunkte ein, die Ereignisse wie neue Lizenz, Statuswechsel, Planwechsel, Aktivierung oder veröffentlichtes Release als signierte HTTPS-Anfrage erhalten. Fehlgeschlagene Zustellungen werden wiederholt und protokolliert.</p>
 <!-- /wp:paragraph --></details>
 <!-- /wp:details -->
 
