@@ -17,9 +17,10 @@ Für Unternehmen, Shops und Agenturen, die Ereignisse zwischen mehreren Captain-
 
 - Provider für Pass Captain, Voucher Captain, Affiliate Captain, Form Captain und Review Captain. Jeder Provider erfordert das jeweilige Kernplugin mit kompatiblem Vertrag und eine gültige Lizenz seines Pro-Add-ons.
 - Gutschein-Aktionen von Voucher Captain als Workflow-Schritte: ausstellen, sperren, reaktivieren und einlösen.
+- Bewertungsanfragen von Review Captain als Workflow-Schritte: eine Einladung zur Bewertung planen oder abbrechen. Voraussetzung ist eine Lizenz von Review Captain Pro, die Bewertungsanfragen umfasst; Einwilligung, Sperrliste, Häufigkeitsgrenze und Versand bleiben bei Review Captain.
 - Suite-Rezeptvorlagen.
 - Eigene Connectoren über einen versionierten Vertrag und separate WordPress-Connector-Plugins; jeder Connector wird vom Betreiber freigegeben.
-- Ein- und ausgehende HMAC-signierte Webhooks und n8n-Verbindungen mit Timestamp-/Replay-Schutz, Schlüsselrotation, Rate-Limits und Zustellstatus.
+- Ein- und ausgehende HMAC-signierte Webhooks und n8n-Verbindungen mit Timestamp-/Replay-Schutz, Schlüsselrotation, Rate-Limits und Zustellstatus; ausgehend zusätzlich mit n8n-Header-Authentifizierung, Basic-Authentifizierung oder n8n-JWT.
 - Netzwerkweite Workflows in Multisite: Ein Ereignis einer Website startet Schritte auf freigegebenen Ziel-Websites; jede teilnehmende Website zählt als eine Website der Lizenz.
 - Event-Korrelation über mehrere Ereignisse und Freigabeschritte.
 - Abbruch geplanter Abläufe bei Refund, Storno, Widerruf oder Opt-out.
@@ -30,12 +31,12 @@ Editor, Wenn/Sonst-Bedingungen, Wartezeiten, Zeitpläne, sichere Wiederholung, V
 ## Zusätzliche Einstellungen in Pro
 
 - Sendefenster und Ruhezeiten je Workflow, ein Feiertagskalender und Höchstzahlen je Empfänger für einzelne Workflows.
-- Freigabeschritte: Sie legen fest, wer genehmigen darf, bis wann und was bei Fristablauf passiert.
-- Ausgehende Webhook-Aufrufe: Aufbewahrung und Wiederholungen selbst einstellen.
+- Freigabeschritte („Auf Freigabe warten“): Je Schritt legen Sie die Frist (1 bis 720 Stunden, Vorgabe 72), den Ausgang bei Fristablauf (ablehnen oder weiterlaufen) und einen optionalen Hinweis an die Genehmigenden fest. Entscheiden können alle, die Workflow Captain verwalten dürfen, unter **Workflow Captain → Freigaben**.
+- Ausgehende Webhook-Aufrufe: Aufbewahrung (gesendete bis 7, fehlgeschlagene bis 30 Tage), Zahl der Wiederholungen (0 bis 8) und längste Wartezeit dazwischen selbst einstellen.
 - Captain-Integrationen je Plugin ein- und ausschalten; die Grenzen der Gutschein-Aktionen sehen Sie auf einen Blick, eingestellt werden sie in Voucher Captain.
-- Multisite: Standardwerte für alle Websites des Netzwerks und Sperren einzelner Einstellungen je Website.
+- Multisite: Vorgaben für die Webhook-Einstellungen aller Websites und unter **Netzwerkverwaltung → Workflow Captain Netzwerk → Festgelegte Einstellungen** einzelne Einstellungen des kostenlosen Kerns für alle Websites festlegen, die dort schreibgeschützt erscheinen. Adressen, Empfängerrollen, Testmodus und das Löschen der Daten bleiben Sache jeder Website; eine Festlegung gilt auf Websites mit eigenem Lizenzplatz.
 
-Länderprofile, Ruhezeit für die ganze Website, Absender und Fußzeile, Testmodus, Export/Import und Zurücksetzen der Einstellungen sowie Aufbewahrung bis 180 Tage bleiben im kostenlosen Kern.
+Einrichtungsassistent, Länderprofile, Ruhezeit, Sendetage und Tagesgrenze für die ganze Website, eigene Zeitzone, Absender und Fußzeile, Sprachfassungen von Nachrichten, Testmodus, Export/Import und Zurücksetzen der Einstellungen sowie Aufbewahrung bis 180 Tage bleiben im kostenlosen Kern.
 
 Keine Task-Credits oder monatlichen Run-Limits. Die Tarife unterscheiden sich ausschließlich nach Live-Websites und Supportstufe.
 

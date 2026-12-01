@@ -17,7 +17,7 @@ Ja. Der Kern ist kostenlos und enthält unbegrenzte Workflows und Ausführungen 
 
 ## Muss WooCommerce installiert sein?
 
-Nein. Workflows mit WordPress-Auslösern und Zeitplänen lassen sich ohne WooCommerce nutzen. Für die WooCommerce-Auslöser (Bestellung angelegt, bezahlt, Statuswechsel, erstattet, storniert) wird WooCommerce 11.2.2 oder neuer benötigt.
+Nein. Workflows mit WordPress-Auslösern und Zeitplänen lassen sich ohne WooCommerce nutzen. Für die WooCommerce-Auslöser (Bestellung angelegt, bezahlt, Statuswechsel, erstattet, storniert) wird WooCommerce 11.2.2 oder neuer benötigt. „Bestellung bezahlt“ löst bei Überweisung, Scheck und Nachnahme nie aus; verwenden Sie dafür den Statuswechsel auf „In Bearbeitung“.
 
 ## Welche Captain-Plugins kann ich verbinden?
 
@@ -41,11 +41,11 @@ Die Pro-Funktionen werden angehalten; betroffene Automationen pausieren. Workflo
 
 ## Kann ich beliebigen PHP-Code oder jede App verbinden?
 
-Nein. Freier PHP-/SQL-Code, willkürliche HTTP-Ziele und eine breite native App-Bibliothek gehören nicht zum V1-Umfang. Eigene Systeme können mit Pro über versionierte Connectoren, signierte Webhooks oder n8n angebunden werden.
+Nein. Freier PHP-/SQL-Code, willkürliche HTTP-Ziele und eine breite native App-Bibliothek gehören nicht zum V1-Umfang. Eigene Systeme können mit Pro über versionierte Connectoren, signierte Webhooks oder n8n angebunden werden. Bis Workflow Captain Pro erscheint, laufen eigene Connectoren auch im kostenlosen Kern.
 
 ## Kann ich Workflow Captain an mein Land und meine Abläufe anpassen?
 
-Ja, im kostenlosen Kern. Länderprofile für Deutschland, Österreich, die Schweiz, die EU allgemein und andere Länder schlagen Werte wie Ruhezeiten, Einwilligung für Werbe-Nachrichten und Aufbewahrungsfristen vor; Sie sehen Vorher und Nachher und bestätigen jede Änderung. Danach passen Sie alles selbst an und übertragen die Einstellungen per Export und Import auf weitere Websites. Die Vorschläge ersetzen keine Rechtsberatung.
+Ja, im kostenlosen Kern. Länderprofile für Deutschland, Österreich, die Schweiz, die EU allgemein und andere Länder schlagen Werte für Ruhezeit, Sendetage, Tagesgrenze je Kunde, Aufbewahrungsfristen und Zeitzone vor; Sie sehen Vorher und Nachher und bestätigen jede Änderung. Der Einrichtungsassistent unter **Workflow Captain → Einrichtung** führt durch Länderprofil, Absender und Fußzeile. Danach passen Sie alles selbst an und übertragen die Einstellungen per Export und Import auf weitere Websites. Die Vorschläge ersetzen keine Rechtsberatung.
 
 ## Welche Voraussetzungen gelten?
 

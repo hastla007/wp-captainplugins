@@ -1,7 +1,7 @@
 ---
 url: /course-captain/pro/
 seo_title: Course Captain Pro – Lernpfade, Zertifikate, Kursverkauf
-meta_description: Course Captain Pro ergänzt Lernpfade, Drip-Inhalte, Prüfungen, Zertifikatsdesigner, Gruppen, Auswertungen und Kurszugänge aus WooCommerce, Gutscheinen und Mitgliedschaften.
+meta_description: Course Captain Pro: Lernpfade, Drip-Inhalte, Zertifikatsdesigner, Gruppen, Auswertungen und Kurszugänge aus WooCommerce, Gutscheinen und Mitgliedschaften.
 focus_keyphrase: Course Captain Pro
 ---
 
