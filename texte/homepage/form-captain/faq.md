@@ -41,7 +41,11 @@ Ja, im kostenlosen Kern. Länderprofile für Deutschland, Österreich, die Schwe
 
 ## Benötige ich WooCommerce?
 
-Nein. Form Captain ist für eigenständige Formulare gedacht und greift nicht in WooCommerce ein. WooCommerce (ab Version 11.2) wird nur für die Käuferfragebögen von Form Captain Pro benötigt.
+Nein. Form Captain ist für eigenständige Formulare gedacht und greift nicht in WooCommerce ein. WooCommerce (ab Version 11.2.2) wird nur für die Käuferfragebögen von Form Captain Pro benötigt.
+
+## Unterstützt Form Captain mehrsprachige Websites und Multisite?
+
+Ja, beides im kostenlosen Kern. Mit WPML (ab 4.7.0) oder Polylang (ab 3.7.0) erscheint ein Formular in der Sprache der Seite; Sie übersetzen die Texte im Mehrsprachigkeits-Plugin. In einem WordPress-Netzwerk aktivieren Sie Form Captain je Website oder netzwerkweit; jede Website behält eigene Formulare und Einsendungen. Für Form Captain Pro zählt im Netzwerk jede Website mit aktivem Pro als eigene Live-Website.
 
 ## Kann ich eigene Systeme anbinden?
 

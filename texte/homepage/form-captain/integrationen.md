@@ -13,6 +13,10 @@ Form Captain speichert eine Einsendung zuerst als WordPress-Eintrag. Optionale I
 
 Der Form-Captain-Kern funktioniert ohne WooCommerce und greift nicht in Warenkorb, Checkout oder Bestellungen ein. Form Captain Pro ergänzt Käuferfragebögen: Sie ordnen einem Produkt ein Formular zu, das Kundinnen und Kunden nach bestätigter Zahlung je Bestellposition ausfüllen. Unterstützt werden HPOS und der klassische Bestellspeicher sowie Bestellungen aus klassischem und Block-Checkout; die Zuordnung erfolgt im klassischen Produkteditor. Checkout-Felder, Zahlungen und Bestellstatus bleiben unverändert.
 
+## Mehrsprachigkeit mit WPML und Polylang
+
+Nutzt Ihre Website WPML (ab 4.7.0, mit String Translation) oder Polylang (ab 3.7.0), meldet Form Captain beim Veröffentlichen alle Formulartexte beim Mehrsprachigkeits-Plugin an. Dort übersetzen Sie sie; das Formular erscheint in der Sprache der aufgerufenen Seite. Es bleibt ein Formular mit einer gemeinsamen Eintragsliste. Die Funktion gehört zum kostenlosen Kern.
+
 ## Pass Captain
 
 Veranstalter wählen im Event von Pass Captain ein Form-Captain-Formular als Anmeldung oder für Helfer-/Ausstelleranfragen aus; der Eventbezug wird signiert übergeben. Eine Anfrage erscheint im Event als „zu prüfen“. Ein Form-Eintrag allein reserviert keinen Platz und stellt kein Ticket aus; gebucht wird nur durch Ihr Personal.
