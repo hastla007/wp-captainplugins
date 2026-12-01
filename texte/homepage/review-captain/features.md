@@ -11,7 +11,7 @@ Review Captain bringt eigene Kundenstimmen und extern veröffentlichte Bewertung
 
 ## Review-Verwaltung im WordPress-Admin
 
-Behalten Sie Bewertungen mit Quelle, Profil, Bewertungsart, Datum, Sprache und Sichtbarkeit im Blick. Suchen, filtern, freigeben, ablehnen oder archivieren Sie Einträge – einzeln oder als Massenaktion mit Pflichtbegründung. Ein Review-Datensatz zeigt Originaltext und Herkunft, statt die Quelle hinter einem einheitlichen, nicht nachvollziehbaren Gesamtscore zu verstecken.
+Behalten Sie Bewertungen mit Quelle, Profil, Bewertungsart, Datum, Sprache und Sichtbarkeit im Blick. Suchen, filtern, freigeben, ablehnen oder archivieren Sie Einträge – einzeln oder als Massenaktion mit Pflichtbegründung. Ein Review-Datensatz zeigt Originaltext und Herkunft, statt die Quelle hinter einem einheitlichen, nicht nachvollziehbaren Gesamtscore zu verstecken. Auf eigene, auf Ihrer Website abgegebene Bewertungen antworten Sie im Bearbeiten-Fenster öffentlich mit Text und Datum; die Antwort erscheint unter der Bewertung und verändert weder Bewertung noch Durchschnitt.
 
 ## Externe Bewertungen transparent kuratieren
 
@@ -29,7 +29,7 @@ Basisstatistiken beziehen sich auf die ausgewählten bzw. angezeigten Reviews. P
 
 Review Captain Pro plant Anfragen nach einem bestätigten Erlebnis – etwa nach einer erfüllten Leistung, tatsächlichen Gutscheinverwendung oder bestätigten Eventteilnahme. Der bloße Kauf oder die Gutscheinausstellung reicht nicht; bei WooCommerce legen Sie fest, welcher Bestellstatus die erbrachte Leistung bestätigt. Pro Erlebnis und Empfänger wird höchstens eine Anfrage geplant; Verzögerung, Ruhezeit, Ausschlüsse und Opt-out werden berücksichtigt. Es wird nicht nach Zufriedenheit gefiltert.
 
-Eine optionale Erinnerung kann pro Kampagne aktiviert werden; sie ist standardmäßig ausgeschaltet und folgt derselben Deduplizierungs-, Versandberechtigungs- und Opt-out-Regel.
+Erinnerungen sind standardmäßig ausgeschaltet. Erlauben Sie sie in den Einstellungen und aktivieren Sie sie in der Kampagne, folgen bis zu zwei Erinnerungen je Einladung – nach derselben Deduplizierungs-, Versandberechtigungs- und Opt-out-Regel. Wer über den Einladungslink im eigenen Bewertungsformular bereits bewertet hat, erhält keine Erinnerung mehr; Bewertungen auf externen Plattformen kann Review Captain nicht erkennen.
 
 ## Profile und Plattformen verbinden
 
@@ -41,7 +41,7 @@ Der stabile öffentliche Connectorvertrag, Entwicklerdokumentation und ein Refer
 
 ## Workflow Captain sicher anbinden
 
-Mit Review Captain Pro erhält Workflow Captain die Suite-Ereignisse „Review erstellt“, „Status geändert“ und „Review entfernt“ – ohne Namen, E-Mail-Adressen und Reviewtexte. Review Captain behält Versandberechtigung, Opt-out, Deduplizierung, Plattformziel und Moderation unter eigener Kontrolle.
+Mit Review Captain Pro erhält Workflow Captain die Suite-Ereignisse „Review erstellt“, „Status geändert“ und „Review entfernt“ – ohne Namen, E-Mail-Adressen und Reviewtexte. Mit den Pro-Funktionen für automatisierte Bewertungsanfragen und Captain-Suite-Anbindungen kann ein Workflow außerdem Bewertungsanfragen über Review Captain planen und abbrechen. Review Captain behält Versandberechtigung, Opt-out, Deduplizierung, Plattformziel und Moderation unter eigener Kontrolle; es gelten dieselben Kampagnen- und Frequenzregeln wie für die eigene Warteschlange.
 
 ## Zusätzliche Funktionen im Kern
 
@@ -63,15 +63,16 @@ Lokale Einreichungen erhalten Einwilligung, Honeypot, Rate-Limit und Moderation.
 
 Alle hier genannten Einstellungen gehören zum kostenlosen Kern. Review Captain Pro ergänzt nur die Einstellungen seiner eigenen Funktionen.
 
-- **Länderprofile als Vorschlag:** Für Deutschland, Österreich, die Schweiz, die EU allgemein und sonstige Länder schlägt Review Captain passende Werte vor, etwa Datumsformat, Aufbewahrungsfristen und einen Entwurf für den Prüfhinweis. Sie sehen jede Änderung vorher und nachher und übernehmen sie bewusst; nichts wird still überschrieben. Werte mit rechtlicher Bedeutung sind als ungeprüft gekennzeichnet – Kennzeichnungspflichten und Einwilligungen prüfen Sie als Betreiber selbst.
-- **Transparenz an der Bewertung:** Ein eigener Hinweis „So prüfen wir Bewertungen“ erscheint an Widgets und Formular. Die Bezeichnungen der Prüfstufen, etwa „Verifizierter Kauf“, passen Sie an; die Stufe selbst lässt sich nicht verändern.
+- **Länderprofile als Vorschlag:** Für Deutschland, Österreich, die Schweiz, die EU allgemein und sonstige Länder schlägt Review Captain passende Werte vor, etwa Datumsformat, Aufbewahrungsfristen, Formular- und Hinweistexte sowie Darstellung; mit Review Captain Pro auch Vorgaben für Bewertungsanfragen wie das Versandfenster. Sie sehen jede Änderung vorher und nachher und übernehmen nur die Zeilen, die Sie auswählen; nichts wird still überschrieben. Werte mit rechtlicher Bedeutung sind als ungeprüft gekennzeichnet – Kennzeichnungspflichten und Einwilligungen prüfen Sie als Betreiber selbst.
+- **Transparenz an der Bewertung:** Ein eigener Hinweis „So prüfen wir Bewertungen“ erscheint an Widgets und Formular. Die Bezeichnungen der Prüfstufen, etwa „Verifizierter Kauf“, passen Sie an; die Stufe selbst lässt sich nicht verändern. Bewertungen, für die ein Vorteil gewährt wurde, markieren Sie mit dem Kennzeichen „Gegen einen Vorteil erhalten“ – auch über CSV-Import; es ist an der Bewertung immer sichtbar, und solche Bewertungen erhalten keine strukturierten Daten. Zeigt ein Widget nur Bewertungen ab einer Mindeststernzahl oder bestimmter Plattformen, erscheint automatisch ein Hinweis darauf; die Zusammenfassung rechnet weiter über alle freigegebenen Bewertungen. Den Sternefilter können Sie global abschalten.
+- **Nur bestätigte Käufer:** Auf Wunsch nimmt das Bewertungsformular nur Bewertungen an, deren Kauf oder Teilnahme bestätigt ist – etwa über eine bezahlte WooCommerce-Bestellung des Produkts oder einen Einladungslink aus Review Captain Pro –, optional mit einer Frist seit dem Kauf. Alle anderen sehen statt des Formulars einen klaren Hinweis.
 - **Eigene Texte und Anrede:** Einwilligungstext, Feldbeschriftungen, Schaltfläche und Hinweis zur E-Mail-Nutzung lassen sich anpassen. Die deutsche Oberfläche folgt der WordPress-Sprache wahlweise mit „du“ oder „Sie“.
 - **Benachrichtigungen nach Ihren Abläufen:** Empfänger, Betreff und Text der Benachrichtigung bei neuen Bewertungen, Meldungen und Fragen bestimmen Sie selbst, ebenso die Gründe, aus denen Besucher eine Bewertung melden können.
 - **Moderationsregeln:** Bewertungen mit bestimmten Wörtern, Links oder E-Mail-Domains werden zur Prüfung zurückgehalten, nie still gelöscht. Dazu kommen Mindest-Ausfüllzeit und ein zuschaltbarer, eingebauter Spamschutz ohne Anfragen an externe Dienste.
-- **Aufbewahrung:** Fristen für Kontaktadressen, freigegebene und abgelehnte Bewertungen, Korrekturvorschläge und Protokolle legen Sie in Tagen fest. Solange keine Frist für Kontaktadressen gesetzt ist, weist der Website-Zustand darauf hin.
+- **Aufbewahrung:** Fristen für Kontaktadressen von Bewertungen und Produktfragen, freigegebene und abgelehnte Bewertungen, Korrekturvorschläge und Protokolle legen Sie in Tagen fest; der Reiter zeigt vorab, wie viele Einträge betroffen sind. Neue Installationen starten mit 365 Tagen für Kontaktadressen. Solange keine Frist für Kontaktadressen gesetzt ist, weisen Website-Zustand und Dashboard darauf hin.
 - **Darstellung:** Stern- und Akzentfarbe, Anzeige als Sterne, Zahl oder beides, Nachkommastellen des Durchschnitts, Vorgaben für neue Widgets sowie strukturierte Daten je Inhaltsart und ab einer Mindestzahl von Bewertungen.
 - **Rollen und Rechte:** Moderation, Quellen, Anfragen, Berichte, Vertrauenszeichen, Datenschutz und Einstellungen vergeben Sie je Rolle getrennt – die Einstellungen sind nicht an den Administrator gebunden.
-- **Sichern, übertragen, zurücksetzen:** Export und Import der Einstellungen als JSON-Datei mit Vorschau „bisher/neu“, ohne Zugangsdaten; Wiederherstellen des letzten Stands sowie Zurücksetzen je Reiter oder insgesamt. Für den Betrieb stehen die Einstellungen auch per WP-CLI bereit.
+- **Sichern, übertragen, zurücksetzen:** Export und Import der Einstellungen als JSON-Datei mit Vorschau „bisher/neu“, ohne Zugangsdaten; Kontaktangaben wie Empfänger- und Absenderadressen nur, wenn Sie „Mit Kontaktangaben exportieren“ wählen. Dazu kommen das Wiederherstellen des letzten Stands mit Vorschau der Änderungen sowie Zurücksetzen je Reiter oder insgesamt. Für den Betrieb stehen die Einstellungen auch per WP-CLI bereit.
 - **Nachvollziehbar und sauber:** Ein Änderungsprotokoll zeigt, wer wann welchen Wert von alt nach neu geändert hat; sensible Angaben werden gekürzt oder maskiert. Ungültige Eingaben werden am Feld gemeldet statt still korrigiert. Bei der Deinstallation bleiben Ihre Daten standardmäßig erhalten; gelöscht wird nur nach ausdrücklicher Bestätigung. Hinweise auf Pro-Funktionen in den Einstellungen sind ausblendbar.
 
 [Review Captain Pro ansehen](/review-captain/pro/) · [Installation und Voraussetzungen](/review-captain/installation/) · [FAQ](/review-captain/faq/)

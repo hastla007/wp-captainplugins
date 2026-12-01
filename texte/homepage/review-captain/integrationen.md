@@ -23,7 +23,7 @@ Mit Review Captain Pro lösen Sie Bewertungsanfragen über einen von Ihnen festg
 - **Pass Captain:** Anfrage nach bestätigtem Check-in bzw. bestätigter Teilnahme, sofern das Ereignis vom Quellplugin bereitgestellt wird; Absage, Erstattung und Nichtteilnahme können offene Anfragen ausschließen.
 - **Affiliate Captain:** Qualitätsauswertungen zu Partnerempfehlungen, ohne Reviews automatisch in Provisionen oder Partnerfreigaben umzuwandeln.
 - **Form Captain:** lokale Review-Einreichung über ein Formular; neue Einträge bleiben bis zur Moderation pending und unverified.
-- **Workflow Captain:** Empfang der Review-Ereignisse, siehe unten.
+- **Workflow Captain:** Empfang der Review-Ereignisse und Planen von Anfragen, siehe unten.
 
 Für Kursabschlüsse ist kein eigener Suite-Adapter vorgesehen; Kurs- und Buchungssysteme lassen sich über einen kundenspezifischen Connector anbinden.
 
@@ -37,11 +37,11 @@ Der Connector-Manager zeigt Kompatibilität, verfügbare Aktionen, Konfiguration
 
 ## Faire Anfrage-Automation
 
-Pro Erlebnis und Empfänger gilt dieselbe Anfragegrenze über alle verbundenen Auslöser. Kampagnenziel und neutrale Formulierung gelten für alle geeigneten Empfänger gleich; Zufriedenheit oder Sterne verändern weder Ziel noch Versand. Eine spätere Erinnerung ist optional, standardmäßig aus und bleibt derselben Erlebnis-/Empfängergrenze unterworfen.
+Pro Erlebnis und Empfänger gilt dieselbe Anfragegrenze über alle verbundenen Auslöser. Kampagnenziel und neutrale Formulierung gelten für alle geeigneten Empfänger gleich; Zufriedenheit oder Sterne verändern weder Ziel noch Versand. Bis zu zwei Erinnerungen je Einladung sind optional, standardmäßig aus und bleiben derselben Erlebnis-/Empfängergrenze unterworfen; nach einer Bewertung über den Einladungslink entfallen sie.
 
 ## Workflow Captain
 
-Workflow Captain verarbeitet nach der gemeinsamen Suite-Spezifikation die Ereignisse „Review erstellt“, „Status geändert“ und „Review entfernt“ – ohne Namen, E-Mail-Adressen, Reviewtexte und IP-Adressen. Befehle an Review Captain, etwa zum Planen von Anfragen, gehören nicht zu dieser Anbindung. Review Captain bleibt für Versandberechtigung, Einladungsgrenze, Opt-out, Plattformziel und Moderation verantwortlich; Workflow Captain kann diese Regeln nicht umgehen.
+Workflow Captain verarbeitet nach der gemeinsamen Suite-Spezifikation die Ereignisse „Review erstellt“, „Status geändert“ und „Review entfernt“ – ohne Namen, E-Mail-Adressen, Reviewtexte und IP-Adressen. Mit den Pro-Funktionen für automatisierte Bewertungsanfragen und Captain-Suite-Anbindungen kann ein Workflow außerdem Anfragen über den Workflow-Dienst von Review Captain planen und abbrechen; dabei gelten dieselben Kampagnen-, Einwilligungs-, Opt-out-, Duplikat- und Frequenzregeln wie für die eigene Warteschlange. Review Captain bleibt für Versandberechtigung, Einladungsgrenze, Opt-out, Plattformziel und Moderation verantwortlich; Workflow Captain kann diese Regeln nicht umgehen.
 
 ## Klare Grenzen der Verbindungen
 

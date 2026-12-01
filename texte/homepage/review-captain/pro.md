@@ -11,12 +11,12 @@ Wenn mehrere Profile und Plattformen zusammenkommen, bündelt Review Captain Pro
 
 ## Funktionen für Reviews, Anfragen und Social Proof
 
-- Offizielle Plattformverbindungen und synchronisierte Reviews von Google Business Profile, Trustpilot, Trusted Shops/eTrusted, Apple App Store und Google Play – abhängig von Anbieterfreigabe, Kontotyp und Nutzungsrechten. Die Verbindungen lesen Reviews nur; Antworten auf Plattform-Reviews werden nicht über Review Captain veröffentlicht.
+- Offizielle Plattformverbindungen und synchronisierte Reviews von Google Business Profile, Trustpilot, Trusted Shops/eTrusted, Apple App Store und Google Play – abhängig von Anbieterfreigabe, Kontotyp und Nutzungsrechten. Die Verbindungen lesen Reviews nur; Antworten auf Plattform-Reviews werden nicht über Review Captain veröffentlicht; Antworten auf eigene Bewertungen Ihrer Website sind im kostenlosen Kern enthalten.
 - Mehrere Unternehmensprofile, Standorte, Shops und Apps pro Website.
 - Zeitgesteuerter Sync im Hintergrund mit Status, Wiederholungen, Tagesbudget und Fehlerhinweisen; Zugangsdaten werden verschlüsselt gespeichert.
 - Zentrale Review-Inbox mit Filtern nach Plattform, Zeitraum, Rating, Sprache, Profil, Produkt und Sichtbarkeit.
 - Offizielle Anbieter-Widgets (Trustpilot TrustBox, Trusted Shops Trustbadge, eTrusted-Review-Widget), die erst nach Klick oder Einwilligung der Besucher geladen werden.
-- Bewertungsanfragen nach einem bestätigten Erlebnis wie erfüllter Leistung, eingelöstem Gutschein oder tatsächlicher Eventteilnahme – mit Kampagnen, Verzögerung, Vorlagen und Vorschau, Versandfenster, Tageslimit, Ruhezeit, Ausschlüssen, Abmeldelink und Versandprotokoll. Pro Erlebnis und Empfänger gilt eine Anfragegrenze; eine optionale Erinnerung ist standardmäßig ausgeschaltet und bleibt derselben Grenze unterworfen. Ein Kauf allein genügt nicht. Der Versand erfolgt über die Mailfunktion Ihrer eigenen WordPress-Website.
+- Bewertungsanfragen nach einem bestätigten Erlebnis wie erfüllter Leistung, eingelöstem Gutschein oder tatsächlicher Eventteilnahme – mit Kampagnen, Verzögerung, Vorlagen und Vorschau, Versandfenster, Tageslimit, Ruhezeit, Ausschlüssen, Abmeldelink und Versandprotokoll. Pro Erlebnis und Empfänger gilt eine Anfragegrenze; bis zu zwei Erinnerungen sind möglich, standardmäßig ausgeschaltet, derselben Grenze unterworfen und entfallen, sobald über den Einladungslink im eigenen Bewertungsformular bewertet wurde. Ein Kauf allein genügt nicht. Der Versand erfolgt über die Mailfunktion Ihrer eigenen WordPress-Website.
 - WooCommerce-Anfragen nach einem von Ihnen festgelegten Bestellstatus (Standard: abgeschlossen), mit mehreren Produkten in einer Anfrage; Erstattung und Storno stoppen offene Anfragen. Versendet wird erst, wenn Sie eine Versandgrundlage ausdrücklich gewählt haben.
 - Erweiterte Review-Layouts: Karussell, Masonry, Bewertungs-Badge je Plattform, Plattform-Bewertungsleiste, Testimonial-Wall, Auszeichnungen und Gütesiegel sowie schwebendes Trust-Badge – per Block oder Shortcode.
 - Designoptionen für Anzahl, Quelle, Datum, Sprache, Sterne, Layout und „Mehr laden“.
@@ -25,14 +25,14 @@ Wenn mehrere Profile und Plattformen zusammenkommen, bündelt Review Captain Pro
 - Bewertungsleiste mit getrennten Quellenratings, Profilverweisen und transparent ausgewiesener Review-Anzahl; ein plattformübergreifender Gesamtscore ist standardmäßig ausgeschaltet.
 - Captain-Suite-Anbindungen an Voucher Captain, Pass Captain, Form Captain und Affiliate Captain mit Statusseite je Adapter.
 - Pro-Connector-Manager für separate lokale Projekt-Connectoren: Fähigkeiten, Vertragskompatibilität, Konfiguration, Testlauf, Jobstatus und Diagnose zentral verwalten.
-- Anbindung an Workflow Captain über die Suite-Ereignisse: Review erstellt, Status geändert, Review entfernt – ohne Namen, E-Mail-Adressen und Reviewtexte. Ein Workflow kann Consent, Opt-out, Deduplizierung und Moderation nicht umgehen.
+- Anbindung an Workflow Captain über die Suite-Ereignisse: Review erstellt, Status geändert, Review entfernt – ohne Namen, E-Mail-Adressen und Reviewtexte. Zusammen mit den automatisierten Bewertungsanfragen kann ein Workflow Anfragen über Review Captain planen und abbrechen. Ein Workflow kann Consent, Opt-out, Deduplizierung und Moderation nicht umgehen.
 - Lizenzverwaltung für 1, 5 oder 25 Live-Websites; jeder Plan enthält denselben Pro-Funktionsumfang.
 
 ## Pro-Einstellungen
 
 Die Einstellungen der Pro-Funktionen erscheinen direkt in den Einstellungen von Review Captain, an der Stelle der jeweiligen Funktion. Länderprofile, Export und Import, Änderungsprotokoll und Aufbewahrungsfristen bleiben Teil des kostenlosen Kerns.
 
-- **Bewertungsanfragen:** Absendername und -adresse, Versandzeiten, Tageslimit, Mindestabstand je Empfänger und die optionale Erinnerung; dazu Einladungs-E-Mails mit Logo und Fußzeile, eine deutsche Standardvorlage und eine eigene Aufbewahrungsfrist für Anfragen.
+- **Bewertungsanfragen:** Absendername und -adresse, Versandzeiten, Tageslimit, Mindestabstand je Empfänger und bis zu zwei Erinnerungen je Einladung; dazu Einladungs-E-Mails mit Logo und Fußzeile, eine deutsche Standardvorlage und eine eigene Aufbewahrungsfrist für Anfragen.
 - **Plattform-Abgleich:** wie oft jede Quelle auf neue Bewertungen geprüft und in welchem Rhythmus sie vollständig abgeglichen wird.
 - **Medien in Erfahrungsberichten:** Video an oder aus und Größenobergrenzen je Medienart.
 - **Auswertungen:** Standard-Zeitraum und Mindestmenge, ab der Werte angezeigt werden (nicht unter fünf).

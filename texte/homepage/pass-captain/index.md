@@ -13,7 +13,7 @@ Pass Captain begleitet Ihren Ablauf vom ersten Termin bis zum Einlass. Verwalten
 
 ## Für Events, Kurse und Verleih
 
-Erstellen Sie Einzeltermine oder Serien, definieren Sie Preisstufen und veröffentlichen Sie Kalender über Blöcke, Shortcodes oder iCal. Bieten Sie Reservierungen, Sitzplatzwahl, Teilnehmerfelder, Festival- und Mitgliedspässe sowie Gästelisten an.
+Erstellen Sie Einzeltermine oder Serien, definieren Sie Preisstufen und veröffentlichen Sie Kalender über Blöcke, Shortcodes oder iCal. Bieten Sie Reservierungen, Sitzplatzwahl (in diesem Release experimentell), Teilnehmerfelder, Pakete und Kombi-Tickets, Festival- und Mitgliedspässe sowie Gästelisten an.
 
 ## Verkauf nach Ihrem Setup
 

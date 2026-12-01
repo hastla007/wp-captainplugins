@@ -21,6 +21,6 @@ Leiten Sie zufriedene Kunden nicht zu öffentlichen Plattformen und unzufriedene
 
 Übermitteln Sie nur Angaben, die für die Anfrage nötig sind. Prüfen Sie Sprache, Empfänger, Opt-out, Ausschlusszustände, Versandprotokoll und Anbieterbedingungen. Bei Nutzung eines externen E-Mail-Dienstes muss der Datenfluss transparent sein.
 
-Review Captain Pro unterstützt Regelsteuerung für geeignete Ereignisse und dokumentiert geplante, gesendete, übersprungene oder fehlgeschlagene Anfragen.
+Review Captain Pro unterstützt Regelsteuerung für geeignete Ereignisse und dokumentiert geplante, gesendete, beantwortete, übersprungene oder fehlgeschlagene Anfragen. Wird für eine Bewertung ein Vorteil gewährt, etwa ein Gutschein, lässt sich das im kostenlosen Kern mit dem sichtbaren Kennzeichen „Gegen einen Vorteil erhalten“ ausweisen.
 
 [Review-Anfragen mit Review Captain](/review-captain/pro/) · [Datenschutz und Support](/support/)
