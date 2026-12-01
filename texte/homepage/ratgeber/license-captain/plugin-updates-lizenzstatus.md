@@ -15,11 +15,11 @@ Ordnen Sie einem Lizenzplan Entitlements zu. Damit bestimmen Sie, welche Produkt
 
 ## Den Client in Ihr Plugin einbinden
 
-Binden Sie den License-Captain-Client in Ihr Plugin ein und liefern Sie ihn mit Ihrem Plugin aus. Der Client fragt Lizenzstatus und Berechtigungen über signierte Requests bei Ihrem Server ab und prüft die Ed25519-Signatur der Antworten gegen den öffentlichen Schlüssel, den Sie im Plugin hinterlegen. Ein Offline-Fenster überbrückt kurze Ausfälle des Servers, Fehlerfälle zeigt er verständlich an. Ihre Kunden aktivieren den Lizenzschlüssel direkt in Ihrem Plugin.
+Binden Sie den License-Captain-Client in Ihr Plugin ein und liefern Sie ihn mit Ihrem Plugin aus. Der Client fragt Lizenzstatus und Berechtigungen über signierte Requests bei Ihrem Server ab und prüft die Ed25519-Signatur der Antworten gegen den öffentlichen Schlüssel, den Sie im Plugin hinterlegen. Ein Offline-Fenster (Vorgabe 14 Tage, einstellbar von 2 bis 90 Tagen) überbrückt Ausfälle des Servers; ist eine Ersatzadresse hinterlegt, fragt der Client sie, wenn die erste Adresse nicht oder nur mit einer Weiterleitung antwortet. Fehlerfälle zeigt er verständlich an. Ihre Kunden aktivieren den Lizenzschlüssel direkt in Ihrem Plugin.
 
 ## Releases bereitstellen
 
-Laden Sie Release-ZIPs in einen privaten Speicher oder S3-kompatiblen Bucket oder registrieren Sie eine HTTPS-Paketadresse mit SHA-256-Prüfsumme. Releases lassen sich veröffentlichen und wieder zurückziehen. Kunden mit gültigem Updatezugriff erhalten die Updates in der normalen WordPress-Updateanzeige, geladen über kurzlebige Einmal-Downloadlinks.
+Laden Sie Release-ZIPs in einen privaten Speicher oder S3-kompatiblen Bucket oder registrieren Sie eine HTTPS-Paketadresse mit SHA-256-Prüfsumme. Releases lassen sich veröffentlichen und wieder zurückziehen; vor jeder Auslieferung prüft der Server ein hochgeladenes Paket erneut gegen seine Prüfsumme. Beta-Versionen geben Sie global oder je Plan frei, und Ihre Kunden können sie auf der Lizenzseite wählen, wenn Sie das im Client erlauben. Kunden mit gültigem Updatezugriff erhalten die Updates in der normalen WordPress-Updateanzeige, geladen über kurzlebige Einmal-Downloadlinks.
 
 ## Release-Notizen sichtbar machen
 

@@ -11,7 +11,7 @@ Kunden sollten ihre gekauften Lizenzen und die zugehörigen Produktinformationen
 
 ## Lizenzübersicht einbinden
 
-License Captain ergänzt das WooCommerce-Kundenkonto automatisch um die Seite **Lizenzen**. Dieselbe Liste können Sie mit dem Block „Meine Lizenzen“ oder dem Shortcode `[wplc_licenses]` an jeder anderen Stelle einbinden. Kunden sehen dort Schlüssel, Status, Plan, Laufzeit und aktivierte Websites und können Websites deaktivieren, verlängern, den Plan wechseln, das aktuelle Release herunterladen, Mitbenutzer einladen oder die Lizenz übergeben.
+License Captain ergänzt das WooCommerce-Kundenkonto automatisch um die Seite **Lizenzen**; Adresse, Menüname und Zahl der Einträge je Seite stellen Sie unter **WooCommerce → Lizenzeinstellungen → Kundenkonto** ein. Dieselbe Liste können Sie mit dem Block „Meine Lizenzen“ oder dem Shortcode `[wplc_licenses]` an jeder anderen Stelle einbinden. Kunden sehen dort Schlüssel, Status, Plan, Laufzeit und aktivierte Websites und können Websites deaktivieren, verlängern, den Plan wechseln, das aktuelle Release herunterladen, Mitbenutzer einladen oder die Lizenz übergeben. Mit der Einstellung „Lizenzschlüssel nur auf Anforderung anzeigen“ erscheint ein Schlüssel erst nach Klick auf „Lizenzschlüssel anzeigen“; jede Anzeige wird protokolliert und je Konto und Stunde begrenzt.
 
 ## Produkt-Release-Notizen ausgeben
 
@@ -23,7 +23,7 @@ Der Block „Preistabelle“ oder der Shortcode `[wplc_pricing]` zeigt die Plän
 
 ## Kundenführung verbessern
 
-Verlinken Sie aus der Lizenzübersicht zur Installationsanleitung, zum Support und zum jeweiligen Produkt-Changelog. So finden Kunden den nächsten Schritt, ohne lange suchen zu müssen.
+Tragen Sie unter **Lizenzeinstellungen → Texte und Support** Ihre Support-Adresse und Support-Seite ein; Installationsschritte, Dokumentationslink und Plannamen je Produkt und Sprache liefern Sie in der Katalogdatei mit. Konto und Lizenz-E-Mail zeigen sie dann neben der Lizenz. Verlinken Sie zusätzlich zum jeweiligen Produkt-Changelog. So finden Kunden den nächsten Schritt, ohne lange suchen zu müssen.
 
 ## Vor der Veröffentlichung prüfen
 
