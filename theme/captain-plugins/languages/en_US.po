@@ -63,10 +63,6 @@ msgid "SKU %s existiert bereits und wurde nicht verändert."
 msgstr "SKU %s already exists and was left unchanged."
 
 #: inc/catalog.php
-msgid "Priority"
-msgstr "Priority"
-
-#: inc/catalog.php
 msgid "Standard"
 msgstr "Standard"
 

@@ -33,7 +33,7 @@ Die Pro-Lizenz gilt für Ihre Website. Ob ein Lernender einen bestimmten Kurs ö
 |---|---:|---|
 | Single | 1 | Standard |
 | Business | 5 | Standard |
-| Agency | 25 | Priority |
+| Agency | 25 | Standard |
 
 Jeder Plan enthält den vollständigen Pro-Funktionsumfang. Den aktuellen Jahrespreis sehen Sie direkt beim jeweiligen Plan im Shop.
 

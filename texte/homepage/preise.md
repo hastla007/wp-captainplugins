@@ -19,7 +19,7 @@ Die kostenlosen Kern-Plugins können Sie unabhängig von Captain Pro einsetzen. 
 | Form Captain Pro | 59 € / Jahr | 129 € / Jahr | 249 € / Jahr |
 | Workflow Captain Pro | 129 € / Jahr | 229 € / Jahr | 399 € / Jahr |
 
-Alle Pläne enthalten den vollständigen Pro-Funktionsumfang des jeweiligen Add-ons. Die Website-Limits beziehen sich auf Live-Websites. Alle Add-ons verwenden die Pläne Single, Business und Agency. Standard-Support gilt für den kleineren Site-Umfang, Priority-Support für Agency. Verbindliche Antwortzeiten und Supportkanal werden in den Tarifunterlagen noch nicht festgelegt.
+Alle Pläne enthalten den vollständigen Pro-Funktionsumfang des jeweiligen Add-ons. Die Website-Limits beziehen sich auf Live-Websites. Alle Add-ons verwenden die Pläne Single, Business und Agency. Alle Pläne enthalten Standard-Support. Verbindliche Antwortzeiten und Supportkanal werden in den Tarifunterlagen noch nicht festgelegt.
 
 ## Was ist enthalten?
 
@@ -50,7 +50,7 @@ Review Captain Pro ist mit den Plänen Single (1 Live-Website), Business (5) und
 
 ## Course Captain Pro
 
-Course Captain Pro ist mit den Plänen Single (1 Live-Website), Business (5) und Agency (25) erhältlich. Alle Pro-Funktionen – Lernpfade, erweiterte Drip-Regeln, Lösungserklärungen, erweiterte Prüfungen, Zertifikatsdesigner, Gruppenverwaltung, Auswertungen und WooCommerce-Kurszugänge – sind in jedem Plan enthalten; Agency bietet Priority-Support. Den aktuellen Jahrespreis sehen Sie direkt beim jeweiligen Plan im Shop.
+Course Captain Pro ist mit den Plänen Single (1 Live-Website), Business (5) und Agency (25) erhältlich. Alle Pro-Funktionen – Lernpfade, erweiterte Drip-Regeln, Lösungserklärungen, erweiterte Prüfungen, Zertifikatsdesigner, Gruppenverwaltung, Auswertungen und WooCommerce-Kurszugänge – sind in jedem Plan enthalten, ebenso Standard-Support. Den aktuellen Jahrespreis sehen Sie direkt beim jeweiligen Plan im Shop.
 
 [Course Captain Pro ansehen](/course-captain/pro/)
 
