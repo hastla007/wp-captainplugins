@@ -46,7 +46,7 @@ Keine Task-Credits oder monatlichen Run-Limits. Die Tarife unterscheiden sich au
 |---|---:|---:|---|
 | Single | 129 € | 1 | Standard |
 | Business | 229 € | 5 | Standard |
-| Agency | 399 € | 25 | Priority |
+| Agency | 399 € | 25 | Standard |
 
 Die Preise gelten pro Jahr und werden im WooCommerce-Shop mit dessen Steuerkonfiguration dargestellt. Verlängerungen erfolgen zum gleichen gespeicherten Preis. Verbindliche Reaktionszeiten werden nicht zugesagt, solange sie nicht im Supportbetrieb festgelegt sind.
 

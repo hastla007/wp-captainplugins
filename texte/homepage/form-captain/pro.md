@@ -58,7 +58,7 @@ Mit Workflow Captain Pro verarbeiten Sie Ereignisse von Form Captain nach dem Sp
 |---|---:|---:|---|
 | Single | 59 € | 1 | Standard |
 | Business | 129 € | 5 | Standard |
-| Agency | 249 € | 25 | Priorisiert |
+| Agency | 249 € | 25 | Standard |
 
 Alle Pläne enthalten denselben Pro-Funktionsumfang, Updates und Support während der aktiven Laufzeit. Je Live-Website ist eine Staging-Aktivierung enthalten; Development-Aktivierungen zählen nicht zum Site-Limit. In einem WordPress-Netzwerk zählt jede Website mit aktivem Pro als eigene Live-Website; Sie aktivieren die Lizenz auf der Lizenzseite der jeweiligen Website. Es gibt keine Lifetime-Lizenz und keine kostenpflichtigen Einzel-Add-ons.
 

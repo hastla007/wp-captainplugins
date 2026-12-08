@@ -36,4 +36,4 @@ Mit Affiliate Captain Pro ergänzen Sie signierte Webhooks, erweiterte REST-API,
 
 Affiliate Captain benötigt WordPress 7.0+ und PHP 8.5+ mit sodium und dom. zip wird für den Programmexport benötigt. WooCommerce ist optional ab Version 11.2.2; unterstützt werden HPOS, Classic- und Blocks-Checkout. Das Affiliate-Captain-Pro-Add-on setzt ebenfalls WordPress 7.0+ voraus.
 
-Single und Business enthalten Standard-Support; Agency enthält Priority-Support. [Alle Systemanforderungen und Integrationen](/kompatibilitaet/).
+Alle Pläne enthalten Standard-Support. [Alle Systemanforderungen und Integrationen](/kompatibilitaet/).

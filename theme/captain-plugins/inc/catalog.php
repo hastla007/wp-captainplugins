@@ -68,7 +68,7 @@ function captain_plugins_setup_plan_rows(): array {
 				'plan_key' => $plan_key,
 				'price' => (string) $price,
 				'limit' => $product_limits[ $plan_key ],
-				'support' => 'agency' === $plan_key ? 'priority' : $product['support'],
+				'support' => $product['support'],
 				'sku' => 'cp-' . str_replace( '-pro', '', $product_key ) . '-' . $plan_key,
 				'title' => sprintf( '%1$s – %2$s (%3$d %4$s, jährlich)', $product['name'], ucfirst( $plan_key ), $product_limits[ $plan_key ], 1 === $product_limits[ $plan_key ] ? 'Website' : 'Websites' ),
 			);
@@ -190,7 +190,7 @@ function captain_plugins_setup_create_products(): array {
 			$product->set_downloadable( false );
 			$product->set_catalog_visibility( 'hidden' );
 			/* translators: 1: product name, 2: number of live websites, 3: support level. */
-			$product->set_short_description( sprintf( _n( 'Jahreslizenz für %1$s. %2$d Live-Website; %3$s-Support. Pro-Funktionen und Updates während der aktiven Laufzeit.', 'Jahreslizenz für %1$s. %2$d Live-Websites; %3$s-Support. Pro-Funktionen und Updates während der aktiven Laufzeit.', (int) $row['limit'], 'captain-plugins' ), $row['product_name'], $row['limit'], 'priority' === $row['support'] ? __( 'Priority', 'captain-plugins' ) : __( 'Standard', 'captain-plugins' ) ) );
+			$product->set_short_description( sprintf( _n( 'Jahreslizenz für %1$s. %2$d Live-Website; %3$s-Support. Pro-Funktionen und Updates während der aktiven Laufzeit.', 'Jahreslizenz für %1$s. %2$d Live-Websites; %3$s-Support. Pro-Funktionen und Updates während der aktiven Laufzeit.', (int) $row['limit'], 'captain-plugins' ), $row['product_name'], $row['limit'], __( 'Standard', 'captain-plugins' ) ) );
 			$product_id = $product->save();
 			if ( ! $product_id ) {
 				++$result['errors'];

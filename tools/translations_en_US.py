@@ -11,7 +11,6 @@ EN = {
     "Dein Benutzerkonto darf keine WooCommerce-Produkte verwalten.": "Your user account is not allowed to manage WooCommerce products.",
     "Die Konzeptpreise sind in Euro. Stelle zuerst die WooCommerce-Währung auf EUR, bevor die Preisentwürfe angelegt werden.": "The draft prices are in euros. Set the WooCommerce currency to EUR before creating the price drafts.",
     "SKU %s existiert bereits und wurde nicht verändert.": "SKU %s already exists and was left unchanged.",
-    "Priority": "Priority",
     "Standard": "Standard",
     "WooCommerce konnte „%s“ nicht speichern.": "WooCommerce could not save “%s”.",
     "Der Lizenzplan für „%s“ ist bereits anders zugeordnet und wurde nicht geändert.": "The license plan for “%s” is already mapped differently and was left unchanged.",

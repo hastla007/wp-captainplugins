@@ -41,7 +41,7 @@ Der Smarttrainer priorisiert neue, zuletzt falsch beantwortete und fällige Frag
 
 Course Captain Free enthält Kurs-Builder mit Kursvorlagen und Duplizieren, Fragenbank mit neun Fragetypen, Smarttrainer, Übungs- und Prüfungsmodus, Text- und Dateiaufgaben mit Bewertung, Selbstanmeldung und manuelle Freigabe, einfache zeitgesteuerte Freigabe von Modulen, Gruppen-Grundfunktionen, Lernnachweise mit Online-Prüfung, private Lernnotizen, Gutenberg-Blöcke und Shortcodes. Course Captain Pro erweitert das um Lernpfade, erweiterte Drip-Regeln, Lösungserklärungen, erweiterte Bewertungen, Zertifikatsdesigner, Gruppenverwaltung, Kohortenauswertungen, Kurszugänge aus WooCommerce, Gutscheinen und Mitgliedschaften sowie Suite-Integrationen.
 
-Die Pro-Pläne decken 1, 5 oder 25 Live-Websites ab. Alle Pro-Funktionen sind in jedem Plan enthalten; Agency bietet priorisierten Support. Die Jahrespreise sehen Sie im Shop.
+Die Pro-Pläne decken 1, 5 oder 25 Live-Websites ab. Alle Pro-Funktionen sind in jedem Plan enthalten, ebenso Standard-Support. Die Jahrespreise sehen Sie im Shop.
 
 [Features im Detail](/course-captain/features/) · [Course Captain Pro](/course-captain/pro/) · [Häufige Fragen](/course-captain/faq/)
 

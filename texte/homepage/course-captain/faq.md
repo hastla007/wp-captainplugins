@@ -47,7 +47,7 @@ Ja, mit Course Captain Pro. Sie verbinden die Pläne eines Mitgliedschafts-Plugi
 Ja, über optionale Integrationen: Kursgutscheine mit Voucher Captain (über Course Captain Pro), Live-Termine mit Pass Captain, Anmeldeformulare mit Form Captain, Kursbewertungen mit Review Captain, Provisionen mit Affiliate Captain und Abläufe mit Workflow Captain. Jede Verbindung setzt das jeweilige Plugin in einer kompatiblen Version voraus. Course Captain funktioniert auch ohne diese Plugins.
 
 ## Welche Pro-Pläne gibt es?
-Single für 1, Business für 5 und Agency für 25 Live-Websites. Jeder Plan enthält alle Pro-Funktionen; Agency bietet Priority-Support. Den Jahrespreis sehen Sie im Shop.
+Single für 1, Business für 5 und Agency für 25 Live-Websites. Jeder Plan enthält alle Pro-Funktionen und Standard-Support. Den Jahrespreis sehen Sie im Shop.
 
 ## Was passiert, wenn meine Pro-Lizenz endet?
 Der kostenlose Kern läuft weiter. Kurse, Fortschritte, Ergebnisse und ausgestellte Nachweise bleiben erhalten und exportierbar; neue Pro-Aktionen sind bis zur Verlängerung gesperrt. Zugänge aus Käufen, Gutscheinen und Mitgliedschaften laufen weiter, Erstattungen und Kündigungen beenden sie weiterhin; neue Zugänge aus diesen Quellen entstehen erst nach der Verlängerung.

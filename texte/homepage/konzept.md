@@ -96,7 +96,7 @@ Ein eigenes Produkt für WordPress-Plugin-Hersteller und Softwareanbieter, beste
 
 **Workflow Captain Pro:** Provider für alle Captain-Plugins; versionierte SDK-/Projekt-Connectoren; signierte Webhooks; Event-Korrelation, erweiterte Bedingungsgruppen, If/Else und Freigaben; geplante Queue-Aktionen mit Refund-/Storno-/Opt-out-Abbruch; Retry/Backoff, idempotentes Replay, Dead-letter, Audit, Rezeptvorlagen sowie schema-geprüfter Import/Export. Alle Funktionen sind in jedem Plan enthalten; keine Task-Credits oder monatlichen Run-Limits.
 
-**Preise und Voraussetzungen:** Single 129 €/Jahr für 1 Live-Website, Business 229 €/Jahr für 5, Agency 399 €/Jahr für 25. Standard-Support für Single/Business, Priority für Agency. Produktkonzept: WordPress 6.8+, PHP 8.3+, WooCommerce optional ab 8.0. Diese Angaben sind festgelegte Konzeptwerte; getestete Kombinationen sowie Provider-Mindestversionen werden vor Release verifiziert.
+**Preise und Voraussetzungen:** Single 129 €/Jahr für 1 Live-Website, Business 229 €/Jahr für 5, Agency 399 €/Jahr für 25. Standard-Support in allen Plänen. Produktkonzept: WordPress 6.8+, PHP 8.3+, WooCommerce optional ab 8.0. Diese Angaben sind festgelegte Konzeptwerte; getestete Kombinationen sowie Provider-Mindestversionen werden vor Release verifiziert.
 
 **Sicherheits- und Scopegrenzen:** Fachplugins bleiben Eigentümer ihrer Objekte und Geschäftslogik. Workflow Captain verwendet öffentliche Providerverträge; kein direkter Tabellenzugriff, freier PHP-/SQL-Code oder beliebige Webhook-Ziele. Keine Cloud-Plattform, Taskabrechnung, native App-Bibliothek oder autonome KI-Workflows in v1. Projektbezogene BoatingSchool-/LearnBoating-Verbindungen sind separate Connector-Arbeiten und werden nicht als Standardintegration verkauft.
 
@@ -112,7 +112,7 @@ Ein eigenes Produkt für WordPress-Plugin-Hersteller und Softwareanbieter, beste
 
 **Course Captain Pro:** Lernpfade, Drip-Inhalte, erweiterte Prüfungs- und Bewertungsregeln mit Tutor-Feedback, Zertifikatsdesigner, delegierte Gruppenverwaltung, Kohortenauswertungen mit CSV-Export, WooCommerce-Kurszugänge, Suite-Integrationen und Webhooks.
 
-**Preise und Voraussetzungen:** Pläne Single (1 Live-Website), Business (5) und Agency (25) mit vollem Pro-Umfang; Standard-Support für Single/Business, Priority für Agency. **Preis noch nicht festgelegt** – Website zeigt „Jahrespreis im Shop“. WordPress 6.8+, PHP 8.5+, MySQL 9.7 (LTS) oder MariaDB 12.3 (LTS); WooCommerce optional. Multisite in v1 nicht zugesagt.
+**Preise und Voraussetzungen:** Pläne Single (1 Live-Website), Business (5) und Agency (25) mit vollem Pro-Umfang; Standard-Support in allen Plänen. **Preis noch nicht festgelegt** – Website zeigt „Jahrespreis im Shop“. WordPress 6.8+, PHP 8.5+, MySQL 9.7 (LTS) oder MariaDB 12.3 (LTS); WooCommerce optional. Multisite in v1 nicht zugesagt.
 
 **Sicherheits- und Scopegrenzen:** Kurszugang (Enrollment) und Pro-Lizenz der Website sind strikt getrennt. Jedes Suite-Plugin bleibt Eigentümer seiner Daten; Integrationen nur über öffentliche, versionierte Verträge. Keine fachgebundenen Altmodule, keine KI-Bewertung offener Antworten, kein eigener Checkout, kein amtlicher Prüfungsnachweis.
 
@@ -202,7 +202,7 @@ Ein eigenes Produkt für WordPress-Plugin-Hersteller und Softwareanbieter, beste
 | Course Captain Pro | Preis offen | Preis offen | Preis offen |
 | Review Captain Pro | Preis laut aktuellem Shopkatalog | Preis laut aktuellem Shopkatalog | Preis laut aktuellem Shopkatalog |
 
-Alle Premiumfunktionen des jeweiligen Add-ons sind in jedem Tarif enthalten; die Stufen unterscheiden sich nach Website-Anzahl. Standard-Support ist für Single und Business vorgesehen, Priority für Agency. License Captain wird separat verkauft; eigene Preise und Pläne stehen auf einer separaten Produktseite und werden mit dem License-Captain-Shopkatalog abgeglichen. Preisangaben werden vor dem Livegang mit der WooCommerce-Preisdarstellung (Netto/Brutto), Verlängerung, Widerruf und tatsächlichem Shopkatalog abgeglichen.
+Alle Premiumfunktionen des jeweiligen Add-ons sind in jedem Tarif enthalten; die Stufen unterscheiden sich nach Website-Anzahl. Alle Pläne enthalten Standard-Support. License Captain wird separat verkauft; eigene Preise und Pläne stehen auf einer separaten Produktseite und werden mit dem License-Captain-Shopkatalog abgeglichen. Preisangaben werden vor dem Livegang mit der WooCommerce-Preisdarstellung (Netto/Brutto), Verlängerung, Widerruf und tatsächlichem Shopkatalog abgeglichen.
 
 ### B. Produktseiten – Seitenvorlagen und Inhalte
 

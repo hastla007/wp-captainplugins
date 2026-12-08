@@ -398,9 +398,9 @@ def plan_name(cell: str) -> tuple[str, str]:
 
 
 def support_for(plan: str, page_text: str) -> str:
-    if not re.search(r"Agency enthält Priority-Support|Priority-Support für Agency", page_text):
+    if not re.search(r"Alle Pläne enthalten Standard-Support", page_text):
         return ""
-    return "Priority-Support" if plan == "Agency" else "Standard-Support"
+    return "Standard-Support"
 
 
 def plan_cards(item: str, page_text: str) -> list[str] | None:

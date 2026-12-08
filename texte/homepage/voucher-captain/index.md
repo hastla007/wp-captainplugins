@@ -37,4 +37,4 @@ Verarbeiten Sie Firmenbestellungen per CSV-Empfängerliste, bieten Sie Wallet-P�
 
 Voucher Captain benötigt WordPress 7.0+, PHP 8.5+ sowie WooCommerce 11.2.2+; PHP muss GD, mbstring und zip bereitstellen. Für die gemeinsame Installation mit Voucher Captain Pro gelten dieselben Mindestversionen. HPOS, klassische Bestellspeicherung sowie Block-Warenkorb und Block-Kasse sind abgedeckt. Optional unterstützt Voucher Captain WooCommerce Subscriptions, WPML/WCML, Polylang, gängige Mehrwährungs-Erweiterungen, Flexible Product Fields/Checkout Fields sowie WP Pass Captain und WP Affiliate Captain.
 
-Single und Business enthalten Standard-Support; Agency enthält Priority-Support. [Alle Systemanforderungen und Integrationen](/kompatibilitaet/).
+Alle Pläne enthalten Standard-Support. [Alle Systemanforderungen und Integrationen](/kompatibilitaet/).

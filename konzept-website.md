@@ -145,7 +145,7 @@ Die Features-Seite führt alle Fähigkeiten nach Arbeitsablauf gruppiert auf. Di
 - Pro-Angebote zeigen ihre jeweiligen Jahrespreise und Site-Limits aus `texte/homepage/preise.md`: Voucher Captain Pro 129/229/399 €, Pass Captain Pro 169/299/549 €, Affiliate Captain Pro 229/399/699 €, Form Captain Pro 49/99/199 € (Solo/Studio/Agency) und Workflow Captain Pro 129/229/399 € (Single/Business/Agency) für 1/5/25 Websites. Review Captain Pro wird mit dem Shoppreis dargestellt, bis konkrete Beträge feststehen.
 - Website-Limits (1/5/25 Live-Websites) direkt am Tarifnamen und Preis anzeigen.
 - Deutlich erklären: Kern-Plugins kostenlos; jedes Pro-Add-on enthält dessen vollen Pro-Funktionsumfang; License Captain wird auf Pro- und Preisseiten nicht erwähnt.
-- Standard- bzw. Priority-Support entsprechend der vorhandenen Tariftexte beschriften. Keine Antwortzeit versprechen, solange nicht festgelegt.
+- Alle Pläne (Single, Business, Agency) als Standard-Support beschriften; Priority-Support wird zum Start nicht angeboten (Entscheidung vom 08.12.2026). Keine Antwortzeit versprechen, solange nicht festgelegt.
 - Preise, Steuerbehandlung, Verlängerung und Checkout-URLs vor Veröffentlichung mit dem Shop synchronisieren. Solange offen, nicht durch Platzhalterpreise im Live-Shop publizieren.
 - Mobil: gestapelte Tarifkarten oder zugänglicher Produktselektor; niemals eine unbeschriftete, abgeschnittene Vergleichstabelle erzwingen.
 

@@ -33,7 +33,7 @@ Pro enthält mehrstufige Formulare mit Fortsetzen-Link, geschützte Datei-Upload
 
 ## Was kostet Form Captain Pro?
 
-Single kostet 59 € pro Jahr für 1 Live-Website, Business 129 € für 5 Live-Websites und Agency 249 € für 25 Live-Websites, jeweils zzgl. Umsatzsteuer. Alle Pläne enthalten dieselben Pro-Funktionen; Agency enthält priorisierten Support.
+Single kostet 59 € pro Jahr für 1 Live-Website, Business 129 € für 5 Live-Websites und Agency 249 € für 25 Live-Websites, jeweils zzgl. Umsatzsteuer. Alle Pläne enthalten dieselben Pro-Funktionen, ebenso Standard-Support.
 
 ## Kann ich Form Captain an die Regeln meines Landes anpassen?
 

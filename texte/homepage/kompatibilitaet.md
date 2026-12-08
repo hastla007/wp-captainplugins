@@ -77,16 +77,16 @@ Drittanbieter-Zahlungsdienste benötigen ein eigenes Konto und passende Zugangsd
 
 | Produkt | Kostenloses Kern-Plugin | Captain-Pro-Plan |
 |---|---|---|
-| Voucher Captain | Produktdokumentation; konkreten öffentlichen Supportkontakt vor Veröffentlichung ergänzen | Single und Business: Standard-Support. Agency: Priority-Support. |
-| Pass Captain | Dokumentation und GitHub Issues; Sicherheitsmeldungen über private GitHub Security Advisories | Single und Business: Standard-Support. Agency: Priority-Support. |
-| Affiliate Captain | Produktdokumentation; konkreten öffentlichen Supportkontakt vor Veröffentlichung ergänzen | Single und Business: Standard-Support. Agency: Priority-Support. |
-| Form Captain | Dokumentation und veröffentlichte öffentliche Supportkanäle | Single/Business: Standard; Agency: Priority. Umfang und Kanal stehen beim Kauf. |
-| Review Captain | Dokumentation und veröffentlichte öffentliche Supportkanäle | Single/Business: Standard; Agency: Priority. Umfang und Kanal stehen beim Kauf. |
-| Workflow Captain | Dokumentation und veröffentlichte öffentliche Supportkanäle | Single/Business: Standard; Agency: Priority. Umfang und Kanal stehen beim Kauf. |
-| Course Captain | Dokumentation und veröffentlichte öffentliche Supportkanäle | Single/Business: Standard; Agency: Priority. Umfang und Kanal stehen beim Kauf. |
+| Voucher Captain | Produktdokumentation; konkreten öffentlichen Supportkontakt vor Veröffentlichung ergänzen | Alle Pläne: Standard-Support. |
+| Pass Captain | Dokumentation und GitHub Issues; Sicherheitsmeldungen über private GitHub Security Advisories | Alle Pläne: Standard-Support. |
+| Affiliate Captain | Produktdokumentation; konkreten öffentlichen Supportkontakt vor Veröffentlichung ergänzen | Alle Pläne: Standard-Support. |
+| Form Captain | Dokumentation und veröffentlichte öffentliche Supportkanäle | Alle Pläne: Standard. Umfang und Kanal stehen beim Kauf. |
+| Review Captain | Dokumentation und veröffentlichte öffentliche Supportkanäle | Alle Pläne: Standard. Umfang und Kanal stehen beim Kauf. |
+| Workflow Captain | Dokumentation und veröffentlichte öffentliche Supportkanäle | Alle Pläne: Standard. Umfang und Kanal stehen beim Kauf. |
+| Course Captain | Dokumentation und veröffentlichte öffentliche Supportkanäle | Alle Pläne: Standard. Umfang und Kanal stehen beim Kauf. |
 | License Captain | Eigenes Produkt (Server und Client); Preise und Supportumfang gemäß License-Captain-Plan | Supportstufe richtet sich nach dem gewählten License-Captain-Plan. |
 
-Die Tarife ordnen **Single (1 Live-Website)** und **Business (5 Live-Websites)** dem Standard-Support zu. **Agency (25 Live-Websites)** enthält Priority-Support. Verbindliche Reaktionszeiten und abschließende kommerzielle Supportkanäle sind in den Tarifunterlagen nicht festgelegt; deshalb werden hier keine Antwortzeitversprechen gemacht.
+Alle Pläne – **Single (1 Live-Website)**, **Business (5 Live-Websites)** und **Agency (25 Live-Websites)** – enthalten Standard-Support. Verbindliche Reaktionszeiten und abschließende kommerzielle Supportkanäle sind in den Tarifunterlagen nicht festgelegt; deshalb werden hier keine Antwortzeitversprechen gemacht.
 
 ## Quellen in den Repositories
 
