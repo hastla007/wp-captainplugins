@@ -9,7 +9,7 @@ focus_keyphrase: Workflow Captain FAQ
 
 ## Was macht Workflow Captain?
 
-Workflow Captain verbindet WordPress- und WooCommerce-Ereignisse sowie Zeitpläne mit Bedingungen, Wartezeiten und Aktionen. Pro ergänzt Captain-Suite-Provider, Webhooks und n8n, eigene Connectoren, netzwerkweite Multisite-Workflows, erweiterte Logik und längere Protokolle.
+Workflow Captain verbindet WordPress- und WooCommerce-Ereignisse sowie Zeitpläne mit Bedingungen, Wartezeiten und Aktionen. Pro ergänzt Captain-Suite-Provider, Webhooks und n8n, netzwerkweite Multisite-Workflows, erweiterte Logik und längere Protokolle.
 
 ## Ist Workflow Captain kostenlos?
 
@@ -41,7 +41,7 @@ Die Pro-Funktionen werden angehalten; betroffene Automationen pausieren. Workflo
 
 ## Kann ich beliebigen PHP-Code oder jede App verbinden?
 
-Nein. Freier PHP-/SQL-Code, willkürliche HTTP-Ziele und eine breite native App-Bibliothek gehören nicht zum V1-Umfang. Eigene Systeme können mit Pro über versionierte Connectoren, signierte Webhooks oder n8n angebunden werden. Bis Workflow Captain Pro erscheint, laufen eigene Connectoren auch im kostenlosen Kern.
+Nein. Freier PHP-/SQL-Code, willkürliche HTTP-Ziele und eine breite native App-Bibliothek gehören nicht zum V1-Umfang. Eigene Systeme lassen sich über separate Connector-Plugins nach einem versionierten Vertrag oder mit Pro über signierte Webhooks und n8n anbinden.
 
 ## Kann ich Workflow Captain an mein Land und meine Abläufe anpassen?
 

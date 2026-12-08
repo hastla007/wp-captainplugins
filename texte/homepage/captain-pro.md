@@ -16,7 +16,7 @@ Starten Sie mit dem kostenlosen Kern-Plugin. Ergänzen Sie die Funktionen, die I
 - **Affiliate Captain Pro:** Webhooks, erweiterte REST-API, White-Label-Partnerportal und automatische PayPal-Auszahlungen, mehrere Programme, eine Bestenliste im Partnerbereich und Team-Provisionen für Sub-Partner für wachsende Partnernetzwerke.
 - **Review Captain Pro:** Plattformverbindungen, Sync, faire Bewertungsanfragen, Projekt-Connector-Management, Social-Proof-Widgets und Auswertungen.
 - **Form Captain Pro:** mehrstufige Formulare, sichere Uploads, UND-/ODER-Regeln mit Routing, Webhooks, PDF-Ausgaben und WooCommerce-Käuferfragebögen.
-- **Workflow Captain Pro:** Captain-Suite-Provider, Event-Korrelation, Freigabeschritte, signierte Webhooks und n8n, eigene Connectoren, Bewertungsanfragen von Review Captain und längere Protokolle.
+- **Workflow Captain Pro:** Captain-Suite-Provider, Event-Korrelation, Freigabeschritte, signierte Webhooks und n8n, Bewertungsanfragen von Review Captain und längere Protokolle.
 - **Course Captain Pro:** Lernpfade, erweiterte Drip-Regeln (feste Termine, Kampagnen, Gruppen-Drip), Lösungserklärungen, erweiterte Prüfungen, Zertifikatsdesigner, Gruppenverwaltung, Kohortenauswertungen sowie Kurszugänge aus WooCommerce, Gutscheinen und Mitgliedschaften.
 
 Jeder Plan umfasst die Pro-Funktionen des jeweiligen Add-ons. Sie wählen nach der Zahl Ihrer Live-Websites.

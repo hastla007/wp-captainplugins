@@ -7,7 +7,7 @@ focus_keyphrase: Workflow Captain Integrationen
 
 # Workflow Captain Integrationen
 
-Workflow Captain nutzt Providerverträge, damit Ereignisse und Aktionen zwischen Plugins nachvollziehbar und versioniert bleiben. Free deckt WordPress Core, WooCommerce und Zeitpläne ab. Pro ergänzt die Captain Suite, eigene Connectoren, signierte Webhooks und n8n.
+Workflow Captain nutzt Providerverträge, damit Ereignisse und Aktionen zwischen Plugins nachvollziehbar und versioniert bleiben. Free deckt WordPress Core, WooCommerce und Zeitpläne ab. Pro ergänzt die Captain Suite, signierte Webhooks und n8n.
 
 ## WordPress und WooCommerce im kostenlosen Kern
 
@@ -27,7 +27,7 @@ Für jede Verbindung müssen das Fachplugin mit kompatiblem Providervertrag und 
 
 ## Webhooks, n8n und eigene Connectoren
 
-Pro unterstützt signierte Ein- und Ausgangswebhooks und n8n-Verbindungen sowie einen versionierten Vertrag für separate Connector-Plugins. Webhooks verwenden konfigurierte HTTPS-Ziele, HMAC-Signatur mit Zeitfenster, Rate-Limits und Replay-Schutz; für n8n stehen ausgehend zusätzlich Header-, Basic- und JWT-Authentifizierung bereit. Connectoren deklarieren Ereignisse und Datenfelder in einem Manifest; jeder Connector ist ab Werk aus und wird vom Betreiber freigegeben, personenbezogene Felder nur ausdrücklich. Direkte Tabellenzugriffe und freie Codeausführung sind ausgeschlossen. Bis Workflow Captain Pro erscheint, laufen eigene Connectoren auch im kostenlosen Kern; danach setzen sie Workflow Captain Pro voraus.
+Pro unterstützt signierte Ein- und Ausgangswebhooks und n8n-Verbindungen. Für eigene Systeme gibt es außerdem einen versionierten Vertrag für separate Connector-Plugins. Webhooks verwenden konfigurierte HTTPS-Ziele, HMAC-Signatur mit Zeitfenster, Rate-Limits und Replay-Schutz; für n8n stehen ausgehend zusätzlich Header-, Basic- und JWT-Authentifizierung bereit. Connectoren deklarieren Ereignisse und Datenfelder in einem Manifest; jeder Connector ist ab Werk aus und wird vom Betreiber freigegeben, personenbezogene Felder nur ausdrücklich. Direkte Tabellenzugriffe und freie Codeausführung sind ausgeschlossen.
 
 Projektbezogene Verbindungen zu eigenen Fachsystemen, etwa einer Lern- oder Buchungsplattform, sind keine pauschal enthaltenen Standardintegrationen. Sie erfordern ein separates Connector-Plugin, passende Schnittstellen und abgestimmte Datenfreigaben.
 

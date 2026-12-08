@@ -52,7 +52,7 @@ return [
 		"social_description" => "",
 		"social_image" => "theme:assets/social/captain-pro.jpg",
 		"has_placeholders" => false,
-		"source_hash" => "9a8817b81c1313dcda2e86e268922fa48d86295c49f69c36ece9d8b3ba25d9f0",
+		"source_hash" => "b5833502bb0da66a3c197a163c2deaa376d8ad74fd4ec57ab599293a7857af96",
 		"source_file" => "texte/homepage/captain-pro.md",
 	],
 	[
@@ -171,7 +171,7 @@ return [
 		"social_description" => "",
 		"social_image" => "theme:assets/social/startseite.jpg",
 		"has_placeholders" => true,
-		"source_hash" => "b62002287491b07e9f821bc2625fa67b9d077addd062410fe952ce753f0915aa",
+		"source_hash" => "626a6430c19798a5edfc91882f602d4e6ee3034f97d42ede2a79c1604c905434",
 		"source_file" => "texte/homepage/integrationen.md",
 	],
 	[
@@ -386,7 +386,7 @@ return [
 		"social_description" => "",
 		"social_image" => "theme:assets/social/workflow-captain.jpg",
 		"has_placeholders" => true,
-		"source_hash" => "5046f209fb3d3c672ad938c3afc436723df44d3562f1fa97a076d2edc3544b93",
+		"source_hash" => "108acb2f4d13b3a72a1f605914f434da977aace14912b1d29772fdd501517768",
 		"source_file" => "texte/homepage/workflow-captain/index.md",
 	],
 	[
@@ -1144,7 +1144,7 @@ return [
 		"social_description" => "",
 		"social_image" => "theme:assets/social/workflow-captain.jpg",
 		"has_placeholders" => true,
-		"source_hash" => "d561344036d78dd3260f180e2f51a9814d7722bf83b1874d5afc44a6c1bcf5f6",
+		"source_hash" => "6f5422b848e564eef8b068f370e38ffcdaeb95c0f939bc2be1d7a8822cce8841",
 		"source_file" => "texte/homepage/workflow-captain/faq.md",
 	],
 	[
@@ -1161,7 +1161,7 @@ return [
 		"social_description" => "",
 		"social_image" => "theme:assets/social/workflow-captain.jpg",
 		"has_placeholders" => true,
-		"source_hash" => "9c48ee61b8d4ef37481767de07fb54631cb65ee74efa19f0b711bdd962e51346",
+		"source_hash" => "34b9b6b02a7e9eb45ef8ae14f603c5cc2305c3343abbf833f1370e04ec0b8bf9",
 		"source_file" => "texte/homepage/workflow-captain/features.md",
 	],
 	[
@@ -1195,7 +1195,7 @@ return [
 		"social_description" => "",
 		"social_image" => "theme:assets/social/workflow-captain.jpg",
 		"has_placeholders" => true,
-		"source_hash" => "7e40ae7153746b6721944a90014b67451883edac062dd0c28cfbc6476e5fc4f2",
+		"source_hash" => "41e8ef02c320ff6e19b74030727d11022033d84cff3825f4416f3129eaf3552f",
 		"source_file" => "texte/homepage/workflow-captain/integrationen.md",
 	],
 	[
@@ -1223,13 +1223,13 @@ return [
 		"group" => "products",
 		"file" => "afbcc4c9-pro.html",
 		"seo_title" => "Workflow Captain Pro – Suite-Integrationen und Webhooks",
-		"meta_description" => "Verbinden Sie Captain-Plugins, Webhooks, n8n und eigene Connectoren mit erweiterten Workflows und längeren Protokollen. Alle Funktionen in jedem Plan.",
+		"meta_description" => "Verbinden Sie Captain-Plugins, Webhooks und n8n mit erweiterten Workflows und längeren Protokollen. Alle Funktionen in jedem Plan.",
 		"focus_keyphrase" => "Workflow Captain Pro",
 		"social_title" => "",
 		"social_description" => "",
 		"social_image" => "theme:assets/social/workflow-captain.jpg",
 		"has_placeholders" => true,
-		"source_hash" => "b666f529e63abb8e1b6b1ca4b158836d438a641ccacd482fa13cce44e4577aa6",
+		"source_hash" => "02b2e1b8055cdbfbf61e1182e6884a9d64d00f3878e2d5e3e611e5652c8a0c4a",
 		"source_file" => "texte/homepage/workflow-captain/pro.md",
 	],
 	[
@@ -1263,7 +1263,7 @@ return [
 		"social_description" => "",
 		"social_image" => "theme:assets/social/startseite.jpg",
 		"has_placeholders" => true,
-		"source_hash" => "380faa41f8fc1c0ddb4465c295d7367b48440544464f17b7e9003d5376274a31",
+		"source_hash" => "ddeb0319d0682e5f5c06a93962168cd7b5d3381bfb74505707a393e697fb671f",
 		"source_file" => "texte/homepage/dokumentation/installation/captain-pro.md",
 	],
 	[

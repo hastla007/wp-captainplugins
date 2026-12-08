@@ -7,7 +7,7 @@ focus_keyphrase: WordPress Workflow Plugin Funktionen
 
 # Workflow Captain Features: Abläufe visuell verbinden
 
-Workflow Captain bündelt Ereignisse, Bedingungen und Aktionen in nachvollziehbaren Workflows. Der kostenlose Kern deckt WordPress und WooCommerce ab. Workflow Captain Pro ergänzt die Captain Suite, externe Webhook- und n8n-Verbindungen, eigene Connectoren, netzwerkweite Multisite-Workflows sowie erweiterte Logik und Protokolle.
+Workflow Captain bündelt Ereignisse, Bedingungen und Aktionen in nachvollziehbaren Workflows. Der kostenlose Kern deckt WordPress und WooCommerce ab. Workflow Captain Pro ergänzt die Captain Suite, externe Webhook- und n8n-Verbindungen, netzwerkweite Multisite-Workflows sowie erweiterte Logik und Protokolle.
 
 ## Im kostenlosen Kern
 
@@ -44,12 +44,13 @@ Alle folgenden Einstellungen sind im kostenlosen Kern enthalten.
 
 Profilwerte und Vorgaben mit rechtlichem Bezug sind Vorschläge und ersetzen keine Rechtsberatung; prüfen Sie Texte und Einstellungen für Ihren Einsatz. Hinweise auf Pro-Einstellungen erscheinen im Kern nur als dezente Zeile am Ende eines Reiters und sind ausblendbar.
 
+Eigene Systeme binden Sie über separate Connector-Plugins an: Sie folgen einem öffentlichen, versionierten Vertrag mit Starter-Beispiel, und jeder Connector wird vom Betreiber freigegeben.
+
 ## Zusätzliche Funktionen in Workflow Captain Pro
 
 - Provider für Pass Captain, Voucher Captain, Affiliate Captain, Form Captain und Review Captain; jeweils mit dem Plugin und dessen lizenziertem Pro-Add-on.
 - Die Gutschein-Aktionen von Voucher Captain als Workflow-Schritte: ausstellen, sperren, reaktivieren und einlösen – mit den Grenzen und Berechtigungen des Voucher-Kerns.
 - Bewertungsanfragen von Review Captain als Workflow-Schritte: Einladung planen oder abbrechen, mit einer Lizenz von Review Captain Pro, die Bewertungsanfragen umfasst.
-- Eigene Connectoren: separate Connector-Plugins nach öffentlichem, versioniertem Vertrag, mit Starter-Beispiel; jeder Connector wird vom Betreiber freigegeben. Bis Workflow Captain Pro erscheint, laufen eigene Connectoren auch im kostenlosen Kern.
 - Signierte ein- und ausgehende Webhooks und n8n-Verbindungen mit Replay-Schutz, Rate-Limit und Zustellstatus.
 - Netzwerkweite Workflows in Multisite: Ein Ereignis einer Website startet Schritte auf freigegebenen Ziel-Websites desselben Netzwerks. Dazu lassen sich einzelne Einstellungen des Kerns für alle Websites festlegen.
 - Event-Korrelation über mehrere Ereignisse und Freigabeschritte.

@@ -1,13 +1,13 @@
 ---
 url: /workflow-captain/pro/
 seo_title: Workflow Captain Pro – Suite-Integrationen und Webhooks
-meta_description: Verbinden Sie Captain-Plugins, Webhooks, n8n und eigene Connectoren mit erweiterten Workflows und längeren Protokollen. Alle Funktionen in jedem Plan.
+meta_description: Verbinden Sie Captain-Plugins, Webhooks und n8n mit erweiterten Workflows und längeren Protokollen. Alle Funktionen in jedem Plan.
 focus_keyphrase: Workflow Captain Pro
 ---
 
 # Workflow Captain Pro: Ihre Suite, sinnvoll verbunden
 
-Wenn WordPress- und WooCommerce-Abläufe allein nicht ausreichen, verbindet Workflow Captain Pro die Captain Suite über dokumentierte Provider. Ergänzen Sie Workflows um signierte Webhooks und n8n, eigene Connectoren, netzwerkweite Multisite-Abläufe, Event-Korrelation, Freigabeschritte und längere Protokolle.
+Wenn WordPress- und WooCommerce-Abläufe allein nicht ausreichen, verbindet Workflow Captain Pro die Captain Suite über dokumentierte Provider. Ergänzen Sie Workflows um signierte Webhooks und n8n, netzwerkweite Multisite-Abläufe, Event-Korrelation, Freigabeschritte und längere Protokolle.
 
 ## Für wen eignet sich Pro?
 
@@ -19,7 +19,6 @@ Für Unternehmen, Shops und Agenturen, die Ereignisse zwischen mehreren Captain-
 - Gutschein-Aktionen von Voucher Captain als Workflow-Schritte: ausstellen, sperren, reaktivieren und einlösen.
 - Bewertungsanfragen von Review Captain als Workflow-Schritte: eine Einladung zur Bewertung planen oder abbrechen. Voraussetzung ist eine Lizenz von Review Captain Pro, die Bewertungsanfragen umfasst; Einwilligung, Sperrliste, Häufigkeitsgrenze und Versand bleiben bei Review Captain.
 - Suite-Rezeptvorlagen.
-- Eigene Connectoren über einen versionierten Vertrag und separate WordPress-Connector-Plugins; jeder Connector wird vom Betreiber freigegeben.
 - Ein- und ausgehende HMAC-signierte Webhooks und n8n-Verbindungen mit Timestamp-/Replay-Schutz, Schlüsselrotation, Rate-Limits und Zustellstatus; ausgehend zusätzlich mit n8n-Header-Authentifizierung, Basic-Authentifizierung oder n8n-JWT.
 - Netzwerkweite Workflows in Multisite: Ein Ereignis einer Website startet Schritte auf freigegebenen Ziel-Websites; jede teilnehmende Website zählt als eine Website der Lizenz.
 - Event-Korrelation über mehrere Ereignisse und Freigabeschritte.

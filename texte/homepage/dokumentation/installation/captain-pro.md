@@ -34,7 +34,7 @@ Laden Sie das gekaufte Add-on aus Ihrem Kundenkonto herunter. Öffnen Sie in Wor
 - Affiliate Captain Pro: Webhooks, erweiterte REST-API, White-Label-Portal, automatische PayPal-Auszahlungen, mehrere Partnerprogramme, eine Bestenliste im Partnerbereich und Team-Provisionen für Sub-Partner.
 - Form Captain Pro: mehrstufige Formulare, sichere Uploads, UND-/ODER-Regeln mit Routing, Webhooks, PDF-Ausgaben und WooCommerce-Käuferfragebögen.
 - Review Captain Pro: Plattformverbindungen und Sync, faire Bewertungsanfragen, Widgets, Auswertungen und Connector-Management.
-- Workflow Captain Pro: Captain-Suite-Provider, Event-Korrelation, Freigabeschritte, signierte Webhooks und n8n, eigene Connectoren, Bewertungsanfragen von Review Captain und längere Protokolle.
+- Workflow Captain Pro: Captain-Suite-Provider, Event-Korrelation, Freigabeschritte, signierte Webhooks und n8n, Bewertungsanfragen von Review Captain und längere Protokolle.
 - Course Captain Pro: Lernpfade, erweiterte Drip-Regeln, Lösungserklärungen, Zertifikatsdesigner, Gruppenverwaltung, Auswertungen sowie Kurszugänge aus WooCommerce, Gutscheinen und Mitgliedschaften.
 
 > **Screenshot-Platzhalter 3 – Pro-Funktion verfügbar:** Zeigen Sie eine Pro-Funktion des Add-ons mit aktivem Status, beispielsweise CSV-Bestellung, Ticket-White-Label oder Webhook-Einstellungen. Nur eine Testumgebung mit anonymisierten Daten verwenden.

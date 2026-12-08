@@ -165,6 +165,14 @@ Beide stehen nach der Release-Regel weiter auf der Website.
 - Voucher Pro nennt Einstellungen für Firmenbestellungen (Höchstbetrag, Zeilenzahl, Aufbewahrung, Trennzeichen), die bisher nur als Filter oder Konstante gebaut sind.
 - Die FAQ in der readme.txt von Course Captain Pro widerspricht dem Code beim Lizenzende. Auf der Website steht die Fassung, die zum Code passt.
 
+## Nachtrag 08.12.2026
+
+- **Support:** Alle Pläne erhalten zum Start Standard-Support (PR #4 der Kollegin bzw. des Kollegen). Das galt bisher nicht für die Texte, die nur auf dem Arbeitszweig standen; dort ist Priority/priorisiert jetzt entfernt (Form, Review und Course Captain sowie die Review-Pro-Zeile der Preisseite).
+- **Workflow Captain Pro, eigene Connectoren:** Laut Entscheidung N-9 vom 08.12. werden sie nicht verkauft; der Schlüssel bleibt reserviert. Sie stehen nicht mehr in den Pro-Listen (Workflow-Seiten, Captain Pro, Integrationen, Pro-Installation). Der Connector-Vertrag ist neutral beschrieben, ohne Angabe, ob Pro nötig ist.
+  - **Offene Frage:** Der Connector-Vertrag (`docs/CONNECTOR-CONTRACT.md`) sagt noch, eigene Connectoren setzen nach dem Erscheinen von Workflow Captain Pro das Recht `workflow.custom_connectors` voraus. Wenn dieses Recht nicht verkauft wird, liefen eigene Connectoren dann gar nicht. Bleiben sie dauerhaft frei?
+- **Nach dem Verkaufsstart (E4, E5):** Kassen-Einlösung von Voucher und Buchhaltungs-Export von Affiliate. Die Website nennt beides nicht.
+- **Plugin-Versionen** unverändert seit 01.12. (rund 500 Commits, überwiegend Prüfbefunde und Korrekturen).
+
 ## Offene Fragen an den Inhaber
 
 1. **Affiliate Captain Pro:** Die Readme nennt zusätzlich Store Credit, Stripe Connect, Leaderboard und Multi-Tier. Der Umfang ist laut To-do nicht entschieden (E5 b). Gehören sie zum Release?
