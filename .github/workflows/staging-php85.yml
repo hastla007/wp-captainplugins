@@ -86,13 +86,12 @@ jobs:
           wp language plugin install woocommerce wordpress-seo de_DE
           git clone --depth 1 https://github.com/hastla007/wp-license wp-content/plugins/wp-license
           (cd wp-content/plugins/wp-license && composer dump-autoload --no-dev -o)
-          # DEBUG wp-license (temporär)
-          wp eval 'echo "A wc=".(defined("WC_VERSION")?WC_VERSION:"-")." php=".PHP_VERSION."\n"; include WP_PLUGIN_DIR."/wp-license/wp-license.php"; echo "B geladen\n"; \WPLC\Plugin::activate(false); echo "C aktiviert\n";' || true ; echo "exit=$?"
-          wp plugin activate wp-license --debug || true ; echo "exit=$?"
-          wp plugin list --fields=name,status,version || true
-          echo "--- debug.log"; tail -80 /tmp/wp-debug.log || true
-          # /DEBUG
-          wp plugin activate wp-license
+          # WooCommerce setzt bei der Erstaktivierung eine Weiterleitung zum Einrichtungsassistenten.
+          # Neuere WP-CLI-Versionen führen "plugin activate" im Admin-Kontext aus; dort beendet diese
+          # Weiterleitung den Prozess still mit Exit 0, und das Plugin bleibt inaktiv.
+          wp transient delete _wc_activation_redirect || true
+          wp plugin activate wp-license --context=cli
+          wp plugin is-active wp-license
           ln -s "$GITHUB_WORKSPACE/theme/captain-plugins" wp-content/themes/captain-plugins
           wp theme activate captain-plugins
           wp core version --extra
