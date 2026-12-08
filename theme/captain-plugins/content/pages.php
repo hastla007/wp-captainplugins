@@ -35,7 +35,7 @@ return [
 		"social_description" => "",
 		"social_image" => "theme:assets/social/affiliate-captain.jpg",
 		"has_placeholders" => true,
-		"source_hash" => "4456777597490109703270bf2723cae49f1a800b5ff11afc3e2c1f5f28779a29",
+		"source_hash" => "50eebdecbea6eb693099c1f2c69c096ddf93f7343bb60c5fa31e9b517b2bea73",
 		"source_file" => "texte/homepage/affiliate-captain/index.md",
 	],
 	[
@@ -188,7 +188,7 @@ return [
 		"social_description" => "",
 		"social_image" => "theme:assets/social/startseite.jpg",
 		"has_placeholders" => true,
-		"source_hash" => "f151d19469795f67ad3803bc35af852ed018d1183fd3ae23a5ce773c4cc45ab4",
+		"source_hash" => "052d067dc15271cc5757fd1a1b907c975cd33c6073cadac4ba4289b2185b4704",
 		"source_file" => "texte/homepage/kompatibilitaet.md",
 	],
 	[
@@ -236,7 +236,7 @@ return [
 		"social_description" => "",
 		"social_image" => "theme:assets/social/pass-captain.jpg",
 		"has_placeholders" => true,
-		"source_hash" => "34f64c5932f681701457e31b01f87b2be75cdef8997d7481c179ac121ce2af08",
+		"source_hash" => "bf0640575badbcba170b82b614f549291d5420a48c0325f3c2bdb1e3cac98123",
 		"source_file" => "texte/homepage/pass-captain/index.md",
 	],
 	[
@@ -253,7 +253,7 @@ return [
 		"social_description" => "",
 		"social_image" => "theme:assets/social/captain-pro.jpg",
 		"has_placeholders" => true,
-		"source_hash" => "ad1373ea74302e58cd93fcb635f8a8b563b0f3843b4af3101b9fc18ac3860330",
+		"source_hash" => "866287ad20b05300d78e1c32b46eb8feecec56736ee5a31a62d7b2aef5990a71",
 		"source_file" => "texte/homepage/preise.md",
 	],
 	[
@@ -318,7 +318,7 @@ return [
 		"social_description" => "",
 		"social_image" => "theme:assets/social/startseite.jpg",
 		"has_placeholders" => true,
-		"source_hash" => "59922c516b2b34506bc6646ffce5477964002671582957bda79d928698c7aec2",
+		"source_hash" => "ac831c6eb5e6f42044b7def6b0786ffd0de11b5409e3b261c74fd87f16026c2c",
 		"source_file" => "texte/homepage/support.md",
 	],
 	[
@@ -369,7 +369,7 @@ return [
 		"social_description" => "",
 		"social_image" => "theme:assets/social/voucher-captain.jpg",
 		"has_placeholders" => true,
-		"source_hash" => "ebc75915fe49475636cf48a6fe42071bb01002a8db130f43ac985dcadced2bb7",
+		"source_hash" => "e9498f50da3a40ac889ba52fe4114ffb0987aa5104d01535733dac02f53d9b9a",
 		"source_file" => "texte/homepage/voucher-captain/index.md",
 	],
 	[
@@ -454,7 +454,7 @@ return [
 		"social_description" => "",
 		"social_image" => "theme:assets/social/course-captain.jpg",
 		"has_placeholders" => false,
-		"source_hash" => "0281cb63e0a32480d95862ad92eb67305702c7b4eaffd4e3c60937325918d507",
+		"source_hash" => "f3e5135413c4911f0f198ced2221491a22847069789f9e3aa570db8f15da5cb9",
 		"source_file" => "texte/homepage/course-captain/faq.md",
 	],
 	[
@@ -539,7 +539,7 @@ return [
 		"social_description" => "",
 		"social_image" => "theme:assets/social/course-captain.jpg",
 		"has_placeholders" => true,
-		"source_hash" => "af25518679122264b19f46c785afc3930bf7ad5912c5d39fd3fd3e92bcc16cbd",
+		"source_hash" => "645c176f804b69c5135b9c1c7120cce76824a632b17132a9a17a1547b25b9f5f",
 		"source_file" => "texte/homepage/course-captain/pro.md",
 	],
 	[
@@ -1229,7 +1229,7 @@ return [
 		"social_description" => "",
 		"social_image" => "theme:assets/social/workflow-captain.jpg",
 		"has_placeholders" => true,
-		"source_hash" => "3a12bc3d31a86e724098a0870af5618732062e7b423f0ff528af1d9b4f5b0c76",
+		"source_hash" => "0d3b81ea894de79eaf1730ff83897a04a205d0eebdecae394d79c1d11ee46879",
 		"source_file" => "texte/homepage/workflow-captain/pro.md",
 	],
 	[

@@ -28,9 +28,9 @@ Starten Sie mit den [Installationsanleitungen](/dokumentation/installation/), de
 |---|---:|---|
 | Captain Pro Single | 1 | Standard |
 | Captain Pro Business | 5 | Standard |
-| Captain Pro Agency | 25 | Priority |
+| Captain Pro Agency | 25 | Standard |
 | Course Captain Single/Business | 1 / 5 | Standard |
-| Course Captain Agency | 25 | Priority |
+| Course Captain Agency | 25 | Standard |
 
 Die Supportstufe ist Bestandteil des jeweiligen Captain-Pro-Plans. Für License Captain richtet sich der Supportumfang nach dem gewählten License-Captain-Plan. Für die kostenlosen Kern-Plugins stehen Dokumentation und die jeweils veröffentlichten öffentlichen Supportkanäle zur Verfügung.
 

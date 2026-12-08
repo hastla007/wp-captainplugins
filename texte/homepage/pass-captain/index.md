@@ -40,4 +40,4 @@ Ergänzen Sie E-Rechnungen, Kartenterminal, White Label, virtuellen Warteraum un
 
 Pass Captain benötigt WordPress 7.0+ und PHP 8.5+ sowie MySQL 9.7 oder MariaDB 12.3 oder neuer. WooCommerce ist optional; die freigegebene Integrationsspanne ist 11.2.2 bis 11.3. Für Pass Captain Pro gelten dieselben Mindestversionen. Stripe, PayPal, Mollie, Voucher Captain, Affiliate Captain, SMS-Anbieter und die Scanner-APIs ergänzen die Plattform.
 
-Single und Business enthalten Standard-Support; Agency enthält Priority-Support. [Alle Systemanforderungen und Integrationen](/kompatibilitaet/).
+Alle Pläne enthalten Standard-Support. [Alle Systemanforderungen und Integrationen](/kompatibilitaet/).
