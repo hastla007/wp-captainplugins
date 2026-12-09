@@ -16,7 +16,7 @@ Die Werte unten sind die Mindestanforderungen von Workflow Captain und Workflow 
 | Datenbank | MySQL 9.7 (LTS) / MariaDB 12.3 (LTS) | Ältere Versionen erzeugen eine Warnung im Website-Zustand, keine Sperre |
 | WooCommerce | 11.2.2 | Optional; erforderlich für die WooCommerce-Auslöser. HPOS und klassische Bestelltabellen |
 | Captain-Suite-Plugins | Je Providervertrag | Pass, Voucher, Affiliate, Form und Review Captain mit kompatibler Vertragsversion; zusätzlich das lizenzierte Pro-Add-on des Produkts |
-| Pro-Erweiterung | Workflow Captain 0.2.0 und aktive Pro-Lizenz | Workflow Captain Pro wird separat angeboten; für netzwerkweite Workflows müssen Workflow Captain und Pro netzwerkweit aktiviert sein |
+| Pro-Erweiterung | Workflow Captain 0.2.0 und aktive Pro-Lizenz | Workflow Captain Pro wird separat angeboten; Freigabeschritte und schreibgeschützt angezeigte Netzwerk-Festlegungen erfordern Workflow Captain 0.3.0; für netzwerkweite Workflows müssen Workflow Captain und Pro netzwerkweit aktiviert sein |
 
 ## WooCommerce und Bestellmodi
 

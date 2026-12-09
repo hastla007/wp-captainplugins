@@ -23,6 +23,6 @@ Keine Bewertungen aus Seitenquelltexten scrapen oder Anbieterbeschränkungen umg
 
 ## Bewertungen in WordPress verwalten
 
-Review Captain verbindet lokale Reviews und manuell kuratierte externe Stimmen in einer WordPress-Verwaltung. Review Captain Pro ergänzt offizielle Plattformverbindungen und Sync, sobald der erforderliche Zugang besteht. Strukturierte Daten gibt Review Captain nur für zulässige, auf Ihrer Website gesammelte Reviews aus. Quellenlabel und Direktlink bleiben Bestandteil der Darstellung.
+Review Captain verbindet lokale Reviews und manuell kuratierte externe Stimmen in einer WordPress-Verwaltung. Review Captain Pro ergänzt offizielle Plattformverbindungen und Sync, sobald der erforderliche Zugang besteht. Strukturierte Daten gibt Review Captain nur für zulässige, auf Ihrer Website gesammelte Reviews aus. Zeigt ein Widget nur Bewertungen ab einer Mindeststernzahl, blendet Review Captain automatisch einen Hinweis ein; die Zusammenfassung rechnet über alle freigegebenen Bewertungen. Quellenlabel und Direktlink bleiben Bestandteil der Darstellung.
 
 [Review Captain kennenlernen](/review-captain/) · [Plattformzugänge vergleichen](/review-captain/kompatibilitaet/)

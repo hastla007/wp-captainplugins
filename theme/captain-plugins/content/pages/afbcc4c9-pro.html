@@ -1,6 +1,6 @@
 <!-- wp:group {"align":"full","className":"cp-content-intro","layout":{"type":"default"}} -->
 <div class="wp-block-group alignfull cp-content-intro"><!-- wp:paragraph -->
-<p>Wenn WordPress- und WooCommerce-Abläufe allein nicht ausreichen, verbindet Workflow Captain Pro die Captain Suite über dokumentierte Provider. Ergänzen Sie Workflows um signierte Webhooks und n8n, eigene Connectoren, netzwerkweite Multisite-Abläufe, Event-Korrelation, Freigabeschritte und längere Protokolle.</p>
+<p>Wenn WordPress- und WooCommerce-Abläufe allein nicht ausreichen, verbindet Workflow Captain Pro die Captain Suite über dokumentierte Provider. Ergänzen Sie Workflows um signierte Webhooks und n8n, netzwerkweite Multisite-Abläufe, Event-Korrelation, Freigabeschritte und längere Protokolle.</p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->
 
@@ -25,11 +25,11 @@
 <!-- /wp:list-item --><!-- wp:list-item -->
 <li>Gutschein-Aktionen von Voucher Captain als Workflow-Schritte: ausstellen, sperren, reaktivieren und einlösen.</li>
 <!-- /wp:list-item --><!-- wp:list-item -->
+<li>Bewertungsanfragen von Review Captain als Workflow-Schritte: eine Einladung zur Bewertung planen oder abbrechen. Voraussetzung ist eine Lizenz von Review Captain Pro, die Bewertungsanfragen umfasst; Einwilligung, Sperrliste, Häufigkeitsgrenze und Versand bleiben bei Review Captain.</li>
+<!-- /wp:list-item --><!-- wp:list-item -->
 <li>Suite-Rezeptvorlagen.</li>
 <!-- /wp:list-item --><!-- wp:list-item -->
-<li>Eigene Connectoren über einen versionierten Vertrag und separate WordPress-Connector-Plugins; jeder Connector wird vom Betreiber freigegeben.</li>
-<!-- /wp:list-item --><!-- wp:list-item -->
-<li>Ein- und ausgehende HMAC-signierte Webhooks und n8n-Verbindungen mit Timestamp-/Replay-Schutz, Schlüsselrotation, Rate-Limits und Zustellstatus.</li>
+<li>Ein- und ausgehende HMAC-signierte Webhooks und n8n-Verbindungen mit Timestamp-/Replay-Schutz, Schlüsselrotation, Rate-Limits und Zustellstatus; ausgehend zusätzlich mit n8n-Header-Authentifizierung, Basic-Authentifizierung oder n8n-JWT.</li>
 <!-- /wp:list-item --><!-- wp:list-item -->
 <li>Netzwerkweite Workflows in Multisite: Ein Ereignis einer Website startet Schritte auf freigegebenen Ziel-Websites; jede teilnehmende Website zählt als eine Website der Lizenz.</li>
 <!-- /wp:list-item --><!-- wp:list-item -->
@@ -37,12 +37,36 @@
 <!-- /wp:list-item --><!-- wp:list-item -->
 <li>Abbruch geplanter Abläufe bei Refund, Storno, Widerruf oder Opt-out.</li>
 <!-- /wp:list-item --><!-- wp:list-item -->
-<li>Bis zu 365 Tage einstellbare Protokollaufbewahrung (Standard 90 Tage) und CSV-Protokollexport.</li>
+<li>Protokollaufbewahrung über die freien 180 Tage hinaus, CSV-Protokollexport und ein längeres Änderungsprotokoll.</li>
 <!-- /wp:list-item --></ul>
 <!-- /wp:list -->
 
 <!-- wp:paragraph -->
 <p>Editor, Wenn/Sonst-Bedingungen, Wartezeiten, Zeitpläne, sichere Wiederholung, Versionen, Export/Import und Rechteverwaltung sind bereits im kostenlosen Workflow Captain enthalten.</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"align":"full","className":"cp-content-section","layout":{"type":"default"}} -->
+<div class="wp-block-group alignfull cp-content-section"><!-- wp:heading {"level":2} -->
+<h2 class="wp-block-heading">Zusätzliche Einstellungen in Pro</h2>
+<!-- /wp:heading -->
+
+<!-- wp:list -->
+<ul class="wp-block-list"><!-- wp:list-item -->
+<li>Sendefenster und Ruhezeiten je Workflow, ein Feiertagskalender und Höchstzahlen je Empfänger für einzelne Workflows.</li>
+<!-- /wp:list-item --><!-- wp:list-item -->
+<li>Freigabeschritte („Auf Freigabe warten“): Je Schritt legen Sie die Frist (1 bis 720 Stunden, Vorgabe 72), den Ausgang bei Fristablauf (ablehnen oder weiterlaufen) und einen optionalen Hinweis an die Genehmigenden fest. Entscheiden können alle, die Workflow Captain verwalten dürfen, unter <strong>Workflow Captain → Freigaben</strong>.</li>
+<!-- /wp:list-item --><!-- wp:list-item -->
+<li>Ausgehende Webhook-Aufrufe: Aufbewahrung (gesendete bis 7, fehlgeschlagene bis 30 Tage), Zahl der Wiederholungen (0 bis 8) und längste Wartezeit dazwischen selbst einstellen.</li>
+<!-- /wp:list-item --><!-- wp:list-item -->
+<li>Captain-Integrationen je Plugin ein- und ausschalten; die Grenzen der Gutschein-Aktionen sehen Sie auf einen Blick, eingestellt werden sie in Voucher Captain.</li>
+<!-- /wp:list-item --><!-- wp:list-item -->
+<li>Multisite: Vorgaben für die Webhook-Einstellungen aller Websites und unter <strong>Netzwerkverwaltung → Workflow Captain Netzwerk → Festgelegte Einstellungen</strong> einzelne Einstellungen des kostenlosen Kerns für alle Websites festlegen, die dort schreibgeschützt erscheinen. Adressen, Empfängerrollen, Testmodus und das Löschen der Daten bleiben Sache jeder Website; eine Festlegung gilt auf Websites mit eigenem Lizenzplatz.</li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list -->
+
+<!-- wp:paragraph -->
+<p>Einrichtungsassistent, Länderprofile, Ruhezeit, Sendetage und Tagesgrenze für die ganze Website, eigene Zeitzone, Absender und Fußzeile, Sprachfassungen von Nachrichten, Testmodus, Export/Import und Zurücksetzen der Einstellungen sowie Aufbewahrung bis 180 Tage bleiben im kostenlosen Kern.</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph -->
@@ -50,8 +74,8 @@
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->
 
-<!-- wp:group {"align":"full","className":"cp-content-section","layout":{"type":"default"}} -->
-<div class="wp-block-group alignfull cp-content-section"><!-- wp:heading {"level":2} -->
+<!-- wp:group {"align":"full","className":"cp-content-section cp-content-section--soft","layout":{"type":"default"}} -->
+<div class="wp-block-group alignfull cp-content-section cp-content-section--soft"><!-- wp:heading {"level":2} -->
 <h2 class="wp-block-heading">Jahrespläne</h2>
 <!-- /wp:heading -->
 
@@ -131,8 +155,8 @@
 <!-- /wp:buttons --></div>
 <!-- /wp:group -->
 
-<!-- wp:group {"align":"full","className":"cp-content-section cp-content-section--soft","layout":{"type":"default"}} -->
-<div class="wp-block-group alignfull cp-content-section cp-content-section--soft"><!-- wp:heading {"level":2} -->
+<!-- wp:group {"align":"full","className":"cp-content-section","layout":{"type":"default"}} -->
+<div class="wp-block-group alignfull cp-content-section"><!-- wp:heading {"level":2} -->
 <h2 class="wp-block-heading">Lizenz- und Ablaufverhalten</h2>
 <!-- /wp:heading -->
 
@@ -141,8 +165,8 @@
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->
 
-<!-- wp:group {"align":"full","className":"cp-content-section","layout":{"type":"default"}} -->
-<div class="wp-block-group alignfull cp-content-section"><!-- wp:group {"className":"cp-split","layout":{"type":"default"}} -->
+<!-- wp:group {"align":"full","className":"cp-content-section cp-content-section--soft","layout":{"type":"default"}} -->
+<div class="wp-block-group alignfull cp-content-section cp-content-section--soft"><!-- wp:group {"className":"cp-split","layout":{"type":"default"}} -->
 <div class="wp-block-group cp-split"><!-- wp:group {"className":"cp-split__text","layout":{"type":"default"}} -->
 <div class="wp-block-group cp-split__text"><!-- wp:heading {"level":2} -->
 <h2 class="wp-block-heading">Grenzen, die den Betrieb schützen</h2>

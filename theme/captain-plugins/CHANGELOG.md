@@ -12,6 +12,21 @@ Geprüft mit allen sieben Kern-Plugins (Voucher, Pass, Affiliate, Form, Review, 
 - Generator: Absätze, die mit **In Vorbereitung:** beginnen, werden als Hinweis gestaltet (`.cp-status-note`).
 - `tools/price-check.py` meldet Kauf-Links und fehlende Hinweise bei Add-ons, die in `preise.md` als „(in Vorbereitung)“ markiert sind. Derzeit ist keines markiert: Alle sieben Add-ons sind zum Release vorgesehen (Ablauf in `docs/REDAKTION.md`).
 
+### Workflow Captain Pro (Entscheidung N-9 vom 08.12.2026)
+- „Eigene Connectoren“ nicht mehr als Pro-Funktion beworben (wird nicht verkauft); Connector-Vertrag neutral beschrieben.
+
+### Support (Entscheidung vom 08.12.2026)
+- Alle Pläne (Single, Business, Agency) erhalten zum Start Standard-Support; das Priority-Versprechen für Agency ist aus allen Texten, dem Preis-Pattern und dem Shop-Katalog entfernt (PR #4, auf die neuen Produkttexte übertragen).
+
+### Plugin-Stand vom 01.12.2026
+- Alle Produkttexte auf Pass 1.7.0, Affiliate 0.22.0, Workflow 0.3.0 und die neuen Funktionen von Form, Review, Course und License Captain gebracht; Course Captain Pro beschrieben.
+- Kompatibilität, Integrationen, Captain Pro, Preise, FAQ, Vergleich, Lösungen und Pro-Installation nachgeführt; Quellen-Links auf `main`.
+
+### Einstellungen der Suite (Stand 23.11.2026)
+- Produktübersicht und FAQ: Länderprofile als Vorschlag, Geschäftsregeln als Einstellung, Export/Import, Zurücksetzen, Änderungsprotokoll, WP-CLI, Deinstallation mit Wahl.
+- Jedes Produkt mit Abschnitt „Einstellungen und Anpassung an Ihr Land“; Pro-Einstellungen nur zu bestehenden Rechteschlüsseln.
+- Pass Captain Pro setzt Pass Captain 1.6.0 voraus.
+
 ### Preise und Pläne
 - Form Captain Pro kostet 59 / 129 / 249 € pro Jahr (vorher 49 / 99 / 199 €), im Shop-Katalog, in den Texten und im Preis-Pattern.
 - Einheitliche Plannamen Single / Business / Agency für alle Add-ons (Form und Review hießen Solo / Studio / Agency). Bestehende Form-Produkte mit den SKUs `…-solo` / `…-studio` legt der Setup-Assistent nicht um. In Installationen, die den Assistenten schon ausgeführt haben, diese Produkte löschen und den Assistenten erneut ausführen.

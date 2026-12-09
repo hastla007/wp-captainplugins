@@ -90,8 +90,8 @@ Medienplatzhalter stehen einzeln im [Medieninventar](../texte/homepage/medieninv
 
 ### `/kompatibilitaet/`
 
-- **Redaktioneller Vorbehalt:** | Voucher Captain | Produktdokumentation; konkreten öffentlichen Supportkontakt vor Veröffentlichung ergänzen | Single und Business: Standard-Support.
-- **Redaktioneller Vorbehalt:** | Affiliate Captain | Produktdokumentation; konkreten öffentlichen Supportkontakt vor Veröffentlichung ergänzen | Single und Business: Standard-Support.
+- **Redaktioneller Vorbehalt:** | Voucher Captain | Produktdokumentation; konkreten öffentlichen Supportkontakt vor Veröffentlichung ergänzen | Alle Pläne: Standard-Support.
+- **Redaktioneller Vorbehalt:** | Affiliate Captain | Produktdokumentation; konkreten öffentlichen Supportkontakt vor Veröffentlichung ergänzen | Alle Pläne: Standard-Support.
 
 ### `/license-captain/preise/`
 

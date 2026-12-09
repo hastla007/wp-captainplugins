@@ -27,13 +27,13 @@ Wählen Sie eine Vorlage, ergänzen Sie Felder und fügen Sie das Formular mit e
 
 ## Kostenloser Kern, der im Alltag nutzbar bleibt
 
-Form Captain Free unterstützt unbegrenzt viele Formulare und Einsendungen. Der Kern umfasst Feldeditor, Vorlagen, Feldvalidierung, einfache bedingte Feldanzeige, Einwilligungsfeld mit Nachweis, Bestätigungen, E-Mail-Benachrichtigungen, Eintragsverwaltung, CSV-Export, Formular- und Eintragsimport, Spamschutz, Rollenrechte sowie WordPress-Datenschutzwerkzeuge.
+Form Captain Free unterstützt unbegrenzt viele Formulare und Einsendungen. Der Kern umfasst Feldeditor, Vorlagen, Feldvalidierung, einfache bedingte Feldanzeige, Einwilligungsfeld mit Nachweis, Bestätigungen, E-Mail-Benachrichtigungen, Eintragsverwaltung, CSV-Export, Formular- und Eintragsimport, Spamschutz, Rollenrechte sowie WordPress-Datenschutzwerkzeuge. Mehrsprachige Formulare mit WPML oder Polylang und WordPress-Multisite gehören ebenfalls zum kostenlosen Kern. Länderprofile für Deutschland, Österreich, die Schweiz, die EU und international schlagen passende Einstellungen mit Vorher-Nachher-Ansicht vor, und per Export/Import übertragen Sie Ihre Einstellungen auf weitere Websites.
 
 ## Pro für anspruchsvollere Workflows
 
 Form Captain Pro ergänzt den Kern mit mehrstufigen Formularen und sicherem Fortsetzen, geschützten Datei-Uploads, UND-/ODER-Bedingungsgruppen, gesteuerten Bestätigungen und Benachrichtigungszielen, signierten Webhooks, PDF-Ausgaben aus Einträgen sowie WooCommerce-Käuferfragebögen je Produkt. Eine fehlgeschlagene externe Aktion lässt den gespeicherten Formulareintrag unberührt.
 
-Die Pro-Jahrespläne: **Single 59 €** für 1 Live-Website, **Business 129 €** für 5 Live-Websites und **Agency 249 €** für 25 Live-Websites, jeweils zzgl. USt. Alle Pläne enthalten denselben Pro-Funktionsumfang; Agency erhält priorisierten Support.
+Die Pro-Jahrespläne: **Single 59 €** für 1 Live-Website, **Business 129 €** für 5 Live-Websites und **Agency 249 €** für 25 Live-Websites, jeweils zzgl. USt. Alle Pläne enthalten denselben Pro-Funktionsumfang, ebenso Standard-Support.
 
 [Features im Detail](/form-captain/features/) · [Form Captain Pro](/form-captain/pro/) · [FAQ](/form-captain/faq/)
 

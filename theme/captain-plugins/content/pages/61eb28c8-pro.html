@@ -11,7 +11,7 @@
 
 <!-- wp:list -->
 <ul class="wp-block-list"><!-- wp:list-item -->
-<li>Offizielle Plattformverbindungen und synchronisierte Reviews von Google Business Profile, Trustpilot, Trusted Shops/eTrusted, Apple App Store und Google Play – abhängig von Anbieterfreigabe, Kontotyp und Nutzungsrechten. Die Verbindungen lesen Reviews nur; Antworten auf Plattform-Reviews werden nicht über Review Captain veröffentlicht.</li>
+<li>Offizielle Plattformverbindungen und synchronisierte Reviews von Google Business Profile, Trustpilot, Trusted Shops/eTrusted, Apple App Store und Google Play – abhängig von Anbieterfreigabe, Kontotyp und Nutzungsrechten. Die Verbindungen lesen Reviews nur; Antworten auf Plattform-Reviews werden nicht über Review Captain veröffentlicht; Antworten auf eigene Bewertungen Ihrer Website sind im kostenlosen Kern enthalten.</li>
 <!-- /wp:list-item --><!-- wp:list-item -->
 <li>Mehrere Unternehmensprofile, Standorte, Shops und Apps pro Website.</li>
 <!-- /wp:list-item --><!-- wp:list-item -->
@@ -21,7 +21,7 @@
 <!-- /wp:list-item --><!-- wp:list-item -->
 <li>Offizielle Anbieter-Widgets (Trustpilot TrustBox, Trusted Shops Trustbadge, eTrusted-Review-Widget), die erst nach Klick oder Einwilligung der Besucher geladen werden.</li>
 <!-- /wp:list-item --><!-- wp:list-item -->
-<li>Bewertungsanfragen nach einem bestätigten Erlebnis wie erfüllter Leistung, eingelöstem Gutschein oder tatsächlicher Eventteilnahme – mit Kampagnen, Verzögerung, Vorlagen und Vorschau, Versandfenster, Tageslimit, Ruhezeit, Ausschlüssen, Abmeldelink und Versandprotokoll. Pro Erlebnis und Empfänger gilt eine Anfragegrenze; eine optionale Erinnerung ist standardmäßig ausgeschaltet und bleibt derselben Grenze unterworfen. Ein Kauf allein genügt nicht. Der Versand erfolgt über die Mailfunktion Ihrer eigenen WordPress-Website.</li>
+<li>Bewertungsanfragen nach einem bestätigten Erlebnis wie erfüllter Leistung, eingelöstem Gutschein oder tatsächlicher Eventteilnahme – mit Kampagnen, Verzögerung, Vorlagen und Vorschau, Versandfenster, Tageslimit, Ruhezeit, Ausschlüssen, Abmeldelink und Versandprotokoll. Pro Erlebnis und Empfänger gilt eine Anfragegrenze; bis zu zwei Erinnerungen sind möglich, standardmäßig ausgeschaltet, derselben Grenze unterworfen und entfallen, sobald über den Einladungslink im eigenen Bewertungsformular bewertet wurde. Ein Kauf allein genügt nicht. Der Versand erfolgt über die Mailfunktion Ihrer eigenen WordPress-Website.</li>
 <!-- /wp:list-item --><!-- wp:list-item -->
 <li>WooCommerce-Anfragen nach einem von Ihnen festgelegten Bestellstatus (Standard: abgeschlossen), mit mehreren Produkten in einer Anfrage; Erstattung und Storno stoppen offene Anfragen. Versendet wird erst, wenn Sie eine Versandgrundlage ausdrücklich gewählt haben.</li>
 <!-- /wp:list-item --><!-- wp:list-item -->
@@ -39,7 +39,7 @@
 <!-- /wp:list-item --><!-- wp:list-item -->
 <li>Pro-Connector-Manager für separate lokale Projekt-Connectoren: Fähigkeiten, Vertragskompatibilität, Konfiguration, Testlauf, Jobstatus und Diagnose zentral verwalten.</li>
 <!-- /wp:list-item --><!-- wp:list-item -->
-<li>Anbindung an Workflow Captain über die Suite-Ereignisse: Review erstellt, Status geändert, Review entfernt – ohne Namen, E-Mail-Adressen und Reviewtexte. Ein Workflow kann Consent, Opt-out, Deduplizierung und Moderation nicht umgehen.</li>
+<li>Anbindung an Workflow Captain über die Suite-Ereignisse: Review erstellt, Status geändert, Review entfernt – ohne Namen, E-Mail-Adressen und Reviewtexte. Zusammen mit den automatisierten Bewertungsanfragen kann ein Workflow Anfragen über Review Captain planen und abbrechen. Ein Workflow kann Consent, Opt-out, Deduplizierung und Moderation nicht umgehen.</li>
 <!-- /wp:list-item --><!-- wp:list-item -->
 <li>Lizenzverwaltung für 1, 5 oder 25 Live-Websites; jeder Plan enthält denselben Pro-Funktionsumfang.</li>
 <!-- /wp:list-item --></ul>
@@ -48,6 +48,28 @@
 
 <!-- wp:group {"align":"full","className":"cp-content-section cp-content-section--soft","layout":{"type":"default"}} -->
 <div class="wp-block-group alignfull cp-content-section cp-content-section--soft"><!-- wp:heading {"level":2} -->
+<h2 class="wp-block-heading">Pro-Einstellungen</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Die Einstellungen der Pro-Funktionen erscheinen direkt in den Einstellungen von Review Captain, an der Stelle der jeweiligen Funktion. Länderprofile, Export und Import, Änderungsprotokoll und Aufbewahrungsfristen bleiben Teil des kostenlosen Kerns.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:list -->
+<ul class="wp-block-list"><!-- wp:list-item -->
+<li><strong>Bewertungsanfragen:</strong> Absendername und -adresse, Versandzeiten, Tageslimit, Mindestabstand je Empfänger und bis zu zwei Erinnerungen je Einladung; dazu Einladungs-E-Mails mit Logo und Fußzeile, eine deutsche Standardvorlage und eine eigene Aufbewahrungsfrist für Anfragen.</li>
+<!-- /wp:list-item --><!-- wp:list-item -->
+<li><strong>Plattform-Abgleich:</strong> wie oft jede Quelle auf neue Bewertungen geprüft und in welchem Rhythmus sie vollständig abgeglichen wird.</li>
+<!-- /wp:list-item --><!-- wp:list-item -->
+<li><strong>Medien in Erfahrungsberichten:</strong> Video an oder aus und Größenobergrenzen je Medienart.</li>
+<!-- /wp:list-item --><!-- wp:list-item -->
+<li><strong>Auswertungen:</strong> Standard-Zeitraum und Mindestmenge, ab der Werte angezeigt werden (nicht unter fünf).</li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"align":"full","className":"cp-content-section","layout":{"type":"default"}} -->
+<div class="wp-block-group alignfull cp-content-section"><!-- wp:heading {"level":2} -->
 <h2 class="wp-block-heading">Plattformzugang passend zur Quelle</h2>
 <!-- /wp:heading -->
 
@@ -56,8 +78,8 @@
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->
 
-<!-- wp:group {"align":"full","className":"cp-content-section","layout":{"type":"default"}} -->
-<div class="wp-block-group alignfull cp-content-section"><!-- wp:heading {"level":2} -->
+<!-- wp:group {"align":"full","className":"cp-content-section cp-content-section--soft","layout":{"type":"default"}} -->
+<div class="wp-block-group alignfull cp-content-section cp-content-section--soft"><!-- wp:heading {"level":2} -->
 <h2 class="wp-block-heading">Kundenspezifische Connectoren</h2>
 <!-- /wp:heading -->
 
@@ -66,8 +88,8 @@
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->
 
-<!-- wp:group {"align":"full","className":"cp-content-section cp-content-section--soft","layout":{"type":"default"}} -->
-<div class="wp-block-group alignfull cp-content-section cp-content-section--soft"><!-- wp:heading {"level":2} -->
+<!-- wp:group {"align":"full","className":"cp-content-section","layout":{"type":"default"}} -->
+<div class="wp-block-group alignfull cp-content-section"><!-- wp:heading {"level":2} -->
 <h2 class="wp-block-heading">Für Unternehmen und Agenturen</h2>
 <!-- /wp:heading -->
 
@@ -76,15 +98,15 @@
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->
 
-<!-- wp:group {"align":"full","className":"cp-content-section","layout":{"type":"default"}} -->
-<div class="wp-block-group alignfull cp-content-section"><!-- wp:group {"className":"cp-split","layout":{"type":"default"}} -->
+<!-- wp:group {"align":"full","className":"cp-content-section cp-content-section--soft","layout":{"type":"default"}} -->
+<div class="wp-block-group alignfull cp-content-section cp-content-section--soft"><!-- wp:group {"className":"cp-split","layout":{"type":"default"}} -->
 <div class="wp-block-group cp-split"><!-- wp:group {"className":"cp-split__text","layout":{"type":"default"}} -->
 <div class="wp-block-group cp-split__text"><!-- wp:heading {"level":2} -->
 <h2 class="wp-block-heading">Preis- und Lizenzmodell</h2>
 <!-- /wp:heading -->
 
 <!-- wp:paragraph -->
-<p>Verfügbar sind <strong>Single</strong> für 1, <strong>Business</strong> für 5 und <strong>Agency</strong> für 25 Live-Websites. Jeder Plan enthält denselben Pro-Funktionsumfang; Agency bietet priorisierten Support. Den aktuellen Jahrespreis sehen Sie direkt beim jeweiligen Plan im Shop.</p>
+<p>Verfügbar sind <strong>Single</strong> für 1, <strong>Business</strong> für 5 und <strong>Agency</strong> für 25 Live-Websites. Jeder Plan enthält denselben Pro-Funktionsumfang, ebenso Standard-Support. Den aktuellen Jahrespreis sehen Sie direkt beim jeweiligen Plan im Shop.</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph -->

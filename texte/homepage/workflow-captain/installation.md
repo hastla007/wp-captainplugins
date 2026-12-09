@@ -13,14 +13,14 @@ Workflow Captain Free lässt sich direkt in WordPress installieren. Für WooComm
 
 - WordPress 7.0 oder neuer und PHP 8.5 oder neuer; empfohlen MySQL 9.7 oder MariaDB 12.3 (ältere Datenbankserver erzeugen nur eine Warnung im Website-Zustand).
 - WooCommerce optional ab Version 11.2.2 für die Bestell-Auslöser.
-- Für Pro: Workflow Captain ab Version 0.2.0 und eine gültige Workflow-Captain-Pro-Lizenz; für Suite-Funktionen das jeweilige Captain-Plugin mit kompatiblem Providervertrag und eine gültige Lizenz seines Pro-Add-ons.
+- Für Pro: Workflow Captain ab Version 0.2.0 (für Freigabeschritte ab 0.3.0) und eine gültige Workflow-Captain-Pro-Lizenz; für Suite-Funktionen das jeweilige Captain-Plugin mit kompatiblem Providervertrag und eine gültige Lizenz seines Pro-Add-ons.
 - Vor dem Start ein aktuelles Backup und eine Staging-Umgebung für erste Tests.
 
 ## Installation
 
 1. Sichern Sie Website und Datenbank. Prüfen Sie die [Kompatibilitätsübersicht](/workflow-captain/kompatibilitaet/).
 2. Installieren und aktivieren Sie Workflow Captain über den freigegebenen Download bzw. die WordPress-Pluginverwaltung.
-3. Öffnen Sie **Workflow Captain → Einstellungen**, prüfen Sie Grenzen, Aufbewahrung und Rechte und kontrollieren Sie den Status unter **Werkzeuge → Website-Zustand**.
+3. Optional führt Sie **Workflow Captain → Einrichtung** durch Länderprofil, Absender und Fußzeile und legt ein erstes Rezept als Entwurf an. Öffnen Sie danach **Workflow Captain → Einstellungen**, prüfen Sie Grenzen, Aufbewahrung und Rechte und kontrollieren Sie den Status unter **Werkzeuge → Website-Zustand**.
 4. Falls benötigt, aktivieren Sie WooCommerce und kontrollieren Sie den Provider unter **Workflow Captain → Provider**.
 5. Ist WP-Cron abgeschaltet, rufen Sie `wp workflow-captain process` jede Minute per System-Cron auf.
 6. Für Pro: Laden Sie das Pro-Add-on aus Ihrem Kundenkonto hoch, aktivieren Sie es und tragen Sie Ihren Lizenzschlüssel unter **Workflow Captain → Pro-Lizenz** ein.

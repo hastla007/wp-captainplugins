@@ -20,7 +20,7 @@
 <!-- /wp:heading -->
 
 <!-- wp:paragraph -->
-<p>Der Feldtyp „Datei-Upload“ nimmt eine Datei je Feld an. Erlaubte Dateitypen (Standard: PDF, JPG, PNG; zusätzlich z. B. Office-Dateien ohne Makros) und die Höchstgröße (bis 10 MB) legen Sie je Feld fest. Der Dateiinhalt wird unabhängig von der Endung geprüft; SVG, HTML, Skripte, Archive und ausführbare Dateien sind nie erlaubt. Dateien liegen unter zufälligen Namen in einem geschützten Verzeichnis und lassen sich nur aus der Eintragsansicht mit Leserecht herunterladen. Löschung, Aufbewahrungsende, Anonymisierung und Datenschutz-Löschanfragen entfernen auch die zugehörigen Dateien. Ein Hook für Malware-Scanner steht bereit.</p>
+<p>Der Feldtyp „Datei-Upload“ nimmt je Feld eine Datei an; auf Wunsch erlauben Sie bis zu 10 Dateien je Feld. Erlaubte Dateitypen (Standard: PDF, JPG, PNG; zusätzlich z. B. Office-Dateien ohne Makros) und die Höchstgröße (bis 10 MB) legen Sie je Feld fest. Der Dateiinhalt wird unabhängig von der Endung geprüft; SVG, HTML, Skripte, Archive und ausführbare Dateien sind nie erlaubt. Dateien liegen unter zufälligen Namen in einem geschützten Verzeichnis und lassen sich nur aus der Eintragsansicht mit Leserecht herunterladen. Löschung, Aufbewahrungsende, Anonymisierung und Datenschutz-Löschanfragen entfernen auch die zugehörigen Dateien. Uploads von Einsendungen, die nie gespeichert wurden, werden nach einer einstellbaren Frist entfernt. Ein Hook für Malware-Scanner steht bereit.</p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->
 
@@ -40,7 +40,7 @@
 <!-- /wp:heading -->
 
 <!-- wp:paragraph -->
-<p>Legen Sie Endpunkte unter <strong>Form Captain → Webhooks</strong> an und übermitteln Sie je Formular bis zu 15 zugeordnete Felder an externe Systeme, etwa n8n, Make oder eigene Anwendungen. Webhooks verwenden eine HMAC-Signatur mit Zeitstempel und Nonce gegen Wiederholungsangriffe, Secret-Wechsel ohne Ausfall, Idempotenzschlüssel, ein Zeitlimit von 10 Sekunden sowie bis zu 8 Wiederholungen mit wachsendem Abstand. Erlaubt sind nur öffentliche HTTPS-Ziele; interne Adressen und Weiterleitungen werden blockiert. Sensible Felder werden nie übertragen. Schlägt eine Zustellung endgültig fehl, bleibt der Formulareintrag in WordPress erhalten und der Auftrag lässt sich in der Jobliste erneut anstoßen.</p>
+<p>Legen Sie Endpunkte unter <strong>Form Captain → Webhooks</strong> an und übermitteln Sie je Formular bis zu 15 zugeordnete Felder an externe Systeme, etwa n8n, Make oder eigene Anwendungen. Webhooks verwenden eine HMAC-Signatur mit Zeitstempel und Nonce gegen Wiederholungsangriffe, Secret-Wechsel ohne Ausfall, Idempotenzschlüssel, ein Zeitlimit von 10 Sekunden sowie bis zu 8 Wiederholungen mit wachsendem Abstand. Erlaubt sind nur öffentliche HTTPS-Ziele; interne Adressen und Weiterleitungen werden blockiert. Je Endpunkt wählen Sie die Ereignisse: neue Einsendungen und Testzustellungen sowie Statusänderungen, Widerrufe der Einwilligung und gelöschte oder anonymisierte Einsendungen; diese drei Ereignisse übermitteln nur Kennungen und Zeitpunkte, keine Feldwerte. Sensible Felder werden nie übertragen. Schlägt eine Zustellung endgültig fehl, bleibt der Formulareintrag in WordPress erhalten und der Auftrag lässt sich in der Jobliste erneut anstoßen.</p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->
 
@@ -50,7 +50,7 @@
 <!-- /wp:heading -->
 
 <!-- wp:paragraph -->
-<p>In der Eintragsansicht laden Sie einen Eintrag mit „Als PDF herunterladen“ als PDF/A-Dokument herunter. Das PDF wird beim Abruf mit festem Layout und eingebetteter Schrift erzeugt und nicht auf dem Server gespeichert. Es enthält die Antworten des Eintrags; sensible Felder erscheinen nur für Nutzer mit Exportrecht. Der Abruf erfordert das Recht, Einträge zu lesen. Es werden keine externen Ressourcen geladen; sehr lange Einträge werden nach 30 Seiten mit Hinweis gekürzt.</p>
+<p>In der Eintragsansicht laden Sie einen Eintrag mit „Als PDF herunterladen“ als PDF/A-Dokument herunter. Das PDF wird beim Abruf mit eingebetteter Schrift erzeugt und nicht auf dem Server gespeichert. Es enthält die Antworten des Eintrags; sensible Felder erscheinen nur für Nutzer mit Exportrecht. Der Abruf erfordert das Recht, Einträge zu lesen. Es werden keine externen Ressourcen geladen; sehr lange Einträge werden nach 30 Seiten mit Hinweis gekürzt.</p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->
 
@@ -60,7 +60,7 @@
 <!-- /wp:heading -->
 
 <!-- wp:paragraph -->
-<p>Ordnen Sie einem Produkt im klassischen WooCommerce-Produkteditor ein veröffentlichtes Formular zu, etwa für Personalisierungs- oder Lieferangaben. Nach bestätigter Zahlung erhält jede Bestellposition einen eigenen Fragebogen; der Link erscheint auf der Bestellbestätigung, unter „Mein Konto“ und in den Kunden-E-Mails von WooCommerce, für Gastbestellungen mit einem zeitlich begrenzten Zugangslink. Die Antwort wird als Form-Captain-Eintrag mit geprüftem Bestellbezug gespeichert; in der Bestellung sehen Sie den Status je Position. Optional markieren Sie einen Fragebogen als „vor Bearbeitung erforderlich“, fordern eine Korrektur an oder versenden eine einmalige Erinnerung.</p>
+<p>Ordnen Sie einem Produkt im klassischen WooCommerce-Produkteditor ein veröffentlichtes Formular zu, etwa für Personalisierungs- oder Lieferangaben. Nach bestätigter Zahlung erhält jede Bestellposition einen eigenen Fragebogen; der Link erscheint auf der Bestellbestätigung, unter „Mein Konto“ und in den Kunden-E-Mails von WooCommerce, für Gastbestellungen mit einem zeitlich begrenzten Zugangslink. Die Antwort wird als Form-Captain-Eintrag mit geprüftem Bestellbezug gespeichert; in der Bestellung sehen Sie den Status je Position. Optional markieren Sie einen Fragebogen als „vor Bearbeitung erforderlich“, fordern eine Korrektur an oder versenden Erinnerungen.</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph -->
@@ -70,6 +70,32 @@
 
 <!-- wp:group {"align":"full","className":"cp-content-section","layout":{"type":"default"}} -->
 <div class="wp-block-group alignfull cp-content-section"><!-- wp:heading {"level":2} -->
+<h2 class="wp-block-heading">Pro-Einstellungen</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Die Pro-Einstellungen erscheinen in den gewohnten Bereichen der Form-Captain-Einstellungen. Die auf dieser Seite genannten Werte sind die Vorgaben ab Werk; ohne Ihr Zutun ändert sich nichts.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:list -->
+<ul class="wp-block-list"><!-- wp:list-item -->
+<li><strong>Uploads:</strong> Vorgabe für erlaubte Dateitypen, Höchstgröße und Anzahl der Dateien (1 bis 10, Vorgabe 1) aller Upload-Felder, eine Obergrenze bis zum Serverlimit, eine eigene Aufbewahrung, mit der Dateien früher gelöscht werden als die Einsendung, und die Frist für Uploads nie gespeicherter Einsendungen (1 bis 168 Stunden, Vorgabe 24).</li>
+<!-- /wp:list-item --><!-- wp:list-item -->
+<li><strong>Mehrstufige Formulare:</strong> Gültigkeit gespeicherter Entwürfe (1 bis 30 Tage), Fortschritt als Balken, Text oder ausgeblendet sowie eigene Texte für Fortschritt und Schaltflächen.</li>
+<!-- /wp:list-item --><!-- wp:list-item -->
+<li><strong>PDF:</strong> Logo, Kopf- und Fußzeile, Papierformat A4 oder US-Letter, Sprache des Dokuments und auf Wunsch das PDF als Anhang der Admin-Benachrichtigung – ohne sensible Felder.</li>
+<!-- /wp:list-item --><!-- wp:list-item -->
+<li><strong>Webhooks:</strong> Zeitlimit und Zahl der Zustellversuche, global und je Endpunkt.</li>
+<!-- /wp:list-item --><!-- wp:list-item -->
+<li><strong>WooCommerce-Fragebögen:</strong> Vorgabe für Erinnerungen (bis zu drei je Fragebogen), Gültigkeit der Käufer-Links, die Bestellstatus, ab denen ein Fragebogen bereitsteht, sowie eigene Texte für Erinnerungs- und Korrektur-E-Mails.</li>
+<!-- /wp:list-item --><!-- wp:list-item -->
+<li><strong>Deinstallation:</strong> Pro-Daten wie hochgeladene Dateien behalten (Vorgabe) oder nach ausdrücklicher Bestätigung löschen – in den Einstellungen oder auf der Lizenzseite. In einem Netzwerk entscheidet jede Website selbst.</li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"align":"full","className":"cp-content-section cp-content-section--soft","layout":{"type":"default"}} -->
+<div class="wp-block-group alignfull cp-content-section cp-content-section--soft"><!-- wp:heading {"level":2} -->
 <h2 class="wp-block-heading">Captain-Suite-Verbindungen</h2>
 <!-- /wp:heading -->
 
@@ -82,8 +108,8 @@
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->
 
-<!-- wp:group {"align":"full","className":"cp-content-section cp-content-section--soft","layout":{"type":"default"}} -->
-<div class="wp-block-group alignfull cp-content-section cp-content-section--soft"><!-- wp:heading {"level":2} -->
+<!-- wp:group {"align":"full","className":"cp-content-section","layout":{"type":"default"}} -->
+<div class="wp-block-group alignfull cp-content-section"><!-- wp:heading {"level":2} -->
 <h2 class="wp-block-heading">Preise, Lizenz und Support</h2>
 <!-- /wp:heading -->
 
@@ -143,14 +169,14 @@
 
 <!-- wp:list {"className":"cp-plan-card__facts"} -->
 <ul class="wp-block-list cp-plan-card__facts"><!-- wp:list-item -->
-<li><strong>Support:</strong> Priorisiert</li>
+<li><strong>Support:</strong> Standard</li>
 <!-- /wp:list-item --></ul>
 <!-- /wp:list --></div>
 <!-- /wp:group --></div>
 <!-- /wp:group -->
 
 <!-- wp:paragraph -->
-<p>Alle Pläne enthalten denselben Pro-Funktionsumfang, Updates und Support während der aktiven Laufzeit. Je Live-Website ist eine Staging-Aktivierung enthalten; Development-Aktivierungen zählen nicht zum Site-Limit. Es gibt keine Lifetime-Lizenz und keine kostenpflichtigen Einzel-Add-ons.</p>
+<p>Alle Pläne enthalten denselben Pro-Funktionsumfang, Updates und Support während der aktiven Laufzeit. Je Live-Website ist eine Staging-Aktivierung enthalten; Development-Aktivierungen zählen nicht zum Site-Limit. In einem WordPress-Netzwerk zählt jede Website mit aktivem Pro als eigene Live-Website; Sie aktivieren die Lizenz auf der Lizenzseite der jeweiligen Website. Es gibt keine Lifetime-Lizenz und keine kostenpflichtigen Einzel-Add-ons.</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph -->

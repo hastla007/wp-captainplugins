@@ -29,11 +29,11 @@ Review Captain Pro automatisiert Anfragen nach einer bestätigten Nutzung oder T
 
 ## Sind Erinnerungen möglich?
 
-Eine spätere Erinnerung kann pro Kampagne ausdrücklich aktiviert werden; standardmäßig bleibt sie ausgeschaltet. Sie unterliegt derselben Erlebnis-/Empfängergrenze und den Opt-out- und Versandregeln. Es gibt keinen automatischen Wechsel zu einem zweiten Bewertungsziel.
+Ja, mit Review Captain Pro. Erinnerungen sind standardmäßig ausgeschaltet; Sie erlauben sie in den Einstellungen und aktivieren sie je Kampagne. Je Einladung sind bis zu zwei Erinnerungen möglich. Sie unterliegen derselben Erlebnis-/Empfängergrenze und den Opt-out- und Versandregeln. Wer über den Einladungslink im eigenen Bewertungsformular bewertet hat, erhält keine Erinnerung mehr; Bewertungen auf externen Plattformen werden nicht erkannt. Es gibt keinen automatischen Wechsel zu einem zweiten Bewertungsziel.
 
 ## Kann ich Review Captain mit Workflow Captain verbinden?
 
-Ja, mit Review Captain Pro. Workflow Captain erhält nach der gemeinsamen Suite-Spezifikation die Ereignisse „Review erstellt“, „Status geändert“ und „Review entfernt“ – ohne Namen, E-Mail-Adressen und Reviewtexte. Workflow Captain kann Einladungsberechtigung, Opt-out, Deduplizierung oder Review-Moderation nicht umgehen.
+Ja, mit Review Captain Pro. Workflow Captain erhält nach der gemeinsamen Suite-Spezifikation die Ereignisse „Review erstellt“, „Status geändert“ und „Review entfernt“ – ohne Namen, E-Mail-Adressen und Reviewtexte. Mit den Pro-Funktionen für automatisierte Bewertungsanfragen und Captain-Suite-Anbindungen kann ein Workflow außerdem Anfragen über Review Captain planen und abbrechen. Workflow Captain kann Einladungsberechtigung, Opt-out, Deduplizierung oder Review-Moderation nicht umgehen.
 
 ## Kann ich eigene Systeme mit Review Captain verbinden?
 
@@ -51,9 +51,21 @@ Der kostenlose Kern lädt keine Skripte, Schriften oder Bilder von Drittanbieter
 
 Review Captain bietet CSV-Export, WordPress-Datenschutz-Export und -Löschung sowie einstellbare Aufbewahrungsfristen. Synchronisierte externe Inhalte werden entsprechend den jeweiligen Anbieterbedingungen gespeichert und entfernt. Tokens und API-Schlüssel werden geschützt und nicht in Protokolle geschrieben.
 
+## Kann ich Review Captain an die Regeln meines Landes anpassen?
+
+Ja, im kostenlosen Kern. Länderprofile für Deutschland, Österreich, die Schweiz, die EU allgemein und sonstige Länder schlagen Werte wie Datumsformat, Aufbewahrungsfristen, Formular- und Hinweistexte vor. Sie sehen die Änderungen vorher und nachher und entscheiden selbst; nichts wird ohne Ihre Bestätigung überschrieben. Die Profile sind Vorschläge und ersetzen keine rechtliche Prüfung – Kennzeichnungspflichten und Einwilligungen prüfen Sie als Betreiber. Texte, Fristen, Moderationsregeln und Rechte passen Sie zusätzlich einzeln an.
+
+## Kann ich auf Bewertungen antworten?
+
+Ja. Auf eigene, auf Ihrer Website abgegebene Bewertungen antworten Sie im kostenlosen Kern direkt im Bearbeiten-Fenster; die Antwort erscheint mit Datum unter der Bewertung und verändert keine Durchschnitte. Antworten auf Bewertungen externer Plattformen veröffentlicht Review Captain nicht.
+
+## Kann ich nur Käufer bewerten lassen?
+
+Ja, im kostenlosen Kern. Ist die Einstellung aktiv, nimmt das Formular nur Bewertungen an, deren Kauf oder Teilnahme bestätigt ist – etwa über eine bezahlte WooCommerce-Bestellung des Produkts oder einen Einladungslink aus Review Captain Pro. Optional legen Sie fest, wie lange der Kauf höchstens zurückliegen darf.
+
 ## Welche Pro-Pläne gibt es?
 
-Single umfasst 1, Business 5 und Agency 25 Live-Websites. Jeder Plan enthält dieselben Pro-Funktionen; Agency bietet priorisierten Support. Die aktuellen Preise werden im Shop angezeigt.
+Single umfasst 1, Business 5 und Agency 25 Live-Websites. Jeder Plan enthält dieselben Pro-Funktionen, ebenso Standard-Support. Die aktuellen Preise werden im Shop angezeigt.
 
 ## Kann ich eigene Video- oder Audio-Testimonials veröffentlichen?
 

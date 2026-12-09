@@ -17,15 +17,15 @@ Ordnen Sie WooCommerce-Produkten oder Varianten Lizenzpläne mit monatlichem ode
 
 ## Aktivierungen und Verlängerungen im Blick
 
-Das Website-Limit zählt Live-Websites. Zu jeder Live-Website gehört eine kostenlose Staging-Website, zusätzlich erlaubt jede Lizenz mindestens fünf lokale Entwicklungsinstallationen. Statusänderungen landen im Auditverlauf. Kunden verlängern manuell mit jeder Shop-Zahlungsart oder wählen im Checkout die automatische Verlängerung über das offizielle WooCommerce-Stripe-Gateway, mit Vorabhinweis vor jeder Abbuchung, Wiederholungsversuchen und 14 Tagen Kulanzzeit.
+Das Website-Limit zählt Live-Websites. In der Vorgabe gehört zu jeder Live-Website eine kostenlose Staging-Website, zusätzlich erlaubt jede Lizenz mindestens fünf lokale Entwicklungsinstallationen; beide Zahlen stellen Sie global oder je Plan ein. Statusänderungen landen im Auditverlauf. Kunden verlängern manuell mit jeder Shop-Zahlungsart oder wählen im Checkout die automatische Verlängerung über das offizielle WooCommerce-Stripe-Gateway, mit Vorabhinweis vor jeder Abbuchung, Wiederholungsversuchen und 14 Tagen Kulanzzeit. Diese Fristen sind Vorgaben: Kulanzzeit, Wiederholungsplan und weitere Regeln passen Sie in den Einstellungen an Ihr Geschäft an, auf Wunsch mit Vorschlägen aus einem Länderprofil.
 
 ## Eine bessere Übersicht für Ihre Kunden
 
-Unter **Mein Konto → Lizenzen** sehen Kunden Schlüssel, Status, Plan, Laufzeit und aktivierte Websites. Sie deaktivieren Websites, verlängern, kündigen oder setzen die automatische Verlängerung fort, wechseln den Plan, laden das aktuelle Release herunter, laden Mitbenutzer ein oder übergeben eine Lizenz an ein anderes Kundenkonto. Lizenzliste, Produkt-Changelog und Preistabelle lassen sich zusätzlich als Shortcode oder Block auf beliebigen Seiten einbinden.
+Unter **Mein Konto → Lizenzen** sehen Kunden Schlüssel (auf Wunsch erst nach Klick auf „Lizenzschlüssel anzeigen“), Status, Plan, Laufzeit und aktivierte Websites. Sie deaktivieren Websites, verlängern, kündigen oder setzen die automatische Verlängerung fort, wechseln den Plan, laden das aktuelle Release herunter, laden Mitbenutzer ein oder übergeben eine Lizenz an ein anderes Kundenkonto. Lizenzliste, Produkt-Changelog und Preistabelle lassen sich zusätzlich als Shortcode oder Block auf beliebigen Seiten einbinden.
 
 ## Server und Client aus einer Hand
 
-Der **License-Captain-Server** läuft als Plugin in Ihrem WooCommerce-Shop: Er erstellt Lizenzen beim Kauf, verwaltet Aktivierungen und stellt Updates bereit. Der **License-Captain-Client** ist eine PHP-Bibliothek, die Sie per Exportskript unter dem Namensraum Ihres Plugins einbinden und mit Ihrem Plugin ausliefern; ein separates Client-Plugin gibt es nicht. Beide Bausteine sind Teil des License-Captain-Angebots.
+Der **License-Captain-Server** läuft als Plugin in Ihrem WooCommerce-Shop: Er erstellt Lizenzen beim Kauf, verwaltet Aktivierungen und stellt Updates bereit; ausgehende Webhooks melden Lizenzereignisse an andere Systeme. Der **License-Captain-Client** ist eine PHP-Bibliothek, die Sie per Exportskript unter dem Namensraum Ihres Plugins einbinden und mit Ihrem Plugin ausliefern; ein separates Client-Plugin gibt es nicht. Beide Bausteine sind Teil des License-Captain-Angebots.
 
 [Screenshot-Platzhalter: Lizenzübersicht mit Status, Website-Limit, aktiven Installationen und Updatezugriff zeigen; Schlüssel, E-Mail-Adressen und Domains anonymisieren.]  
 [Diagramm: Kauf, Lizenz, Aktivierung und Update]

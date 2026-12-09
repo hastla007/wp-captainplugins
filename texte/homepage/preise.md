@@ -44,13 +44,13 @@ Die Form-Captain-Pro-Beträge sind Jahrespreise zzgl. Umsatzsteuer. Die Pläne h
 
 ## Review Captain Pro
 
-Review Captain Pro ist mit den Plänen Single (1 Live-Website), Business (5) und Agency (25) erhältlich. Alle Pro-Funktionen sind in jedem Plan enthalten; Agency bietet priorisierten Support. Den aktuellen Jahrespreis sehen Sie direkt beim jeweiligen Plan im Shop.
+Review Captain Pro ist mit den Plänen Single (1 Live-Website), Business (5) und Agency (25) erhältlich. Alle Pro-Funktionen sind in jedem Plan enthalten, ebenso Standard-Support. Den aktuellen Jahrespreis sehen Sie direkt beim jeweiligen Plan im Shop.
 
 [Review Captain Pro ansehen](/review-captain/pro/)
 
 ## Course Captain Pro
 
-Course Captain Pro ist mit den Plänen Single (1 Live-Website), Business (5) und Agency (25) erhältlich. Alle Pro-Funktionen – Lernpfade, erweiterte Drip-Regeln, Lösungserklärungen, erweiterte Prüfungen, Zertifikatsdesigner, Gruppenverwaltung, Auswertungen und WooCommerce-Kurszugänge – sind in jedem Plan enthalten, ebenso Standard-Support. Den aktuellen Jahrespreis sehen Sie direkt beim jeweiligen Plan im Shop.
+Course Captain Pro ist mit den Plänen Single (1 Live-Website), Business (5) und Agency (25) erhältlich. Alle Pro-Funktionen – Lernpfade, erweiterte Drip-Regeln, Lösungserklärungen, erweiterte Prüfungen, Zertifikatsdesigner, Gruppenverwaltung, Auswertungen sowie Kurszugänge aus WooCommerce, Gutscheinen und Mitgliedschaften – sind in jedem Plan enthalten, ebenso Standard-Support. Den aktuellen Jahrespreis sehen Sie direkt beim jeweiligen Plan im Shop.
 
 [Course Captain Pro ansehen](/course-captain/pro/)
 

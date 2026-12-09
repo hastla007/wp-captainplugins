@@ -19,7 +19,7 @@ Anleitungen für Einrichtung, Kursaufbau, Training und Prüfungen, Zugänge und 
 
 ## Zugänge verstehen
 
-Ein Kurszugang hat immer eine Quelle: kostenlose Selbstanmeldung, manuelle Freigabe, Gruppe, Kauf oder Gutschein. Zugänge aus unterschiedlichen Quellen bestehen unabhängig voneinander – wird ein Kauf erstattet, endet nur der gekaufte Zugang. Die Pro-Lizenz Ihrer Website hat mit den Kurszugängen Ihrer Lernenden nichts zu tun.
+Ein Kurszugang hat immer eine Quelle: kostenlose Selbstanmeldung, manuelle Freigabe, Gruppe, Kauf, Gutschein oder Mitgliedschaft (die letzten drei mit Course Captain Pro). Zugänge aus unterschiedlichen Quellen bestehen unabhängig voneinander – wird ein Kauf erstattet, endet nur der gekaufte Zugang. Die Pro-Lizenz Ihrer Website hat mit den Kurszugängen Ihrer Lernenden nichts zu tun. Liefert eine angebundene Quelle keine Daten mehr, behält Course Captain die Zugänge; auf Wunsch markiert es sie im Systemstatus zur Prüfung, entzieht sie aber nie automatisch.
 
 ## Prüfungen und Nachweise
 
@@ -27,4 +27,4 @@ Jede Prüfung speichert die verwendete Fragenversion, Regeln und Auswertung. Än
 
 ## Datenschutz und Aufbewahrung
 
-Course Captain speichert Lernkonten, Fortschritt, Prüfungsversuche und Nachweise in der WordPress-Datenbank. Legen Sie vor dem Start Aufbewahrungsfristen fest, ergänzen Sie die Datenschutzerklärung und nutzen Sie die WordPress-Werkzeuge für Datenauskunft und Löschung. Die öffentliche Nachweisprüfung zeigt nur minimale Angaben, nie E-Mail-Adresse oder Punkte; den Namen nur, wenn Sie es erlauben und die Lernenden ihn freigeben.
+Course Captain speichert Lernkonten, Fortschritt, Prüfungsversuche und Nachweise in der WordPress-Datenbank. Legen Sie vor dem Start Aufbewahrungsfristen fest, ergänzen Sie die Datenschutzerklärung und nutzen Sie die WordPress-Werkzeuge für Datenauskunft und Löschung. Private Lernnotizen sieht nur die Person, die sie geschrieben hat; sie gehören zu ihrem Datenexport. Die öffentliche Nachweisprüfung zeigt nur minimale Angaben, nie E-Mail-Adresse oder Punkte; den Namen nur, wenn Sie es erlauben und die Lernenden ihn freigeben.

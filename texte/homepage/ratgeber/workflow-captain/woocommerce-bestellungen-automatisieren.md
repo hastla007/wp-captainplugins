@@ -11,11 +11,11 @@ Automatisierte Bestellabläufe sparen manuelle Schritte, wenn sie auf verlässli
 
 ## Geeignete Startpunkte
 
-Workflow Captain bietet ab WooCommerce 11.2.2 die Auslöser „Bestellung angelegt“, „bezahlt“, „Statuswechsel“, „erstattet“ und „storniert“, mit HPOS und klassischen Bestelltabellen. Produkt- oder Coupon-Ereignisse gehören nicht dazu. Gastbestellungen benötigen eigene Regeln, wenn keine WordPress-Benutzer-ID vorliegt.
+Workflow Captain bietet ab WooCommerce 11.2.2 die Auslöser „Bestellung angelegt“, „bezahlt“, „Statuswechsel“, „erstattet“ und „storniert“, mit HPOS und klassischen Bestelltabellen. Produkt- oder Coupon-Ereignisse gehören nicht dazu. Achtung: „Bestellung bezahlt“ löst nur aus, wenn ein Zahlungsanbieter die Zahlung meldet – bei Überweisung, Scheck und Nachnahme nie. Für diese Zahlarten nutzen Sie den Statuswechsel mit der Bedingung „neuer Status = In Bearbeitung“. Als Ausgangspunkt liegt die Vorlage „Bestellung bezahlt: Kunden danken und Shop-Manager benachrichtigen“ bei. Gastbestellungen benötigen eigene Regeln, wenn keine WordPress-Benutzer-ID vorliegt.
 
 ## Bedingungen und Daten sparsam wählen
 
-Workflow Captain übergibt Status, Beträge in kleinster Einheit, Währung, Anzahl der Positionen, Zahlungsart und Kennungen – nie Adressen, E-Mail-Adressen, Namen, IP-Adresse, Kundennotiz oder Gutscheincodes. Nutzen Sie in Bedingungen nur die Felder, die für die Entscheidung gebraucht werden. Eine Nachricht an Kundinnen und Kunden mit Konto adressiert der Workflow über die Benutzer-ID; die E-Mail-Adresse wird erst beim Versand aufgelöst.
+Workflow Captain übergibt Status, Beträge in kleinster Einheit, Währung, Anzahl der Positionen, Zahlungsart und Kennungen – nie Adressen, E-Mail-Adressen, Namen, IP-Adresse, Kundennotiz oder Gutscheincodes. Nutzen Sie in Bedingungen nur die Felder, die für die Entscheidung gebraucht werden. Eine Nachricht an Kundinnen und Kunden mit Konto adressiert der Workflow über die Benutzer-ID; die E-Mail-Adresse wird erst beim Versand aufgelöst. Kennzeichnen Sie die Nachricht als Transaktion oder Werbung: Werbung geht nur hinaus, wenn ein Einwilligungs-Plugin die Einwilligung bestätigt, und nie nach einer Abmeldung.
 
 ## Refunds und doppelte Events behandeln
 

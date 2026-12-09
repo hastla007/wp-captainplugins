@@ -25,9 +25,21 @@ Mit dem White-Label-Partnerportal präsentieren Sie Programm und Materialien unt
 
 Führen Sie PayPal-Auszahlungen über die PayPal-Schnittstelle direkt aus dem Partnerprogramm aus – per Knopf, beim Erstellen einer Auszahlung oder einmal täglich. Der Status wird bei PayPal abgefragt; ein Sandbox-Modus erleichtert den Test. Die Auszahlungen ergänzen Ihre bestehenden Auszahlungsläufe.
 
+## Partner mit einer Bestenliste motivieren
+
+Ein zusätzlicher Reiter im Partnerbereich zeigt eine Rangliste nach Provisionsbetrag oder Anzahl der Vermittlungen, für diesen Monat, die letzten 30 Tage, dieses Jahr oder gesamt. Gezählt werden in der Vorgabe freigegebene und ausgezahlte Provisionen. Andere Partner erscheinen anonym als „Partner #Rang“; ein Name steht nur dort, wo der Partner selbst eingewilligt hat, und Werte anderer Partner zeigen Sie nur, wenn Sie das einschalten. Meilenstein-E-Mails, etwa zur ersten freigegebenen Provision, sind optional und ab Werk aus. Einrichtung unter **Affiliate Captain → Bestenliste**.
+
+## Team-Provisionen für Sub-Partner
+
+Partner, die weitere Partner werben, erhalten auf Wunsch einen Anteil an deren Provisionen – auf bis zu fünf Stufen, mit einem eigenen Prozentsatz je Stufe. Die Team-Provision wird bei der Freigabe der ursprünglichen Provision gebucht; Erstattungen, Stornos und Ablehnungen werden automatisch korrigiert. Partner sehen ihr Team im Reiter „Mein Team“ und ihre Team-Provisionen mit Stufe und Bezug in der Provisionsübersicht. Die Funktion ist ab Werk aus; Stufen und Sätze legen Sie unter **Affiliate Captain → Sub-Partner** fest.
+
 ## Mehrere Partnerprogramme führen
 
 Führen Sie mehrere Partnerprogramme mit eigenem Provisionssatz, eigener Haltefrist, Cookie-Laufzeit, Mindestauszahlung, Attributionsmodell und Bedingungsseite. Berichte lassen sich nach Programm filtern, und Partner sehen ihren Programmnamen.
+
+## Pro-Einstellungen dort, wo Sie sie suchen
+
+Die Einstellungen für automatische PayPal-Auszahlungen, White Label und Webhooks erscheinen im passenden Bereich der Affiliate-Captain-Einstellungen. Für Webhooks legen Sie fest, nach wie vielen fehlgeschlagenen Ereignissen ein Endpunkt abgeschaltet wird, wie lange Ereignisse für einen pausierten Endpunkt warten und wie lange das Protokoll aufbewahrt wird; die Aufbewahrungsfristen der Team-Provisionen und des Programm-Änderungsprotokolls stellen Sie ebenfalls ein. Die Pro-Einstellungen sind in Export, Import und WP-CLI des Kerns eingebunden, sodass Sie Ihre gesamte Konfiguration in einem Schritt übertragen. Logo und Absender auf Gutschriften und in E-Mails sind bereits im kostenlosen Kern enthalten; Pro ergänzt die Gestaltung von Partnerportal und E-Mail-Vorlagen.
 
 ## Jahrespläne
 

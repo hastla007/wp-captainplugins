@@ -11,11 +11,11 @@ Wenn Provisionen freigegeben sind, braucht Ihr Team einen nachvollziehbaren Weg 
 
 ## Freigabefähige Beträge ermitteln
 
-Prüfen Sie Haltefristen, offene Refund-Korrekturen und Mindestbeträge, bevor Sie einen Lauf zusammenstellen. Nutzen Sie Berichte und den Provisionsverlauf zur Abstimmung.
+Prüfen Sie Haltefristen, offene Refund-Korrekturen und Mindestbeträge, bevor Sie einen Lauf zusammenstellen. Neben der allgemeinen Mindestauszahlung können Sie eigene Mindestbeträge je Währung und je Zahlart festlegen; es gilt jeweils der höhere Wert. Nutzen Sie Berichte und den Provisionsverlauf zur Abstimmung.
 
 ## Auszahlungslauf erstellen
 
-Fassen Sie freigegebene Partnerbeträge in einem Lauf zusammen. Kontrollieren Sie die Empfängerdaten und Beträge, bevor Sie den SEPA-Export erstellen. Die SEPA-XML-Datei (pain.001) gilt für Euro-Zahlungen; für andere Währungen erstellt Affiliate Captain eine Überweisungsliste (CSV). Nach der Überweisung markieren Sie die Auszahlungen als bezahlt, und Partner sehen das Datum im Partnerbereich.
+Fassen Sie freigegebene Partnerbeträge in einem Lauf zusammen. Kontrollieren Sie die Empfängerdaten und Beträge, bevor Sie den SEPA-Export erstellen. Die SEPA-XML-Datei (pain.001) gilt für Euro-Zahlungen; für andere Währungen und für Konten außerhalb des SEPA-Raums (etwa mit Kontonummer und Routing Number oder Sort Code) erstellt Affiliate Captain eine Überweisungsliste (CSV). Nach der Überweisung markieren Sie die Auszahlungen als bezahlt, und Partner sehen das Datum im Partnerbereich.
 
 ## Datei prüfen und dokumentieren
 

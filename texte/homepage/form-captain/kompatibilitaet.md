@@ -18,10 +18,11 @@ Form Captain ist ein WordPress-natives Formularplugin. Die genaue Versionsmatrix
 | Datenbank | Speicherung von Formularen und Einsendungen | MySQL 9.7 (LTS) oder MariaDB 12.3 (LTS) oder neuer; ältere Versionen erzeugen eine Warnung |
 | Gutenberg / Block-Editor | Block „Form Captain“ mit Vorschau | WordPress-Block-Editor; Shortcode als Fallback |
 | Klassischer Editor | Formular-Einbettung | Shortcode `[form_captain id="…"]` |
-| WooCommerce | Käuferfragebögen nach dem Kauf (Pro) | Optional ab Version 11.2; HPOS und klassischer Bestellspeicher; Bestellungen aus klassischem und Block-Checkout; Zuordnung im klassischen Produkteditor. Der Kern greift nicht in WooCommerce ein |
+| WooCommerce | Käuferfragebögen nach dem Kauf (Pro) | Optional ab Version 11.2.2; HPOS und klassischer Bestellspeicher; Bestellungen aus klassischem und Block-Checkout; Zuordnung im klassischen Produkteditor. Der Kern greift nicht in WooCommerce ein |
 | SMTP-/Mail-Plugins | Versand von Benachrichtigungen | Optional; Zustellung hängt vom Mailserver und Anbieter ab |
 | Captain-Suite-Plugins | Versionierte Form-Aktionen und Übergaben | Verfügbarer Adapter und kompatible Vertragsversion |
-| Multisite | Netzwerkweite Installation | In Version 1.0 nicht unterstützt |
+| WPML / Polylang | Mehrsprachige Formulare | Optional; WPML ab 4.7.0 mit String Translation oder Polylang ab 3.7.0; nur ein Mehrsprachigkeits-Plugin gleichzeitig |
+| Multisite | Aktivierung je Website oder netzwerkweit | Unterstützt (Subdomain, Unterverzeichnis, eigene Domains); Daten strikt je Website; Pro-Lizenz zählt je Website |
 
 ## Theme und Pagebuilder
 

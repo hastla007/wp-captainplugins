@@ -18,7 +18,7 @@ Diese Dokumentationsübersicht begleitet Sie von der Installation bis zum sicher
 
 ## Workflow aufbauen
 
-Wählen Sie im visuellen Editor genau einen Auslöser: ein Ereignis eines Providers oder einen Zeitplan. Ergänzen Sie Wenn/Sonst-Bedingungen, Wartezeiten und Aktionen; Nachrichten und Notizen können Platzhalter aus dem Ereignis enthalten. In Pro kommen Freigabeschritte, Event-Korrelation, Webhook- und Gutschein-Aktionen hinzu. Der Editor prüft fehlende Felder, offene Ausgänge und nicht verfügbare Provider, bevor ein Workflow veröffentlicht wird. Jede veröffentlichte Version bleibt für laufende Läufe unverändert.
+Wählen Sie im visuellen Editor genau einen Auslöser: ein Ereignis eines Providers oder einen Zeitplan. Ergänzen Sie Wenn/Sonst-Bedingungen, Wartezeiten und Aktionen; Nachrichten und Notizen können Platzhalter aus dem Ereignis enthalten. In Pro kommen Freigabeschritte, Event-Korrelation, Webhook-, Gutschein- und Bewertungsanfrage-Aktionen hinzu. Der Editor prüft fehlende Felder, offene Ausgänge und nicht verfügbare Provider, bevor ein Workflow veröffentlicht wird, nennt jeden Befund als Satz und springt mit „Im Editor zeigen“ zum betroffenen Feld. Jede veröffentlichte Version bleibt für laufende Läufe unverändert.
 
 ## Testen und aktivieren
 
@@ -26,7 +26,7 @@ Führen Sie zunächst einen Testlauf mit Beispieldaten aus; er hat keine Seitene
 
 ## Ausführungen und Fehler
 
-Die Laufansicht zeigt Status, Workflow-Version, Korrelation, Zeitleiste der Schritte und redigierte Ereignisdaten. Bei vorübergehenden Fehlern wiederholt Workflow Captain nach festem Plan; fehlgeschlagene oder pausierte Ereignisse reihen Sie unter **Workflow Captain → Ereignisse** gezielt erneut ein. Ist unklar, ob eine Nachricht schon hinausging, hält der Lauf an, bis ein Mensch entscheidet. Erledigte Läufe werden nach 30 Tagen gelöscht, fehlgeschlagene Ereignisse nach 90 Tagen; Pro erlaubt bis zu 365 Tage Aufbewahrung und CSV-Export.
+Die Laufansicht zeigt Status, Workflow-Version, Korrelation, Zeitleiste der Schritte und redigierte Ereignisdaten. Bei vorübergehenden Fehlern wiederholt Workflow Captain nach festem Plan; fehlgeschlagene oder pausierte Ereignisse reihen Sie unter **Workflow Captain → Ereignisse** gezielt erneut ein. Ist unklar, ob eine Nachricht schon hinausging, hält der Lauf an, bis ein Mensch entscheidet. Läufe eines pausierten Workflows halten an; Schritte, die wegen Ruhezeit oder Tagesgrenze warten, nennen die Zeit, bis zu der sie warten. Erledigte Läufe werden nach 30 Tagen gelöscht, fehlgeschlagene Ereignisse nach 90 Tagen; Pro erlaubt bis zu 365 Tage Aufbewahrung und CSV-Export.
 
 ## Datenschutz und Zuständigkeiten
 

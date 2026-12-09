@@ -11,7 +11,7 @@ Wird eine Bestellung erstattet, sollte die Partnerabrechnung die betroffenen Pos
 
 ## Erstattung und Provision zusammen betrachten
 
-Eine Vollerstattung kann mehrere Positionen betreffen. Bei einer Teilerstattung muss die Korrektur zur tatsächlich erstatteten Position passen. Ein positionsgenauer Eintrag macht sichtbar, welcher Anteil einer Partnerprovision angepasst wurde.
+Eine Vollerstattung kann mehrere Positionen betreffen. Bei einer Teilerstattung muss die Korrektur zur tatsächlich erstatteten Position passen. Ein positionsgenauer Eintrag macht sichtbar, welcher Anteil einer Partnerprovision angepasst wurde. War die Provision einer Position durch die Höchstprovision der Regel begrenzt, berechnet Affiliate Captain sie nach einer Teilerstattung auf den verbleibenden Betrag neu und begrenzt sie erneut.
 
 ## Haltefristen mit dem Ablauf abstimmen
 

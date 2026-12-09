@@ -13,11 +13,11 @@ Gewinnen Sie Partner, ordnen Sie Empfehlungen nachvollziehbar zu und verwalten S
 
 ## Vom Partner bis zur Auszahlung
 
-Prüfen und genehmigen Sie Bewerbungen, organisieren Sie Partner in Gruppen und stellen Sie Referral-Links und Codes bereit. Legen Sie Regeln für Produkte, Kategorien oder einzelne Partner fest.
+Prüfen und genehmigen Sie Bewerbungen, organisieren Sie Partner in Gruppen und stellen Sie Referral-Links und Codes bereit. Legen Sie Regeln für Produkte, Kategorien oder einzelne Partner fest. Länderprofile für Deutschland, Österreich, die Schweiz und weitere Länder schlagen passende Einstellungen vor, die Sie vor der Übernahme prüfen. Ein Einrichtungsassistent führt Sie durch die ersten Schritte.
 
 ## Provisionen nachvollziehbar abrechnen
 
-Haltefristen, positionsgenaue Refund-Korrekturen und ein nachvollziehbares Provisionsledger geben Ihnen Übersicht über Gutschriften und Anpassungen. Bereiten Sie Auszahlungen vor, exportieren Sie SEPA-Dateien und stellen Sie Gutschriften als PDF und E-Rechnung bereit.
+Haltefristen, positionsgenaue Refund-Korrekturen und ein nachvollziehbares Provisionsledger geben Ihnen Übersicht über Gutschriften und Anpassungen. Bereiten Sie Auszahlungen vor, exportieren Sie SEPA-Dateien oder Überweisungslisten, auch für Konten außerhalb des SEPA-Raums, und stellen Sie Gutschriften als PDF und E-Rechnung bereit – auf Wunsch als ZUGFeRD/Factur-X-PDF mit eingebetteter E-Rechnung.
 
 ## Geben Sie Partnern die passenden Materialien
 
@@ -28,7 +28,7 @@ Stellen Sie Kampagnen, QR-Codes und Werbemittel im Partnerportal bereit. Partner
 
 ## Für weitere Integrationen
 
-Mit Affiliate Captain Pro ergänzen Sie signierte Webhooks, erweiterte REST-API, White Label, automatische PayPal-Auszahlungen und mehrere Partnerprogramme.
+Mit Affiliate Captain Pro ergänzen Sie signierte Webhooks, erweiterte REST-API, White Label, automatische PayPal-Auszahlungen, mehrere Partnerprogramme, eine Bestenliste im Partnerbereich und Team-Provisionen für Sub-Partner.
 
 [Affiliate Captain Pro ansehen](/affiliate-captain/pro/) · [FAQ](/affiliate-captain/faq/)
 

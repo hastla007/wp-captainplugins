@@ -11,7 +11,7 @@ Mit Form Captain richten Sie ein Formular direkt in WordPress ein und verwalten 
 
 ## Voraussetzungen
 
-Form Captain setzt WordPress 7.0 oder neuer und PHP 8.5 oder neuer voraus. WooCommerce ist optional und wird nur für die Käuferfragebögen von Form Captain Pro benötigt (ab Version 11.2). Multisite wird in Version 1.0 nicht unterstützt. Die jeweils getestete Umgebung steht in den Releasehinweisen.
+Form Captain setzt WordPress 7.0 oder neuer, PHP 8.5 oder neuer sowie MySQL 9.7 oder MariaDB 12.3 oder neuer voraus. WooCommerce ist optional und wird nur für die Käuferfragebögen von Form Captain Pro benötigt (ab Version 11.2.2). Multisite wird unterstützt: Sie aktivieren Form Captain auf einzelnen Websites oder im ganzen Netzwerk; jede Website richtet sich beim ersten Aufruf selbst ein. Die jeweils getestete Umgebung steht in den Releasehinweisen.
 
 ## Installation und Ersteinrichtung
 
@@ -28,7 +28,7 @@ WordPress-E-Mail hängt von der Serverkonfiguration ab. Prüfen Sie Absenderdom�
 
 ## Pro-Funktionen aktivieren
 
-Installieren Sie Form Captain Pro separat mit dem ZIP-Paket aus Ihrem Kundenkonto, tragen Sie auf der Lizenzseite im Menü **Form Captain** den mit Ihrem Kauf bereitgestellten Lizenzschlüssel ein und prüfen Sie anschließend die Pro-Funktionen. Für Webhooks aktivieren Sie zusätzlich den Connector „Form Captain Pro: Webhooks“ unter **Form Captain → Integrationen**. Lizenz- oder Updateprobleme löschen Ihre Formulare und gespeicherten Einträge nicht.
+Installieren Sie Form Captain Pro separat mit dem ZIP-Paket aus Ihrem Kundenkonto. Das kostenlose Form Captain muss dafür im Plugin-Ordner `form-captain` liegen; heißt der Ordner anders, lässt WordPress das Add-on nicht aktivieren. Tragen Sie danach auf der Lizenzseite im Menü **Form Captain** den mit Ihrem Kauf bereitgestellten Lizenzschlüssel ein und prüfen Sie anschließend die Pro-Funktionen. In einem Netzwerk aktivieren Sie die Lizenz auf jeder Website einzeln. Für Webhooks aktivieren Sie zusätzlich den Connector „Form Captain Pro: Webhooks“ unter **Form Captain → Integrationen**. Lizenz- oder Updateprobleme löschen Ihre Formulare und gespeicherten Einträge nicht.
 
 ## Vor dem Livegang testen
 

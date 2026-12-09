@@ -26,7 +26,7 @@ Laden Sie das Plugin-Paket aus [Download-Quelle ergänzen] herunter. Installiere
 
 ## 2. Partnerseiten anlegen
 
-Die Einrichtungs-Checkliste im **Dashboard** von Affiliate Captain führt durch die ersten Schritte. Mit **Seiten automatisch anlegen** erstellen Sie Bewerbung, Partnerbereich und Landingpage mit den passenden Blöcken. Alternativ verwenden Sie die Blöcke „Partner-Bewerbungsformular“, „Partnerbereich“ und „Partner-Begrüßung“ oder die Shortcodes `[wpac_affiliate_registration]`, `[wpac_affiliate_portal]` und `[wpac_partner_welcome]`.
+Der Einrichtungsassistent unter **Affiliate Captain → Einrichtungsassistent** führt Schritt für Schritt durch Länderprofil, Firmendaten, Provision, Seiten, Einwilligung und eine Testbestellung; jeder Schritt lässt sich überspringen und später über die Einrichtungs-Checkliste im **Dashboard** oder die Einstellungen erneut aufrufen. Mit **Seiten automatisch anlegen** erstellen Sie Bewerbung, Partnerbereich und Landingpage mit den passenden Blöcken. Alternativ verwenden Sie die Blöcke „Partner-Bewerbungsformular“, „Partnerbereich“ und „Partner-Begrüßung“ oder die Shortcodes `[wpac_affiliate_registration]`, `[wpac_affiliate_portal]` und `[wpac_partner_welcome]`.
 
 > **Screenshot-Platzhalter 1 – Einrichtungs-Checkliste:** Zeigen Sie die Affiliate-Captain-Startseite nach Aktivierung mit den empfohlenen Einrichtungsschritten und der Option, die Partnerseiten automatisch anzulegen. Site-URL und Kontodaten anonymisieren.
 
@@ -38,7 +38,7 @@ Legen Sie unter **Affiliate Captain → Einstellungen** Teilnahmebedingungen (Se
 
 ## 4. Auszahlungen vorbereiten
 
-Hinterlegen Sie unter **Einstellungen → Auszahlungen & Gutschriften** die Unternehmensangaben und das Firmenkonto für SEPA. Für Gutschriften pflegen Sie Anschrift und die für Ihren Prozess erforderlichen Steuerangaben. Stimmen Sie das Gutschriftverfahren und die Partnerbedingungen fachlich ab.
+Hinterlegen Sie unter **Einstellungen → Auszahlungen & Gutschriften** die Unternehmensangaben und das Firmenkonto für SEPA. Für Gutschriften pflegen Sie Anschrift und die für Ihren Prozess erforderlichen Steuerangaben. Auf Wunsch stellen Sie Gutschriften zusätzlich als ZUGFeRD/Factur-X-PDF mit eingebetteter E-Rechnung aus. Stimmen Sie das Gutschriftverfahren und die Partnerbedingungen fachlich ab.
 
 Für eine produktive Installation sollte ein eigener Schlüssel für die Verschlüsselung der Bankdaten in der `wp-config.php` liegen (`WPAC_ENCRYPTION_KEY`, 64 Hex-Zeichen); ohne ihn wird der Schlüssel aus den WordPress-Salts abgeleitet, und ein Salt-Wechsel macht gespeicherte Bankdaten unlesbar. Halten Sie ihn geheim, speichern Sie ihn nicht im Repository und sichern Sie ihn in Ihrer zugriffsgeschützten Schlüsselverwaltung. Legen Sie die Belege mit `WPAC_STATEMENT_DIR` außerhalb des Webroots ab; auf nginx ist das erforderlich.
 
@@ -46,9 +46,9 @@ Für eine produktive Installation sollte ein eigener Schlüssel für die Verschl
 
 ## 5. Cache und Reverse Proxy prüfen
 
-Seiten mit Bewerbungsformular und Partnerbegrüßung sowie Seiten, auf denen Partnerparameter erfasst werden, müssen vom Seiten- oder CDN-Cache korrekt behandelt werden. Prüfen Sie die Cache-Regeln, wenn Formulare oder Partnerlinks über ein Widget oder Theme-Template ausgegeben werden. Hinter Cloudflare oder einem Reverse Proxy tragen Sie dessen IP-Bereiche unter **Einstellungen → Missbrauchsschutz** ein.
+Seiten mit Bewerbungsformular und Partnerbegrüßung sowie Seiten, auf denen Partnerparameter erfasst werden, müssen vom Seiten- oder CDN-Cache korrekt behandelt werden. Prüfen Sie die Cache-Regeln, wenn Formulare oder Partnerlinks über ein Widget oder Theme-Template ausgegeben werden. Hinter Cloudflare oder einem Reverse Proxy tragen Sie dessen IP-Bereiche unter **Einstellungen → Betrug & Missbrauch** im Feld „Vertrauenswürdige Proxys / CDN“ ein.
 
-> **Screenshot-Platzhalter 4 – Missbrauchsschutz:** Zeigen Sie die Einstellungen für Reverse Proxy und Cache-Hinweise. IP-Adressen nur aus reservierten Beispieldokumentationsbereichen verwenden.
+> **Screenshot-Platzhalter 4 – Betrug & Missbrauch:** Zeigen Sie die Einstellungen für Reverse Proxy und Cache-Hinweise. IP-Adressen nur aus reservierten Beispieldokumentationsbereichen verwenden.
 
 ## 6. Testpartner bis zur Auszahlung begleiten
 

@@ -9,7 +9,7 @@ focus_keyphrase: WordPress Automatisierung Plugin
 
 Workflow Captain verbindet Ereignisse aus WordPress, WooCommerce und der Captain Suite mit Bedingungen, Wartezeiten und passenden Aktionen. Erstellen Sie Abläufe visuell und behalten Sie Ausführung, Status und Fehler direkt in Ihrer WordPress-Umgebung im Blick.
 
-Der kostenlose Kern bietet einen produktiven Workflow-Editor für WordPress und WooCommerce – ohne externe Automations-Cloud oder Task-Credits. Workflow Captain Pro ergänzt versionierte Captain-Suite-Integrationen, signierte Webhooks und n8n-Verbindungen, eigene Connectoren, netzwerkweite Multisite-Workflows, erweiterte Logik und längere Protokolle.
+Der kostenlose Kern bietet einen produktiven Workflow-Editor für WordPress und WooCommerce – ohne externe Automations-Cloud oder Task-Credits. Workflow Captain Pro ergänzt versionierte Captain-Suite-Integrationen, signierte Webhooks und n8n-Verbindungen, netzwerkweite Multisite-Workflows, erweiterte Logik und längere Protokolle.
 
 **[Workflow Captain kostenlos starten]([Download-URL])** · [Pro-Funktionen und Pläne ansehen](/workflow-captain/pro/)
 
@@ -21,7 +21,7 @@ Eine bezahlte WooCommerce-Bestellung kann eine Nachricht, eine Markierung, eine 
 
 1. **Auslöser auswählen:** etwa eine Bestellung, eine Registrierung, ein veröffentlichter Beitrag, ein Zeitplan oder ein Ereignis eines Captain-Plugins.
 2. **Bedingungen festlegen:** Werte aus dem typisierten Ereignis prüfen und nur passende Fälle weiterverarbeiten.
-3. **Aktionen verbinden:** Nachricht an Betreiber oder Benutzer, Markierung oder Notiz, Wartezeit – mit Pro auch Webhooks und freigegebene Gutschein-Aktionen von Voucher Captain.
+3. **Aktionen verbinden:** Nachricht an Betreiber oder Benutzer, Markierung oder Notiz, Wartezeit – mit Pro auch Webhooks, freigegebene Gutschein-Aktionen von Voucher Captain und Bewertungsanfragen von Review Captain.
 4. **Prüfen und aktivieren:** Workflow im Testlauf nachvollziehen, dann veröffentlichen und Ausführungen überwachen.
 
 ## Für WordPress-Teams und Agenturen
@@ -30,9 +30,9 @@ Workflow Captain richtet sich an Unternehmen, Shopbetreiber und Agenturen, die w
 
 ## Kostenloser Kern oder Workflow Captain Pro?
 
-**Free** enthält unbegrenzte Workflows und Ausführungen, den visuellen Editor mit Wenn/Sonst-Bedingungen, Wartezeiten und Zeitplänen, Auslöser für WordPress und WooCommerce, Testlauf, sichere Wiederholung fehlgeschlagener Ereignisse, Versionen, Export/Import und 30-Tage-Protokolle.
+**Free** enthält unbegrenzte Workflows und Ausführungen, den visuellen Editor mit Wenn/Sonst-Bedingungen, Wartezeiten und Zeitplänen, Auslöser für WordPress und WooCommerce, Einrichtungsassistent, Versandregeln und Sprachfassungen für Kundennachrichten, Testlauf, sichere Wiederholung fehlgeschlagener Ereignisse, Versionen, Export/Import, Länderprofile als Vorschlag, Testmodus und Protokolle mit einstellbarer Aufbewahrung bis 180 Tage.
 
-**Pro** ergänzt die Captain-Suite-Provider, eigene Connectoren, signierte Webhooks und n8n, netzwerkweite Multisite-Workflows, Event-Korrelation, Freigabeschritte, Abbruch geplanter Abläufe bei Refund oder Storno, Suite-Rezeptvorlagen und längere Protokollaufbewahrung.
+**Pro** ergänzt die Captain-Suite-Provider, signierte Webhooks und n8n, netzwerkweite Multisite-Workflows, Event-Korrelation, Freigabeschritte, Abbruch geplanter Abläufe bei Refund oder Storno, Suite-Rezeptvorlagen und längere Protokollaufbewahrung.
 
 [Features im Detail](/workflow-captain/features/) · [Workflow Captain Pro vergleichen](/workflow-captain/pro/) · [Häufige Fragen](/workflow-captain/faq/)
 

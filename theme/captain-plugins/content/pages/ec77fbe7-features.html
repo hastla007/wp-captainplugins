@@ -1,6 +1,6 @@
 <!-- wp:group {"align":"full","className":"cp-content-intro","layout":{"type":"default"}} -->
 <div class="wp-block-group alignfull cp-content-intro"><!-- wp:paragraph -->
-<p>Workflow Captain bündelt Ereignisse, Bedingungen und Aktionen in nachvollziehbaren Workflows. Der kostenlose Kern deckt WordPress und WooCommerce ab. Workflow Captain Pro ergänzt die Captain Suite, externe Webhook- und n8n-Verbindungen, eigene Connectoren, netzwerkweite Multisite-Workflows sowie erweiterte Logik und Protokolle.</p>
+<p>Workflow Captain bündelt Ereignisse, Bedingungen und Aktionen in nachvollziehbaren Workflows. Der kostenlose Kern deckt WordPress und WooCommerce ab. Workflow Captain Pro ergänzt die Captain Suite, externe Webhook- und n8n-Verbindungen, netzwerkweite Multisite-Workflows sowie erweiterte Logik und Protokolle.</p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->
 
@@ -19,17 +19,17 @@
 <!-- /wp:list-item --><!-- wp:list-item -->
 <li>WordPress-Auslöser: Benutzer registriert, Beitrag veröffentlicht (öffentliche Inhaltstypen).</li>
 <!-- /wp:list-item --><!-- wp:list-item -->
-<li>WooCommerce-Auslöser (optional, ab WooCommerce 11.2.2, HPOS und klassische Bestelltabellen): Bestellung angelegt, bezahlt, Statuswechsel, erstattet, storniert.</li>
+<li>WooCommerce-Auslöser (optional, ab WooCommerce 11.2.2, HPOS und klassische Bestelltabellen): Bestellung angelegt, bezahlt, Statuswechsel, erstattet, storniert. „Bestellung bezahlt“ löst nur aus, wenn ein Zahlungsanbieter die Zahlung meldet; für Überweisung, Scheck und Nachnahme nutzen Sie den Statuswechsel auf „In Bearbeitung“.</li>
 <!-- /wp:list-item --><!-- wp:list-item -->
-<li>Zeitpläne als Auslöser: täglich, wöchentlich oder monatlich in der Zeitzone der Website.</li>
+<li>Zeitpläne als Auslöser: täglich, wöchentlich oder monatlich in der Zeitzone von Workflow Captain (einstellbar, ab Werk die Zeitzone von WordPress).</li>
 <!-- /wp:list-item --><!-- wp:list-item -->
-<li>Aktionen: Nachricht an Betreiber, Nachricht an einen Benutzer, Markierung setzen oder entfernen, Notiz anlegen – mit Platzhaltern aus dem Ereignis. Markierungen und Notizen speichert Workflow Captain selbst; Bestellungen und Inhalte werden nicht verändert.</li>
+<li>Aktionen: Nachricht an Betreiber, Nachricht an einen Benutzer (bis zu zehn Sprachfassungen; die Profilsprache des Empfängers wählt die passende, Datum und Beträge erscheinen in dieser Sprache), Markierung setzen oder entfernen, Notiz anlegen – mit Platzhaltern aus dem Ereignis. Markierungen und Notizen speichert Workflow Captain selbst; Bestellungen und Inhalte werden nicht verändert.</li>
 <!-- /wp:list-item --><!-- wp:list-item -->
-<li>Testlauf mit Beispieldaten ohne Seiteneffekte, Entwurf und Veröffentlichen mit unveränderlichen Versionen, Duplizieren, Archivieren, Export und Import als JSON, Vorlagen.</li>
+<li>Testlauf mit Beispieldaten ohne Seiteneffekte, Entwurf und Veröffentlichen mit unveränderlichen Versionen, Duplizieren, Archivieren, Export und Import als JSON, Vorlagen – darunter „Bestellung bezahlt: Kunden danken und Shop-Manager benachrichtigen“. Beim Speichern und Veröffentlichen nennt der Editor Fehler als Sätze und springt mit „Im Editor zeigen“ zum betroffenen Feld.</li>
 <!-- /wp:list-item --><!-- wp:list-item -->
-<li>Zuverlässige Ausführung: Erkennung doppelter Ereignisse, Wiederholung nach festem Plan, fehlgeschlagene Ereignisse gezielt erneut einreihen, Schleifenschutz, Parallelitätsgrenzen, Notfallpause und „Läufe nacheinander“ je Objekt oder Benutzer.</li>
+<li>Zuverlässige Ausführung: Erkennung doppelter Ereignisse, Wiederholung nach einstellbarem Plan, fehlgeschlagene Ereignisse gezielt erneut einreihen, Schleifenschutz, Parallelitätsgrenzen, Notfallpause und „Läufe nacheinander“ je Objekt oder Benutzer. Pausieren Sie einen Workflow, halten auch seine offenen Läufe an, bis Sie ihn fortsetzen.</li>
 <!-- /wp:list-item --><!-- wp:list-item -->
-<li>Laufansicht mit Schritten und redigierten Daten; erledigte Läufe werden nach 30 Tagen gelöscht, fehlgeschlagene Ereignisse nach 90 Tagen (verkürzbar).</li>
+<li>Laufansicht mit Schritten und redigierten Daten; erledigte Läufe werden ab Werk nach 30 Tagen gelöscht, fehlgeschlagene Ereignisse nach 90 Tagen; beide Fristen lassen sich zwischen 1 und 180 Tagen einstellen. Für Markierungen und Notizen gibt es eine eigene Frist (0 bis 180 Tage, ab Werk ohne Frist).</li>
 <!-- /wp:list-item --><!-- wp:list-item -->
 <li>Eigene Rechte für Bearbeiten, Veröffentlichen, Protokolle und Wiederholen, Protokoll der Eingriffe, Website-Zustand, Diagnose-Download und WP-CLI-Befehle.</li>
 <!-- /wp:list-item --><!-- wp:list-item -->
@@ -40,6 +40,54 @@
 
 <!-- wp:group {"align":"full","className":"cp-content-section cp-content-section--soft","layout":{"type":"default"}} -->
 <div class="wp-block-group alignfull cp-content-section cp-content-section--soft"><!-- wp:heading {"level":2} -->
+<h2 class="wp-block-heading">Einstellungen und Betrieb</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Alle folgenden Einstellungen sind im kostenlosen Kern enthalten.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:list -->
+<ul class="wp-block-list"><!-- wp:list-item -->
+<li><strong>Einrichtungsassistent</strong> unter <strong>Workflow Captain → Einrichtung</strong>: Länderprofil, Absender und Fußzeile sowie ein erstes Rezept als Entwurf. Jeder Schritt lässt sich überspringen; gespeichert wird erst zum Abschluss.</li>
+<!-- /wp:list-item --><!-- wp:list-item -->
+<li><strong>Länderprofile</strong> für Deutschland, Österreich, die Schweiz, die EU allgemein und andere Länder: Ein Profil schlägt Werte für Ruhezeit, Sendetage, Tagesgrenze, Aufbewahrungsfristen und (für Deutschland, Österreich und die Schweiz) die Zeitzone vor, zeigt Vorher und Nachher und überschreibt nichts ohne Ihre Bestätigung. Alle Werte bleiben danach frei änderbar.</li>
+<!-- /wp:list-item --><!-- wp:list-item -->
+<li><strong>Art der Nachricht:</strong> Jede Nachricht an Benutzer ist als Transaktion (Vorgabe) oder Werbung gekennzeichnet. Werbung geht nur hinaus, wenn ein Plugin, das die Einwilligung verwaltet, sie bestätigt, nie nach einer Abmeldung und immer mit Abmeldelink in der Sprache des Empfängers. Eine Abmeldung wird im Benutzerkonto vermerkt.</li>
+<!-- /wp:list-item --><!-- wp:list-item -->
+<li><strong>Ruhezeit und Sendetage</strong> für die ganze Website sowie eine Höchstzahl an Nachrichten je Empfänger und Tag; Nachrichten außerhalb des Fensters warten bis zum nächsten Sendebeginn, über der Grenze warten sie auf den nächsten Tag oder werden übersprungen. Eine eigene Zeitzone gilt für Zeitpläne, Wartezeiten in Tagen, Ruhezeit und Tagesgrenze.</li>
+<!-- /wp:list-item --><!-- wp:list-item -->
+<li><strong>Absender, Antwortadresse und Fußzeile</strong> mit Platzhaltern für Website-Name, Website-Adresse und Datenschutzseite.</li>
+<!-- /wp:list-item --><!-- wp:list-item -->
+<li><strong>Geschäftsregeln statt fester Werte:</strong> Anzahl der Wiederholungen, Schleifentiefe, Aufbewahrungsfristen und die Empfänger von Betreiber-Nachrichten nach Rollen stellen Sie selbst ein.</li>
+<!-- /wp:list-item --><!-- wp:list-item -->
+<li><strong>Testmodus</strong> für die ganze Website: alle Nachrichten an eine Testadresse umleiten oder nur protokollieren, ohne etwas auszuführen. Ein im Testmodus gestarteter Lauf bleibt bis zum Ende ein Testlauf.</li>
+<!-- /wp:list-item --><!-- wp:list-item -->
+<li><strong>Ausführliches Schrittprotokoll</strong> zur Fehlersuche; es schaltet sich nach 7 Tagen von selbst zurück.</li>
+<!-- /wp:list-item --><!-- wp:list-item -->
+<li><strong>Export und Import der Einstellungen</strong> als JSON-Datei mit Vorschau der Unterschiede; Zugangsdaten und Schlüssel werden nie exportiert.</li>
+<!-- /wp:list-item --><!-- wp:list-item -->
+<li><strong>Zurücksetzen</strong> je Reiter oder insgesamt, mit Rückgängig-Funktion.</li>
+<!-- /wp:list-item --><!-- wp:list-item -->
+<li><strong>Änderungsprotokoll</strong> mit Zeitpunkt, Person sowie altem und neuem Wert; Einstellungen lassen sich auch per WP-CLI lesen, setzen, exportieren und zurücksetzen.</li>
+<!-- /wp:list-item --><!-- wp:list-item -->
+<li><strong>Deinstallation mit Wahl:</strong> Beim Löschen des Plugins bleiben Ihre Daten ab Werk erhalten; vollständiges Entfernen lässt sich nur mit dem eingetippten Bestätigungswort einschalten.</li>
+<!-- /wp:list-item --><!-- wp:list-item -->
+<li><strong>Textvorschlag für die Datenschutzerklärung</strong> unter <strong>Einstellungen → Datenschutz</strong> mit den Aufbewahrungsfristen aus Ihren Einstellungen; vor der Verwendung rechtlich prüfen lassen.</li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list -->
+
+<!-- wp:paragraph -->
+<p>Profilwerte und Vorgaben mit rechtlichem Bezug sind Vorschläge und ersetzen keine Rechtsberatung; prüfen Sie Texte und Einstellungen für Ihren Einsatz. Hinweise auf Pro-Einstellungen erscheinen im Kern nur als dezente Zeile am Ende eines Reiters und sind ausblendbar.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Eigene Systeme binden Sie über separate Connector-Plugins an: Sie folgen einem öffentlichen, versionierten Vertrag mit Starter-Beispiel, und jeder Connector wird vom Betreiber freigegeben.</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"align":"full","className":"cp-content-section","layout":{"type":"default"}} -->
+<div class="wp-block-group alignfull cp-content-section"><!-- wp:heading {"level":2} -->
 <h2 class="wp-block-heading">Zusätzliche Funktionen in Workflow Captain Pro</h2>
 <!-- /wp:heading -->
 
@@ -49,11 +97,11 @@
 <!-- /wp:list-item --><!-- wp:list-item -->
 <li>Die Gutschein-Aktionen von Voucher Captain als Workflow-Schritte: ausstellen, sperren, reaktivieren und einlösen – mit den Grenzen und Berechtigungen des Voucher-Kerns.</li>
 <!-- /wp:list-item --><!-- wp:list-item -->
-<li>Eigene Connectoren: separate Connector-Plugins nach öffentlichem, versioniertem Vertrag, mit Starter-Beispiel; jeder Connector wird vom Betreiber freigegeben.</li>
+<li>Bewertungsanfragen von Review Captain als Workflow-Schritte: Einladung planen oder abbrechen, mit einer Lizenz von Review Captain Pro, die Bewertungsanfragen umfasst.</li>
 <!-- /wp:list-item --><!-- wp:list-item -->
 <li>Signierte ein- und ausgehende Webhooks und n8n-Verbindungen mit Replay-Schutz, Rate-Limit und Zustellstatus.</li>
 <!-- /wp:list-item --><!-- wp:list-item -->
-<li>Netzwerkweite Workflows in Multisite: Ein Ereignis einer Website startet Schritte auf freigegebenen Ziel-Websites desselben Netzwerks.</li>
+<li>Netzwerkweite Workflows in Multisite: Ein Ereignis einer Website startet Schritte auf freigegebenen Ziel-Websites desselben Netzwerks. Dazu lassen sich einzelne Einstellungen des Kerns für alle Websites festlegen.</li>
 <!-- /wp:list-item --><!-- wp:list-item -->
 <li>Event-Korrelation über mehrere Ereignisse und Freigabeschritte.</li>
 <!-- /wp:list-item --><!-- wp:list-item -->
@@ -61,13 +109,15 @@
 <!-- /wp:list-item --><!-- wp:list-item -->
 <li>Rezeptvorlagen für die Captain Suite.</li>
 <!-- /wp:list-item --><!-- wp:list-item -->
-<li>Konfigurierbare Protokollaufbewahrung bis 365 Tage (Standard 90 Tage) und CSV-Protokollexport.</li>
+<li>Protokollaufbewahrung über die freien 180 Tage hinaus, CSV-Protokollexport und ein längeres Änderungsprotokoll.</li>
+<!-- /wp:list-item --><!-- wp:list-item -->
+<li>Sendefenster und Ruhezeiten je Workflow, Feiertagskalender und Höchstzahlen je Empfänger für einzelne Workflows.</li>
 <!-- /wp:list-item --></ul>
 <!-- /wp:list --></div>
 <!-- /wp:group -->
 
-<!-- wp:group {"align":"full","className":"cp-content-section","layout":{"type":"default"}} -->
-<div class="wp-block-group alignfull cp-content-section"><!-- wp:group {"className":"cp-split","layout":{"type":"default"}} -->
+<!-- wp:group {"align":"full","className":"cp-content-section cp-content-section--soft","layout":{"type":"default"}} -->
+<div class="wp-block-group alignfull cp-content-section cp-content-section--soft"><!-- wp:group {"className":"cp-split","layout":{"type":"default"}} -->
 <div class="wp-block-group cp-split"><!-- wp:group {"className":"cp-split__text","layout":{"type":"default"}} -->
 <div class="wp-block-group cp-split__text"><!-- wp:heading {"level":2} -->
 <h2 class="wp-block-heading">Klare Zuständigkeiten</h2>

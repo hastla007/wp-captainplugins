@@ -11,11 +11,11 @@ Wenn Sie eigene WordPress-Plugins verkaufen, gehören Lizenz, Aktivierung und Up
 
 ## Lizenzplan am Produkt festlegen
 
-Kennzeichnen Sie WooCommerce-Produkte oder Varianten als Lizenzangebote. Definieren Sie Abrechnungsintervall (monatlich oder jährlich), Zahl der Live-Websites, Supportstufe und enthaltene Berechtigungen. Produkte von WooCommerce Subscriptions lassen sich nicht zuordnen, weil License Captain selbst verlängert.
+Kennzeichnen Sie WooCommerce-Produkte oder Varianten als Lizenzangebote. Definieren Sie Abrechnungsintervall (monatlich oder jährlich), Zahl der Live-Websites, Supportstufe und enthaltene Berechtigungen. Unter „Regeln dieses Tarifs“ weichen Sie bei Bedarf je Plan von den globalen Regeln ab, etwa bei Staging-Websites, Offline-Frist oder Mitbenutzern. Produkte von WooCommerce Subscriptions lassen sich nicht zuordnen, weil License Captain selbst verlängert.
 
 ## Aktivierungen nachvollziehen
 
-Nach dem Kauf erhält jede gekaufte Einheit eine Lizenz. Kunden aktivieren Websites innerhalb des vorgesehenen Limits. Das Limit zählt Live-Websites; je Live-Website ist eine Staging-Website frei, dazu kommen mindestens fünf lokale Entwicklungsinstallationen. Wird das Limit gesenkt, bleiben aktive Websites aktiv, neue Aktivierungen werden aber abgelehnt, bis genug Plätze frei sind.
+Nach dem Kauf erhält jede gekaufte Einheit eine Lizenz. Kunden aktivieren Websites innerhalb des vorgesehenen Limits. Das Limit zählt Live-Websites; in der Vorgabe ist je Live-Website eine Staging-Website frei, dazu kommen mindestens fünf lokale Entwicklungsinstallationen; beide Zahlen stellen Sie unter **Lizenzeinstellungen → Kunden-Websites** ein. Wird das Limit gesenkt, bleiben aktive Websites aktiv, neue Aktivierungen werden aber abgelehnt, bis genug Plätze frei sind.
 
 ## Status und Änderungen prüfen
 
